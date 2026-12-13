@@ -1,0 +1,621 @@
+{
+ "range": "45-66",
+ "checked_titles": [
+  "cw",
+  "bw",
+  "bp",
+  "smh",
+  "pun1",
+  "ds1",
+  "jj2",
+  "lc2",
+  "if2",
+  "dd3",
+  "thor3",
+  "dp2",
+  "pun2",
+  "jj3",
+  "venom1",
+  "antwasp",
+  "iw",
+  "eg",
+  "loki1",
+  "wi1",
+  "zomb",
+  "wv"
+ ],
+ "corrections": [
+  {
+   "op": "add",
+   "title": "cw",
+   "character": "brock_rumlow",
+   "role": "s",
+   "announced": false,
+   "reason": "Crossbones is the antagonist of the Lagos opening sequence (dies in the explosion that triggers the Sokovia Accords).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "cw",
+   "character": "everett_ross",
+   "role": "s",
+   "announced": false,
+   "reason": "Everett Ross (Martin Freeman) debuts in Civil War as Ross's deputy at the Joint Counter Terrorist Centre; recurring scenes.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "cw",
+   "character": "howard_stark",
+   "role": "c",
+   "announced": false,
+   "reason": "Howard Stark (John Slattery) appears in Tony's BARF memory and in the 1991 Winter Soldier assassination footage.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "cw",
+   "character": "may_parker_holland",
+   "role": "c",
+   "announced": false,
+   "reason": "Aunt May (Marisa Tomei) debuts in the Queens scene where Tony recruits Peter.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "bw",
+   "character": "thaddeus_ross",
+   "role": "c",
+   "announced": false,
+   "reason": "Secretary Ross (William Hurt) appears in the opening fugitive arc and the ending; brief role.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "role",
+   "title": "bw",
+   "character": "yelena_belova",
+   "role": "l",
+   "reason": "Yelena is the co-protagonist of Black Widow (second billed, on-screen with Natasha for most of the film); lead = main protagonists.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "william_rawlins",
+    "name": "William Rawlins",
+    "alias": "Agent Orange",
+    "actor": "Paul Schulze",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "Main antagonist of The Punisher S1 (CIA officer behind Operation Cerberus, killed by Frank in the finale); missing from block C.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "pun1",
+   "character": "william_rawlins",
+   "role": "s",
+   "announced": false,
+   "reason": "Main antagonist of season 1 alongside Billy Russo.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "shades",
+    "name": "Hernan Alvarez",
+    "alias": "Shades",
+    "actor": "Theo Rossi",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "Shades is a main-cast villain in both Luke Cage seasons (Mariah's partner in S2); missing from block C. Should also be added to lc1 (outside this range).",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "lc2",
+   "character": "shades",
+   "role": "s",
+   "announced": false,
+   "reason": "Main-cast antagonist of season 2 (Mariah Dillard's right hand and lover).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "role",
+   "title": "lc2",
+   "character": "danny_rand",
+   "role": "c",
+   "reason": "Danny Rand guest-stars in a single episode (ep. 10 'The Main Ingredient') of 13; that is a cameo/guest, not supporting.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "juggernaut",
+    "name": "Cain Marko",
+    "alias": "Juggernaut",
+    "actor": "Ryan Reynolds (Stimme, Motion Capture)",
+    "alignment": "v",
+    "home": "x10n"
+   },
+   "reason": "Juggernaut is the climax villain of Deadpool 2 (freed by Cable/Firefist from the Ice Box, fights Colossus); missing from block C.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "dp2",
+   "character": "juggernaut",
+   "role": "s",
+   "announced": false,
+   "reason": "Climax antagonist of Deadpool 2.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "antwasp",
+   "character": "jimmy_woo",
+   "role": "s",
+   "announced": false,
+   "reason": "FBI agent Jimmy Woo (Randall Park) debuts here supervising Scott's house arrest; already in block C (used in WandaVision).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "bill_foster",
+    "name": "Bill Foster",
+    "alias": "",
+    "actor": "Laurence Fishburne",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Ghost's mentor/guardian and Hank Pym's former partner; one of the main supporting characters of Ant-Man and the Wasp. Missing from block C.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "antwasp",
+   "character": "bill_foster",
+   "role": "s",
+   "announced": false,
+   "reason": "Ghost's guardian, co-architect of her plan; real screen time.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "char_fix",
+   "character": "cassie_lang",
+   "field": "actor",
+   "value": "Abby Ryder Fortson / Emma Fuhrmann / Kathryn Newton",
+   "reason": "Kathryn Newton only plays Cassie from Quantumania on; in Ant-Man and Ant-Man and the Wasp she is Abby Ryder Fortson, in Endgame Emma Fuhrmann.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "iw",
+   "character": "drax",
+   "role": "s",
+   "announced": false,
+   "reason": "Drax travels with the Guardians to Knowhere and Titan; real screen time.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "iw",
+   "character": "mantis",
+   "role": "s",
+   "announced": false,
+   "reason": "Mantis is on Titan and key in the fight against Thanos.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "iw",
+   "character": "james_rhodes",
+   "role": "s",
+   "announced": false,
+   "reason": "War Machine (Avengers HQ scenes, Battle of Wakanda).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "iw",
+   "character": "sam_wilson",
+   "role": "s",
+   "announced": false,
+   "reason": "Falcon rescues Wanda/Vision in Edinburgh and fights in Wakanda.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "iw",
+   "character": "bucky_barnes",
+   "role": "s",
+   "announced": false,
+   "reason": "Bucky (White Wolf) fights in the Battle of Wakanda and is dusted.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "iw",
+   "character": "okoye",
+   "role": "s",
+   "announced": false,
+   "reason": "Okoye leads the Wakandan defence.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "iw",
+   "character": "shuri",
+   "role": "s",
+   "announced": false,
+   "reason": "Shuri attempts to extract the Mind Stone from Vision.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "iw",
+   "character": "wong",
+   "role": "s",
+   "announced": false,
+   "reason": "Wong is in the New York Sanctum fight against Ebony Maw/Cull Obsidian.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "iw",
+   "character": "heimdall",
+   "role": "c",
+   "announced": false,
+   "reason": "Heimdall sends Hulk to Earth and is killed by Thanos in the opening.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "iw",
+   "character": "red_skull",
+   "role": "c",
+   "announced": false,
+   "reason": "Red Skull appears as the Stonekeeper on Vormir (played by Ross Marquand, same character).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "iw",
+   "character": "pepper_potts",
+   "role": "c",
+   "announced": false,
+   "reason": "Pepper appears with Tony in the Central Park scene.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "iw",
+   "character": "maria_hill",
+   "role": "c",
+   "announced": false,
+   "reason": "Maria Hill is dusted alongside Fury in the post-credit scene.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "gamora",
+   "role": "s",
+   "announced": false,
+   "reason": "The 2014 Gamora is a key character in the second half (joins the heroes, then disappears); Gamora variants use the gamora id elsewhere (gotg3).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "stephen_strange",
+   "role": "s",
+   "announced": false,
+   "reason": "Strange returns for the final battle, opens the portals and signals Tony ('the one').",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "sam_wilson",
+   "role": "s",
+   "announced": false,
+   "reason": "Sam returns in the final battle and receives the shield in the ending (setup for The Falcon and the Winter Soldier).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "wanda_maximoff",
+   "role": "c",
+   "announced": false,
+   "reason": "Wanda fights Thanos one-on-one in the final battle.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "tchalla",
+   "role": "c",
+   "announced": false,
+   "reason": "T'Challa returns in the final battle and carries the gauntlet.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "bucky_barnes",
+   "role": "c",
+   "announced": false,
+   "reason": "Bucky returns in the final battle and is at Steve's farewell.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "okoye",
+   "role": "c",
+   "announced": false,
+   "reason": "Okoye appears in the five-years-later Avengers HQ scene and the final battle.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "ancient_one",
+   "role": "c",
+   "announced": false,
+   "reason": "The Ancient One talks Banner through the Time Stone in the 2012 New York scene.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "howard_stark",
+   "role": "c",
+   "announced": false,
+   "reason": "Howard Stark (John Slattery) talks with Tony at Camp Lehigh 1970.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "frigga",
+   "role": "c",
+   "announced": false,
+   "reason": "Frigga talks with Thor in Asgard 2013.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "peter_quill",
+   "role": "c",
+   "announced": false,
+   "reason": "The 2014 Peter Quill on Morag and the present Quill in the final battle.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "hope_van_dyne",
+   "role": "c",
+   "announced": false,
+   "reason": "Wasp fights in the final battle.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "valkyrie",
+   "role": "c",
+   "announced": false,
+   "reason": "Valkyrie in New Asgard and the final battle; Thor hands her the crown.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "eg",
+   "character": "cassie_lang",
+   "role": "c",
+   "announced": false,
+   "reason": "Teenage Cassie (Emma Fuhrmann) is reunited with Scott.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "wi1",
+   "character": "steve_rogers",
+   "role": "s",
+   "announced": false,
+   "reason": "Ep. 1: Steve Rogers in the Hydra Stomper armour is a main character; What-If variants use the 616 id per meta note.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "wi1",
+   "character": "red_skull",
+   "role": "s",
+   "announced": false,
+   "reason": "Ep. 1 antagonist (summons Shuma-Gorath).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "wi1",
+   "character": "thanos",
+   "role": "s",
+   "announced": false,
+   "reason": "Ep. 2: the reformed Thanos travelling with Star-Lord T'Challa.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "wi1",
+   "character": "loki",
+   "role": "s",
+   "announced": false,
+   "reason": "Ep. 3: Loki leads the Asgardian invasion of Earth after the Avengers' deaths.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "wi1",
+   "character": "hank_pym",
+   "role": "s",
+   "announced": false,
+   "reason": "Ep. 3: Hank Pym is the killer of the Avengers candidates (and Yellowjacket); appears as a zombie head in ep. 5.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "wi1",
+   "character": "christine_palmer",
+   "role": "s",
+   "announced": false,
+   "reason": "Ep. 4: Christine Palmer is the reason Strange Supreme breaks reality; main character of the episode.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "wi1",
+   "character": "bruce_banner",
+   "role": "s",
+   "announced": false,
+   "reason": "Ep. 5 (zombies): Bruce Banner/Hulk is a main character.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "wi1",
+   "character": "peter_parker_holland",
+   "role": "s",
+   "announced": false,
+   "reason": "Ep. 5 (zombies): Peter Parker (variant of the Holland Peter, voiced by Hudson Thames) is a main character.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "wi1",
+   "character": "tony_stark",
+   "role": "s",
+   "announced": false,
+   "reason": "Ep. 6: Tony Stark is a main character of the Killmonger episode (and ep. 3).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "zomb",
+   "character": "thor",
+   "role": "s",
+   "announced": false,
+   "reason": "Thor fights Thanos in Wakanda (ep. 3), fights Wanda so the group can escape, returns as a zombie in ep. 4.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)"
+  },
+  {
+   "op": "add",
+   "title": "zomb",
+   "character": "valkyrie",
+   "role": "s",
+   "announced": false,
+   "reason": "Valkyrie (Tessa Thompson) lets the group into New Asgard (ep. 3), killed in ep. 4.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)"
+  },
+  {
+   "op": "add",
+   "title": "zomb",
+   "character": "helmut_zemo",
+   "role": "s",
+   "announced": false,
+   "reason": "Zemo tries to sacrifice the group to the Talokanil in ep. 2 and is killed in ep. 3.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)"
+  },
+  {
+   "op": "add",
+   "title": "zomb",
+   "character": "peter_parker_holland",
+   "role": "s",
+   "announced": false,
+   "reason": "Spider-Man (Hudson Thames) appears in the ep. 3 Wakanda flashback and is killed in ep. 4.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "blade_knight",
+    "name": "Eric Brooks",
+    "alias": "Blade Knight",
+    "actor": "Todd Williams (Stimme)",
+    "alignment": "h",
+    "home": "-"
+   },
+   "reason": "Blade Knight is one of the central protagonists of Marvel Zombies (rescues Kamala in ep. 1, killed by Thor in the finale); no Blade id exists in block C, so it gets a persona id without a home universe like the other What-If personas.",
+   "confidence": "medium"
+  },
+  {
+   "op": "add",
+   "title": "zomb",
+   "character": "blade_knight",
+   "role": "s",
+   "announced": false,
+   "reason": "Central member of the survivor group across all four episodes.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)"
+  }
+ ]
+}

@@ -1,0 +1,612 @@
+{
+ "range": "89-110",
+ "checked_titles": [
+  "si",
+  "marv",
+  "loki2",
+  "wi2",
+  "nm",
+  "logan",
+  "dw",
+  "krav",
+  "v3",
+  "agatha",
+  "wi3",
+  "ddba1",
+  "cap4",
+  "tbolts",
+  "ff",
+  "wm",
+  "ddba2",
+  "pun_olk",
+  "vq",
+  "smbnd",
+  "encore",
+  "doom"
+ ],
+ "corrections": [
+  {
+   "op": "new_character",
+   "character": {
+    "id": "jean_grey_sink",
+    "name": "Jean Grey",
+    "alias": "",
+    "actor": "Sadie Sink",
+    "alignment": "a",
+    "home": "616"
+   },
+   "reason": "Main antagonist of Spider-Man: Brand New Day (psionic mutant searching for her sister Sara); MCU version, not the Fox jean_grey_fox (Janssen/Turner). Do NOT map to jean_grey_fox.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "smbnd",
+   "character": "jean_grey_sink",
+   "role": "s",
+   "announced": false,
+   "reason": "Sadie Sink's Jean Grey is the main antagonist and drives most of the conflict.",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+  },
+  {
+   "op": "add",
+   "title": "smbnd",
+   "character": "yelena_belova",
+   "role": "s",
+   "announced": false,
+   "reason": "Florence Pugh is main cast; Yelena runs the bathhouse 'office' that gives Spider-Man his missions.",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+  },
+  {
+   "op": "add",
+   "title": "smbnd",
+   "character": "may_parker_holland",
+   "role": "c",
+   "announced": false,
+   "reason": "Marisa Tomei appears in a memory Peter shares with Jean (May is dead since NWH).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "bill_metzger",
+    "name": "Bill Metzger",
+    "alias": "",
+    "actor": "Tramell Tillman",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "Head of the Department of Damage Control, secondary antagonist of Brand New Day, main-billed cast.",
+   "confidence": "medium"
+  },
+  {
+   "op": "add",
+   "title": "smbnd",
+   "character": "bill_metzger",
+   "role": "s",
+   "announced": false,
+   "reason": "DODC head behind the experiments on superpowered people; secondary antagonist, main cast.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+  },
+  {
+   "op": "add",
+   "title": "smbnd",
+   "character": "stephen_strange",
+   "role": "c",
+   "announced": false,
+   "reason": "Cumberbatch reprises Strange in a new post-credits scene of the extended cut [Brand New] Brand New Day (Dec 4, 2026); not in the theatrical cut.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+  },
+  {
+   "op": "add",
+   "title": "smbnd",
+   "character": "wong",
+   "role": "c",
+   "announced": false,
+   "reason": "Benedict Wong in the same extended-cut post-credits scene.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+  },
+  {
+   "op": "role",
+   "title": "vq",
+   "character": "tommy_maximoff",
+   "role": "l",
+   "reason": "Wikipedia describes Tommy as the protagonist; the series is built around his bond with Vision (co-lead with white_vision).",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/VisionQuest"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "jocasta",
+    "name": "Jo Carrington",
+    "alias": "Jocasta",
+    "actor": "T'Nia Miller",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "Major villain of VisionQuest (synthezoid with Jo Carrington's consciousness, the Butcherbird Killer).",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "vq",
+   "character": "jocasta",
+   "role": "s",
+   "announced": false,
+   "reason": "Major villain of VisionQuest.",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/VisionQuest"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "paladin",
+    "name": "Paul Denning",
+    "alias": "Paladin",
+    "actor": "Todd Stashwick",
+    "alignment": "a",
+    "home": "616"
+   },
+   "reason": "Morally ambiguous bounty hunter hunting Vision through all of VisionQuest; main cast.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "vq",
+   "character": "paladin",
+   "role": "s",
+   "announced": false,
+   "reason": "Main antagonist-for-hire hunting Vision throughout the series.",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/VisionQuest"
+  },
+  {
+   "op": "add",
+   "title": "vq",
+   "character": "billy_maximoff",
+   "role": "c",
+   "announced": false,
+   "reason": "Joe Locke appears in the finale to help Tommy restore Vision.",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/VisionQuest"
+  },
+  {
+   "op": "add",
+   "title": "vq",
+   "character": "wanda_maximoff",
+   "role": "c",
+   "announced": false,
+   "reason": "Elizabeth Olsen uncredited cameo in the mid-credits scene of the final episode.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/VisionQuest"
+  },
+  {
+   "op": "add",
+   "title": "vq",
+   "character": "victor_von_doom",
+   "role": "c",
+   "announced": false,
+   "reason": "Robert Downey Jr. uncredited cameo in the same mid-credits scene.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/VisionQuest"
+  },
+  {
+   "op": "role",
+   "title": "encore",
+   "character": "steve_rogers",
+   "role": "s",
+   "reason": "Chris Evans appears in new scene 1 (Loki interrupts Steve and Peggy). Already released: drop the trailing '?' (confirmed, not announced).",
+   "confidence": "high",
+   "source": "https://www.thewrap.com/creative-content/movies/whats-in-avengers-endgame-encore-new-footage-doomsday/",
+   "announced": false
+  },
+  {
+   "op": "role",
+   "title": "encore",
+   "character": "peggy_carter",
+   "role": "s",
+   "reason": "Hayley Atwell appears in new scene 1. Drop the trailing '?' (confirmed).",
+   "confidence": "high",
+   "source": "https://www.thewrap.com/creative-content/movies/whats-in-avengers-endgame-encore-new-footage-doomsday/",
+   "announced": false
+  },
+  {
+   "op": "add",
+   "title": "encore",
+   "character": "miss_minutes",
+   "role": "c",
+   "announced": false,
+   "reason": "Tara Strong voices Miss Minutes in the TVA scene with Mobius, O.B. and Casey.",
+   "confidence": "high",
+   "source": "https://www.thewrap.com/creative-content/movies/whats-in-avengers-endgame-encore-new-footage-doomsday/"
+  },
+  {
+   "op": "role",
+   "title": "pun_olk",
+   "character": "curtis_hoyle",
+   "role": "s",
+   "reason": "Special has aired (May 2026); Jason R. Moore appears as Curtis Hoyle (hallucination-like sequences). Drop trailing '?' (confirmed).",
+   "confidence": "medium",
+   "source": "https://comicbook.com/tv-shows/list/punisher-one-last-kill-cast-characters/",
+   "announced": false
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "mr_charles",
+    "name": "Mr. Charles",
+    "alias": "",
+    "actor": "Matthew Lillard",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "CIA operative working for Valentina, antagonist in Daredevil: Born Again S2 (main cast).",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "ddba2",
+   "character": "mr_charles",
+   "role": "s",
+   "announced": false,
+   "reason": "Main cast, major antagonist (arranges Fisk's weapons, recruits Dex and Luke Cage).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "jack_duquesne",
+    "name": "Jack Duquesne",
+    "alias": "Swordsman",
+    "actor": "Tony Dalton",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Sword-wielding vigilante, ally of Daredevil's resistance in DD:BA S2 (main cast; also briefly in S1; previously Hawkeye 2021).",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "ddba2",
+   "character": "jack_duquesne",
+   "role": "s",
+   "announced": false,
+   "reason": "Main cast, fights alongside Daredevil.",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "kirsten_mcduffie",
+    "name": "Kirsten McDuffie",
+    "alias": "",
+    "actor": "Nikki M. James",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Matt Murdock's law partner, main cast in both Born Again seasons.",
+   "confidence": "medium"
+  },
+  {
+   "op": "add",
+   "title": "ddba2",
+   "character": "kirsten_mcduffie",
+   "role": "s",
+   "announced": false,
+   "reason": "Main cast of S2.",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2"
+  },
+  {
+   "op": "add",
+   "title": "ddba1",
+   "character": "kirsten_mcduffie",
+   "role": "s",
+   "announced": false,
+   "reason": "Main cast of S1 (Matt's new law partner).",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again"
+  },
+  {
+   "op": "add",
+   "title": "ddba2",
+   "character": "foggy_nelson",
+   "role": "c",
+   "announced": false,
+   "reason": "Elden Henson appears in flashbacks (e.g. episode 5, McCoy case).",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2"
+  },
+  {
+   "op": "add",
+   "title": "ddba2",
+   "character": "luke_cage",
+   "role": "c",
+   "announced": false,
+   "reason": "Mike Colter appears briefly in the season finale reuniting with Jessica Jones.",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2"
+  },
+  {
+   "op": "add",
+   "title": "doom",
+   "character": "peggy_carter",
+   "role": "s",
+   "announced": true,
+   "reason": "Hayley Atwell confirmed (SDCC 2026).",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  {
+   "op": "add",
+   "title": "doom",
+   "character": "cassie_lang",
+   "role": "s",
+   "announced": true,
+   "reason": "Kathryn Newton confirmed as Cassie Lang.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  {
+   "op": "add",
+   "title": "doom",
+   "character": "kate_bishop",
+   "role": "s",
+   "announced": true,
+   "reason": "Hailee Steinfeld confirmed as Kate Bishop.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  {
+   "op": "add",
+   "title": "doom",
+   "character": "mobius",
+   "role": "s",
+   "announced": true,
+   "reason": "Owen Wilson confirmed as Mobius.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  {
+   "op": "add",
+   "title": "doom",
+   "character": "kamala_khan",
+   "role": "s",
+   "announced": true,
+   "reason": "Iman Vellani confirmed as Kamala Khan.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  {
+   "op": "add",
+   "title": "cap4",
+   "character": "bucky_barnes",
+   "role": "c",
+   "announced": false,
+   "reason": "Sebastian Stan uncredited cameo, campaigning for Congress (sets up Thunderbolts*).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
+  },
+  {
+   "op": "add",
+   "title": "wi2",
+   "character": "tony_stark",
+   "role": "s",
+   "announced": false,
+   "reason": "Lead of S2E4 'What If... Iron Man Crashed into the Grandmaster?' (also in E8).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/What_If...%3F_season_2"
+  },
+  {
+   "op": "role",
+   "title": "loki2",
+   "character": "mobius",
+   "role": "l",
+   "reason": "Owen Wilson remains co-lead in S2 as in S1 (mobius:l in loki1); main protagonist alongside Loki.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Loki_season_2"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "jennifer_kale",
+    "name": "Jennifer Kale",
+    "alias": "",
+    "actor": "Sasheer Zamata",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Member of Agatha's coven, main cast of Agatha All Along.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "agatha",
+   "character": "jennifer_kale",
+   "role": "s",
+   "announced": false,
+   "reason": "Main coven member, main cast.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "alice_wu_gulliver",
+    "name": "Alice Wu-Gulliver",
+    "alias": "",
+    "actor": "Ali Ahn",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Member of Agatha's coven (protection witch), main cast of Agatha All Along.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "agatha",
+   "character": "alice_wu_gulliver",
+   "role": "s",
+   "announced": false,
+   "reason": "Main coven member, main cast (dies mid-season).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "teddy_paine",
+    "name": "Teddy Paine",
+    "alias": "",
+    "actor": "Juno Temple",
+    "alignment": "h",
+    "home": "ssu"
+   },
+   "reason": "Imperium scientist, main supporting character of Venom: The Last Dance.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "v3",
+   "character": "teddy_paine",
+   "role": "s",
+   "announced": false,
+   "reason": "Second-billed supporting character.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "the_foreigner",
+    "name": "The Foreigner",
+    "alias": "",
+    "actor": "Christopher Abbott",
+    "alignment": "v",
+    "home": "ssu"
+   },
+   "reason": "Hitman hired by Rhino, main villain/henchman with substantial screen time in Kraven the Hunter.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "krav",
+   "character": "the_foreigner",
+   "role": "s",
+   "announced": false,
+   "reason": "Main cast villain.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "zander_rice",
+    "name": "Zander Rice",
+    "alias": "",
+    "actor": "Richard E. Grant",
+    "alignment": "v",
+    "home": "x10n"
+   },
+   "reason": "Transigen head scientist, one of the two main villains of Logan.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "logan",
+   "character": "zander_rice",
+   "role": "s",
+   "announced": false,
+   "reason": "Main villain alongside Donald Pierce.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "dw",
+   "character": "vanessa_carlysle",
+   "role": "s",
+   "announced": false,
+   "reason": "Morena Baccarin returns as Vanessa (opening and finale), character already in block C.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "blade_snipes",
+    "name": "Eric Brooks",
+    "alias": "Blade",
+    "actor": "Wesley Snipes",
+    "alignment": "h",
+    "home": "-"
+   },
+   "reason": "Void resistance fighter in Deadpool & Wolverine (Snipes' Blade films universe).",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "dw",
+   "character": "blade_snipes",
+   "role": "s",
+   "announced": false,
+   "reason": "Member of the Void resistance with Elektra, Gambit, X-23 (gambit_tatum is already listed; consistency).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "elektra_garner",
+    "name": "Elektra Natchios",
+    "alias": "Elektra",
+    "actor": "Jennifer Garner",
+    "alignment": "a",
+    "home": "-"
+   },
+   "reason": "Void resistance fighter in Deadpool & Wolverine; Fox Daredevil/Elektra variant, NOT the Netflix elektra (Élodie Yung).",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "dw",
+   "character": "elektra_garner",
+   "role": "s",
+   "announced": false,
+   "reason": "Member of the Void resistance; must not reuse 'elektra' (Netflix/616 Élodie Yung).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "johnny_storm_evans",
+    "name": "Johnny Storm",
+    "alias": "Human Torch",
+    "actor": "Chris Evans",
+    "alignment": "h",
+    "home": "-"
+   },
+   "reason": "Fox Fantastic Four (2005) Human Torch, killed by Cassandra Nova in Deadpool & Wolverine.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "dw",
+   "character": "johnny_storm_evans",
+   "role": "c",
+   "announced": false,
+   "reason": "Memorable cameo in the Void.",
+   "confidence": "high",
+   "source": null
+  }
+ ]
+}

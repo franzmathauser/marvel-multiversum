@@ -1,0 +1,598 @@
+{
+ "range": "1-22",
+ "checked_titles": [
+  "eyes",
+  "cap1",
+  "os_carter",
+  "xm_fc",
+  "xm_ow",
+  "capm",
+  "xm1",
+  "sm1",
+  "xm2",
+  "mweb",
+  "sm2",
+  "sm3",
+  "xm3",
+  "im1",
+  "im2",
+  "hulk",
+  "os_hammer",
+  "thor1",
+  "os_cons",
+  "av1",
+  "os_47",
+  "thor2"
+ ],
+ "corrections": [
+  {
+   "op": "new_character",
+   "character": {
+    "id": "bkai",
+    "name": "B'Kai",
+    "alias": "Memnon",
+    "actor": "Larry Herron (Stimme)",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Protagonist of Eyes of Wakanda ep. 2 'Legends and Lies'.",
+   "confidence": "medium"
+  },
+  {
+   "op": "add",
+   "title": "eyes",
+   "character": "bkai",
+   "role": "l",
+   "announced": false,
+   "reason": "Anthology: each of the 4 episodes has its own lead; Noni is only ep. 1. B'Kai/Memnon leads ep. 2.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Eyes_of_Wakanda"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "basha",
+    "name": "Basha",
+    "alias": "",
+    "actor": "Jacques Colimon (Stimme)",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Protagonist of Eyes of Wakanda ep. 3 'Lost and Found'.",
+   "confidence": "medium"
+  },
+  {
+   "op": "add",
+   "title": "eyes",
+   "character": "basha",
+   "role": "l",
+   "announced": false,
+   "reason": "Lead of ep. 3.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Eyes_of_Wakanda"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "tafari",
+    "name": "Tafari",
+    "alias": "",
+    "actor": "Zeke Alton (Stimme)",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Protagonist of Eyes of Wakanda ep. 4 'The Last Panther'.",
+   "confidence": "medium"
+  },
+  {
+   "op": "add",
+   "title": "eyes",
+   "character": "tafari",
+   "role": "l",
+   "announced": false,
+   "reason": "Lead of ep. 4.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Eyes_of_Wakanda"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "nkati",
+    "name": "Nkati",
+    "alias": "The Lion",
+    "actor": "Cress Williams (Stimme)",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "Main villain of Eyes of Wakanda ep. 1.",
+   "confidence": "medium"
+  },
+  {
+   "op": "add",
+   "title": "eyes",
+   "character": "nkati",
+   "role": "s",
+   "announced": false,
+   "reason": "Antagonist of ep. 1 (Noni's episode).",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Eyes_of_Wakanda"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "abraham_erskine",
+    "name": "Abraham Erskine",
+    "alias": "",
+    "actor": "Stanley Tucci",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Creator of the super-soldier serum, key supporting role in Captain America: The First Avenger.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "cap1",
+   "character": "abraham_erskine",
+   "role": "s",
+   "announced": false,
+   "reason": "Major supporting role (recruits Steve, administers serum, is killed).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "banshee_fox",
+    "name": "Sean Cassidy",
+    "alias": "Banshee",
+    "actor": "Caleb Landry Jones",
+    "alignment": "h",
+    "home": "x10o"
+   },
+   "reason": "One of the core young mutants recruited by Charles in X-Men: First Class.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "xm_fc",
+   "character": "banshee_fox",
+   "role": "s",
+   "announced": false,
+   "reason": "Member of the first X-Men team with real screen time (Cuba battle).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "kayla_silverfox",
+    "name": "Kayla Silverfox",
+    "alias": "",
+    "actor": "Lynn Collins",
+    "alignment": "h",
+    "home": "x10o"
+   },
+   "reason": "Logan's love interest, central to the plot of X-Men Origins: Wolverine.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "xm_ow",
+   "character": "kayla_silverfox",
+   "role": "s",
+   "announced": false,
+   "reason": "Main supporting character (Logan's partner; her 'death' drives the plot).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "gambit_fox",
+    "name": "Remy LeBeau",
+    "alias": "Gambit",
+    "actor": "Taylor Kitsch",
+    "alignment": "h",
+    "home": "x10o"
+   },
+   "reason": "Fox old-timeline Gambit; distinct variant from gambit_tatum (Channing Tatum, Deadpool & Wolverine).",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "xm_ow",
+   "character": "gambit_fox",
+   "role": "s",
+   "announced": false,
+   "reason": "Gambit (Taylor Kitsch) has substantial screen time; must not use gambit_tatum.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "mar_vell",
+    "name": "Mar-Vell / Wendy Lawson",
+    "alias": "",
+    "actor": "Annette Bening",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Kree scientist and Carol's mentor; plot-central in Captain Marvel (Bening also plays the Supreme Intelligence's form).",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "capm",
+   "character": "mar_vell",
+   "role": "s",
+   "announced": false,
+   "reason": "Central to Carol's backstory, appears in multiple flashback/memory scenes.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "char_fix",
+   "character": "monica_rambeau",
+   "field": "actor",
+   "value": "Akira Akbar / Teyonah Parris",
+   "reason": "In Captain Marvel (1995) Monica is played by child actress Akira Akbar; Teyonah Parris only from WandaVision on.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "ben_parker_raimi",
+    "name": "Ben Parker",
+    "alias": "",
+    "actor": "Cliff Robertson",
+    "alignment": "h",
+    "home": "raimi"
+   },
+   "reason": "Uncle Ben of the Raimi trilogy; his death is the core of Spider-Man (2002).",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "sm1",
+   "character": "ben_parker_raimi",
+   "role": "s",
+   "announced": false,
+   "reason": "Major supporting role; his murder motivates Peter.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "sm2",
+   "character": "ben_parker_raimi",
+   "role": "c",
+   "announced": false,
+   "reason": "Appears in Peter's vision/car scene.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "sm3",
+   "character": "ben_parker_raimi",
+   "role": "c",
+   "announced": false,
+   "reason": "Appears in flashback of his murder (Cliff Robertson's final film role).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "lady_deathstrike_fox",
+    "name": "Yuriko Oyama",
+    "alias": "Lady Deathstrike",
+    "actor": "Kelly Hu",
+    "alignment": "v",
+    "home": "x10o"
+   },
+   "reason": "Stryker's mind-controlled enforcer in X2, fights Wolverine in the climax.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "xm2",
+   "character": "lady_deathstrike_fox",
+   "role": "s",
+   "announced": false,
+   "reason": "Main henchwoman/villain with real screen time.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "pyro_fox",
+    "name": "John Allerdyce",
+    "alias": "Pyro",
+    "actor": "Aaron Stanford",
+    "alignment": "v",
+    "home": "x10o"
+   },
+   "reason": "Student who defects to Magneto in X2; Magneto's lieutenant in X3.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "xm2",
+   "character": "pyro_fox",
+   "role": "s",
+   "announced": false,
+   "reason": "Supporting role, defects to Magneto at the end.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "xm3",
+   "character": "pyro_fox",
+   "role": "s",
+   "announced": false,
+   "reason": "Magneto's Brotherhood lieutenant, fights Iceman in the finale.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "gwen_stacy_raimi",
+    "name": "Gwen Stacy",
+    "alias": "",
+    "actor": "Bryce Dallas Howard",
+    "alignment": "h",
+    "home": "raimi"
+   },
+   "reason": "Raimi-universe Gwen Stacy; distinct from gwen_stacy_webb (Emma Stone).",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "sm3",
+   "character": "gwen_stacy_raimi",
+   "role": "s",
+   "announced": false,
+   "reason": "Significant supporting role (Peter's lab partner, dances with symbiote Peter).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "ben_parker_ssu",
+    "name": "Ben Parker",
+    "alias": "",
+    "actor": "Adam Scott",
+    "alignment": "h",
+    "home": "ssu"
+   },
+   "reason": "Cassie's paramedic colleague in Madame Web; distinct variant from Raimi's Ben.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "mweb",
+   "character": "ben_parker_ssu",
+   "role": "s",
+   "announced": false,
+   "reason": "Supporting role with real screen time throughout the film.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "juggernaut_fox",
+    "name": "Cain Marko",
+    "alias": "Juggernaut",
+    "actor": "Vinnie Jones",
+    "alignment": "v",
+    "home": "x10o"
+   },
+   "reason": "Brotherhood member in X-Men: The Last Stand.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "xm3",
+   "character": "juggernaut_fox",
+   "role": "s",
+   "announced": false,
+   "reason": "Villain with real screen time (Alcatraz battle, chase of Leech).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "angel_fox",
+    "name": "Warren Worthington III",
+    "alias": "Angel",
+    "actor": "Ben Foster",
+    "alignment": "h",
+    "home": "x10o"
+   },
+   "reason": "Old-timeline Angel; his father's cure is the plot driver of The Last Stand.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "xm3",
+   "character": "angel_fox",
+   "role": "s",
+   "announced": false,
+   "reason": "Supporting role tied to the mutant-cure plot; saves his father in the finale.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "xm3",
+   "character": "moira_mactaggert",
+   "role": "c",
+   "announced": false,
+   "reason": "Post-credit scene: Moira MacTaggert (Olivia Williams) with Xavier's transferred consciousness.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "char_fix",
+   "character": "moira_mactaggert",
+   "field": "actor",
+   "value": "Olivia Williams / Rose Byrne",
+   "reason": "Olivia Williams plays Moira in X-Men: The Last Stand; Rose Byrne in First Class / Apocalypse.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "ho_yinsen",
+    "name": "Ho Yinsen",
+    "alias": "",
+    "actor": "Shaun Toub",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Tony's fellow captive who helps build the Mark I in Iron Man.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "im1",
+   "character": "ho_yinsen",
+   "role": "s",
+   "announced": false,
+   "reason": "Key supporting role in the cave act; saves Tony's life.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "av1",
+   "character": "pepper_potts",
+   "role": "c",
+   "announced": false,
+   "reason": "Pepper appears in Stark Tower scenes and the ending; missing from the list.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "char_fix",
+   "character": "thanos",
+   "field": "actor",
+   "value": "Damion Poitier / Josh Brolin",
+   "reason": "Thanos in The Avengers (2012) post-credit scene is played by Damion Poitier; Brolin from Guardians of the Galaxy on.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "laufey",
+    "name": "Laufey",
+    "alias": "",
+    "actor": "Colm Feore",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "King of the Frost Giants, Loki's biological father; antagonist in Thor.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "thor1",
+   "character": "laufey",
+   "role": "s",
+   "announced": false,
+   "reason": "Secondary villain with real screen time (Jotunheim battle, killed by Loki).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "bennie_pollack",
+    "name": "Benjamin Pollack",
+    "alias": "",
+    "actor": "Jesse Bradford",
+    "alignment": "a",
+    "home": "616"
+   },
+   "reason": "Title protagonist of the One-Shot Item 47.",
+   "confidence": "high"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "claire_wise",
+    "name": "Claire Wise",
+    "alias": "",
+    "actor": "Lizzy Caplan",
+    "alignment": "a",
+    "home": "616"
+   },
+   "reason": "Title protagonist of the One-Shot Item 47.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "os_47",
+   "character": "bennie_pollack",
+   "role": "l",
+   "announced": false,
+   "reason": "Bennie and Claire are the protagonists who use the Chitauri gun.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "os_47",
+   "character": "claire_wise",
+   "role": "l",
+   "announced": false,
+   "reason": "Co-protagonist.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "role",
+   "title": "os_47",
+   "character": "jasper_sitwell",
+   "role": "s",
+   "reason": "Sitwell is the S.H.I.E.L.D. agent tracking the couple, not the protagonist.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "collector",
+    "name": "Taneleer Tivan",
+    "alias": "The Collector",
+    "actor": "Benicio del Toro",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "Introduced in Thor: The Dark World mid-credit scene; also in GotG and Infinity War.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "thor2",
+   "character": "collector",
+   "role": "c",
+   "announced": false,
+   "reason": "Mid-credit scene: Sif and Volstagg hand him the Aether.",
+   "confidence": "high",
+   "source": null
+  }
+ ]
+}

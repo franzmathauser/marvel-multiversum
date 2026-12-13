@@ -1,0 +1,710 @@
+{
+ "range": "23-44",
+ "checked_titles": [
+  "wolv2",
+  "tasm1",
+  "im3",
+  "os_mand",
+  "cap2",
+  "dofp",
+  "gotg1",
+  "groot1",
+  "gotg2",
+  "groot2",
+  "tasm2",
+  "dd1",
+  "jj1",
+  "av2",
+  "antman",
+  "xm_apo",
+  "xm_dp",
+  "dd2",
+  "lc1",
+  "if1",
+  "def",
+  "dp1"
+ ],
+ "corrections": [
+  {
+   "op": "char_fix",
+   "character": "cassie_lang",
+   "field": "actor",
+   "value": "Abby Ryder Fortson / Emma Fuhrmann / Kathryn Newton",
+   "reason": "Cassie is played by Abby Ryder Fortson in Ant-Man and Ant-Man and the Wasp (both assigned), Emma Fuhrmann in Endgame, Kathryn Newton only from Quantumania on; actor field currently lists only Newton",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "antman",
+   "character": "cassie_lang",
+   "role": "s",
+   "announced": false,
+   "reason": "Scott's daughter Cassie (Abby Ryder Fortson) is a central supporting character of Ant-Man; missing",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "antman",
+   "character": "steve_rogers",
+   "role": "c",
+   "announced": false,
+   "reason": "Mid-credits scene (Civil War footage): Steve Rogers with Sam and Bucky",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "antman",
+   "character": "bucky_barnes",
+   "role": "c",
+   "announced": false,
+   "reason": "Mid-credits scene: Bucky captured, with Steve and Sam",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "antman",
+   "character": "peggy_carter",
+   "role": "c",
+   "announced": false,
+   "reason": "1989 opening scene at S.H.I.E.L.D. (Hayley Atwell)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "antman",
+   "character": "howard_stark",
+   "role": "c",
+   "announced": false,
+   "reason": "1989 opening scene (John Slattery)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "antman",
+   "character": "janet_van_dyne",
+   "role": "c",
+   "announced": false,
+   "reason": "Flashback of Janet as the Wasp going subatomic (Hayley Lovitt)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "luis",
+    "name": "Luis",
+    "alias": "",
+    "actor": "Michael Peña",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Scott's ex-cellmate and main comic-relief supporting character in Ant-Man and Ant-Man and the Wasp (also add antwasp:s)",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "antman",
+   "character": "luis",
+   "role": "s",
+   "announced": false,
+   "reason": "Major supporting character (see new_character luis)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "role",
+   "title": "cap2",
+   "character": "bucky_barnes",
+   "role": "l",
+   "reason": "Title character (The Winter Soldier); per role definition lead = title character",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
+  },
+  {
+   "op": "add",
+   "title": "cap2",
+   "character": "wanda_maximoff",
+   "role": "c",
+   "announced": false,
+   "reason": "Mid-credits scene in Strucker's lab (Elizabeth Olsen)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "cap2",
+   "character": "pietro_maximoff",
+   "role": "c",
+   "announced": false,
+   "reason": "Mid-credits scene in Strucker's lab (Aaron Taylor-Johnson)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "role",
+   "title": "xm_apo",
+   "character": "apocalypse",
+   "role": "l",
+   "reason": "Title character and main antagonist of X-Men: Apocalypse; currently only supporting",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/X-Men:_Apocalypse"
+  },
+  {
+   "op": "add",
+   "title": "xm_apo",
+   "character": "havok_fox",
+   "role": "s",
+   "announced": false,
+   "reason": "Alex Summers (Lucas Till) is main cast in Apocalypse (dies in the mansion explosion)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "psylocke_fox",
+    "name": "Betsy Braddock",
+    "alias": "Psylocke",
+    "actor": "Olivia Munn",
+    "alignment": "v",
+    "home": "x10n"
+   },
+   "reason": "One of Apocalypse's four horsemen with substantial screen time in X-Men: Apocalypse",
+   "confidence": "medium"
+  },
+  {
+   "op": "add",
+   "title": "xm_apo",
+   "character": "psylocke_fox",
+   "role": "s",
+   "announced": false,
+   "reason": "Horseman of Apocalypse (Olivia Munn)",
+   "confidence": "medium",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "angel_fox",
+    "name": "Warren Worthington III",
+    "alias": "Angel / Archangel",
+    "actor": "Ben Foster / Ben Hardy",
+    "alignment": "v",
+    "home": "x10o"
+   },
+   "reason": "Horseman of Apocalypse (Ben Hardy); same Fox id pattern as Xavier etc. (Ben Foster in X-Men: The Last Stand, could also be added to xm3)",
+   "confidence": "medium"
+  },
+  {
+   "op": "add",
+   "title": "xm_apo",
+   "character": "angel_fox",
+   "role": "s",
+   "announced": false,
+   "reason": "Horseman of Apocalypse (Ben Hardy)",
+   "confidence": "medium",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "dofp",
+   "character": "apocalypse",
+   "role": "c",
+   "announced": false,
+   "reason": "Post-credits scene: young En Sabah Nur building pyramids (Brendan Pedder)",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/X-Men:_Days_of_Future_Past"
+  },
+  {
+   "op": "add",
+   "title": "dofp",
+   "character": "havok_fox",
+   "role": "c",
+   "announced": false,
+   "reason": "Alex Summers (Lucas Till) appears in the 1973 Vietnam base scene",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/X-Men:_Days_of_Future_Past"
+  },
+  {
+   "op": "add",
+   "title": "os_mand",
+   "character": "justin_hammer",
+   "role": "c",
+   "announced": false,
+   "reason": "Justin Hammer (Sam Rockwell) appears in Seagate prison in All Hail the King",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Marvel_One-Shot:_All_Hail_the_King"
+  },
+  {
+   "op": "add",
+   "title": "groot2",
+   "character": "rocket",
+   "role": "c",
+   "announced": false,
+   "reason": "Rocket appears in S1E5 'Magnum Opus' (nearly sucked out of the ship, saved by Groot)",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/I_Am_Groot"
+  },
+  {
+   "op": "add",
+   "title": "groot2",
+   "character": "uatu",
+   "role": "c",
+   "announced": false,
+   "reason": "The Watcher (Jeffrey Wright) narrates S2E5 'Groot and the Great Prophecy'",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/I_Am_Groot"
+  },
+  {
+   "op": "add",
+   "title": "av2",
+   "character": "maria_hill",
+   "role": "s",
+   "announced": false,
+   "reason": "Maria Hill (Cobie Smulders) appears throughout (Avengers Tower, party, Sokovia, compound)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "av2",
+   "character": "erik_selvig",
+   "role": "c",
+   "announced": false,
+   "reason": "Thor visits Selvig to find the Water of Sights",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "av2",
+   "character": "peggy_carter",
+   "role": "c",
+   "announced": false,
+   "reason": "Peggy appears in Steve's Wanda-induced vision (Hayley Atwell)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "av2",
+   "character": "heimdall",
+   "role": "c",
+   "announced": false,
+   "reason": "Heimdall appears in Thor's Wanda-induced vision (Idris Elba)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "jj1",
+   "character": "claire_temple",
+   "role": "c",
+   "announced": false,
+   "reason": "Claire Temple (Rosario Dawson) appears in the season finale 'AKA Smile'",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "will_simpson",
+    "name": "Will Simpson",
+    "alias": "Nuke",
+    "actor": "Wil Traval",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "Main cast of Jessica Jones S1, becomes the season's secondary antagonist",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "jj1",
+   "character": "will_simpson",
+   "role": "s",
+   "announced": false,
+   "reason": "Series regular / secondary antagonist of S1",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "malcolm_ducasse",
+    "name": "Malcolm Ducasse",
+    "alias": "",
+    "actor": "Eka Darville",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Main cast of Jessica Jones S1-3 and The Defenders (Jessica's neighbour/assistant)",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "jj1",
+   "character": "malcolm_ducasse",
+   "role": "s",
+   "announced": false,
+   "reason": "Series regular",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "def",
+   "character": "malcolm_ducasse",
+   "role": "s",
+   "announced": false,
+   "reason": "Main cast of The Defenders",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/The_Defenders_(miniseries)"
+  },
+  {
+   "op": "add",
+   "title": "def",
+   "character": "jeri_hogarth",
+   "role": "c",
+   "announced": false,
+   "reason": "Jeri Hogarth (Carrie-Anne Moss) guest-stars in The Defenders",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/The_Defenders_(miniseries)"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "bakuto",
+    "name": "Bakuto",
+    "alias": "",
+    "actor": "Ramón Rodríguez",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "Hand leader in Iron Fist S1 (recurring antagonist) and main cast/finger of the Hand in The Defenders",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "if1",
+   "character": "bakuto",
+   "role": "s",
+   "announced": false,
+   "reason": "Main Hand antagonist of the second half of Iron Fist S1",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "def",
+   "character": "bakuto",
+   "role": "s",
+   "announced": false,
+   "reason": "Main cast, one of the five fingers of the Hand",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/The_Defenders_(miniseries)"
+  },
+  {
+   "op": "add",
+   "title": "dd2",
+   "character": "jeri_hogarth",
+   "role": "c",
+   "announced": false,
+   "reason": "Jeri Hogarth (Carrie-Anne Moss) guest appearance recruiting Foggy",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Daredevil_season_2"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "ben_urich",
+    "name": "Ben Urich",
+    "alias": "",
+    "actor": "Vondie Curtis-Hall",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Main cast of Daredevil S1 (reporter investigating Fisk)",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "dd1",
+   "character": "ben_urich",
+   "role": "s",
+   "announced": false,
+   "reason": "Series regular of DD S1",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "james_wesley",
+    "name": "James Wesley",
+    "alias": "",
+    "actor": "Toby Leonard Moore",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "Main cast of Daredevil S1, Fisk's right-hand man",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "dd1",
+   "character": "james_wesley",
+   "role": "s",
+   "announced": false,
+   "reason": "Series regular of DD S1",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "shades",
+    "name": "Hernan Alvarez",
+    "alias": "Shades",
+    "actor": "Theo Rossi",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "Main cast and core antagonist in Luke Cage S1 and S2 (also add lc2:s)",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "lc1",
+   "character": "shades",
+   "role": "s",
+   "announced": false,
+   "reason": "Series regular / antagonist of Luke Cage S1",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "joy_meachum",
+    "name": "Joy Meachum",
+    "alias": "",
+    "actor": "Jessica Stroup",
+    "alignment": "a",
+    "home": "616"
+   },
+   "reason": "Main cast of Iron Fist S1 and S2",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "if1",
+   "character": "joy_meachum",
+   "role": "s",
+   "announced": false,
+   "reason": "Series regular of Iron Fist S1",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "shingen_yashida",
+    "name": "Shingen Yashida",
+    "alias": "",
+    "actor": "Hiroyuki Sanada",
+    "alignment": "v",
+    "home": "x10o"
+   },
+   "reason": "Mariko's father and one of the main antagonists of The Wolverine",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "wolv2",
+   "character": "shingen_yashida",
+   "role": "s",
+   "announced": false,
+   "reason": "Main antagonist (with Viper and Silver Samurai)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "ben_parker_webb",
+    "name": "Ben Parker",
+    "alias": "",
+    "actor": "Martin Sheen",
+    "alignment": "h",
+    "home": "webb"
+   },
+   "reason": "Uncle Ben, major supporting character in The Amazing Spider-Man (his death drives Peter's arc)",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "tasm1",
+   "character": "ben_parker_webb",
+   "role": "s",
+   "announced": false,
+   "reason": "Uncle Ben (Martin Sheen)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "rhino_webb",
+    "name": "Aleksei Sytsevich",
+    "alias": "Rhino",
+    "actor": "Paul Giamatti",
+    "alignment": "v",
+    "home": "webb"
+   },
+   "reason": "Rhino of the Webb universe (distinct from Nivola's SSU Rhino aleksei_sytsevich_ssu); appears in opening chase and final scene of TASM2",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "tasm2",
+   "character": "rhino_webb",
+   "role": "s",
+   "announced": false,
+   "reason": "Billed villain, opening chase and finale (short screen time; c also defensible)",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "maya_hansen",
+    "name": "Maya Hansen",
+    "alias": "",
+    "actor": "Rebecca Hall",
+    "alignment": "a",
+    "home": "616"
+   },
+   "reason": "Extremis co-creator, major supporting character in Iron Man 3",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "im3",
+   "character": "maya_hansen",
+   "role": "s",
+   "announced": false,
+   "reason": "Major supporting character",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "harley_keener",
+    "name": "Harley Keener",
+    "alias": "",
+    "actor": "Ty Simpkins",
+    "alignment": "h",
+    "home": "616"
+   },
+   "reason": "Major supporting character in Iron Man 3, returns at Tony's funeral in Endgame (eg:c)",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "im3",
+   "character": "harley_keener",
+   "role": "s",
+   "announced": false,
+   "reason": "Major supporting character",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "collector",
+    "name": "Taneleer Tivan",
+    "alias": "The Collector",
+    "actor": "Benicio del Toro",
+    "alignment": "a",
+    "home": "616"
+   },
+   "reason": "Key scene and mid-credits scene in Guardians of the Galaxy; also Thor: The Dark World mid-credits and Infinity War",
+   "confidence": "medium"
+  },
+  {
+   "op": "add",
+   "title": "gotg1",
+   "character": "collector",
+   "role": "s",
+   "announced": false,
+   "reason": "Exposition scene on Knowhere plus post-credits scene",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "gotg1",
+   "character": "kraglin",
+   "role": "s",
+   "announced": false,
+   "reason": "Kraglin (Sean Gunn) is Yondu's first mate throughout GotG1; consistent with gotg2",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "weasel",
+    "name": "Weasel",
+    "alias": "",
+    "actor": "T. J. Miller",
+    "alignment": "h",
+    "home": "x10n"
+   },
+   "reason": "Wade's friend, main supporting character in Deadpool and Deadpool 2",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "dp1",
+   "character": "weasel",
+   "role": "s",
+   "announced": false,
+   "reason": "Main supporting character",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "angel_dust",
+    "name": "Angel Dust",
+    "alias": "",
+    "actor": "Gina Carano",
+    "alignment": "v",
+    "home": "x10n"
+   },
+   "reason": "Ajax's henchwoman, secondary villain in Deadpool (fights Colossus)",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "dp1",
+   "character": "angel_dust",
+   "role": "s",
+   "announced": false,
+   "reason": "Secondary villain",
+   "confidence": "high",
+   "source": null
+  }
+ ]
+}

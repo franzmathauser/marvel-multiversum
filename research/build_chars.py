@@ -8,7 +8,7 @@ tony_stark|Tony Stark|Iron Man|Robert Downey Jr.|h|616
 steve_rogers|Steve Rogers|Captain America|Chris Evans|h|616
 peggy_carter|Peggy Carter||Hayley Atwell|h|616
 bucky_barnes|Bucky Barnes|Winter Soldier|Sebastian Stan|h|616
-red_skull|Johann Schmidt|Red Skull|Hugo Weaving|v|616
+red_skull|Johann Schmidt|Red Skull|Hugo Weaving / Ross Marquand|v|616
 arnim_zola|Arnim Zola||Toby Jones|v|616
 howard_stark|Howard Stark||Dominic Cooper / John Slattery|h|616
 nick_fury|Nick Fury||Samuel L. Jackson|h|616
@@ -19,7 +19,7 @@ talos|Talos||Ben Mendelsohn|h|616
 yon_rogg|Yon-Rogg||Jude Law|v|616
 supreme_intelligence|Supreme Intelligence||Annette Bening|v|616
 maria_rambeau|Maria Rambeau||Lashana Lynch|h|616
-monica_rambeau|Monica Rambeau|Photon|Teyonah Parris|h|616
+monica_rambeau|Monica Rambeau|Photon|Akira Akbar / Teyonah Parris|h|616
 ronan|Ronan|Ronan der Ankläger|Lee Pace|v|616
 james_rhodes|James Rhodes|War Machine|Terrence Howard / Don Cheadle|h|616
 pepper_potts|Pepper Potts|Rescue|Gwyneth Paltrow|h|616
@@ -59,7 +59,7 @@ rocket|Rocket||Bradley Cooper (Stimme)|h|616
 groot|Groot||Vin Diesel (Stimme)|h|616
 nebula|Nebula||Karen Gillan|a|616
 yondu|Yondu Udonta||Michael Rooker|a|616
-thanos|Thanos||Josh Brolin|v|616
+thanos|Thanos||Damion Poitier / Josh Brolin|v|616
 ego|Ego||Kurt Russell|v|616
 mantis|Mantis||Pom Klementieff|h|616
 ayesha|Ayesha||Elizabeth Debicki|v|616
@@ -82,8 +82,8 @@ lilia_calderu|Lilia Calderu||Patti LuPone|h|616
 scott_lang|Scott Lang|Ant-Man|Paul Rudd|h|616
 hope_van_dyne|Hope van Dyne|Wasp|Evangeline Lilly|h|616
 hank_pym|Hank Pym||Michael Douglas|h|616
-janet_van_dyne|Janet van Dyne||Michelle Pfeiffer|h|616
-cassie_lang|Cassie Lang||Kathryn Newton|h|616
+janet_van_dyne|Janet van Dyne||Hayley Lovitt / Michelle Pfeiffer|h|616
+cassie_lang|Cassie Lang||Abby Ryder Fortson / Emma Fuhrmann / Kathryn Newton|h|616
 darren_cross|Darren Cross|Yellowjacket / M.O.D.O.K.|Corey Stoll|v|616
 ava_starr|Ava Starr|Ghost|Hannah John-Kamen|a|616
 kang|Kang|Kang der Eroberer|Jonathan Majors|v|-
@@ -243,6 +243,39 @@ curtis_hoyle|Curtis Hoyle||Jason R. Moore|h|616
 amy_bendix|Amy Bendix||Giorgia Whigham|h|616
 john_pilgrim|John Pilgrim||Josh Stewart|v|616
 ma_gnucci|Isabella „Ma“ Gnucci||Judith Light|v|616
+bkai|B'Kai|Memnon|Larry Herron (Stimme)|h|616
+basha|Basha||Jacques Colimon (Stimme)|h|616
+tafari|Tafari||Zeke Alton (Stimme)|h|616
+nkati|Nkati|The Lion|Cress Williams (Stimme)|v|616
+abraham_erskine|Abraham Erskine||Stanley Tucci|h|616
+mar_vell|Mar-Vell / Wendy Lawson||Annette Bening|h|616
+ho_yinsen|Ho Yinsen||Shaun Toub|h|616
+laufey|Laufey||Colm Feore|v|616
+bennie_pollack|Benjamin Pollack||Jesse Bradford|a|616
+claire_wise|Claire Wise||Lizzy Caplan|a|616
+collector|Taneleer Tivan|The Collector|Benicio del Toro|v|616
+luis|Luis||Michael Peña|h|616
+will_simpson|Will Simpson|Nuke|Wil Traval|v|616
+malcolm_ducasse|Malcolm Ducasse||Eka Darville|h|616
+bakuto|Bakuto||Ramón Rodríguez|v|616
+ben_urich|Ben Urich||Vondie Curtis-Hall|h|616
+james_wesley|James Wesley||Toby Leonard Moore|v|616
+shades|Hernan Alvarez|Shades|Theo Rossi|v|616
+joy_meachum|Joy Meachum||Jessica Stroup|a|616
+maya_hansen|Maya Hansen||Rebecca Hall|a|616
+harley_keener|Harley Keener||Ty Simpkins|h|616
+william_rawlins|William Rawlins|Agent Orange|Paul Schulze|v|616
+bill_foster|Bill Foster||Laurence Fishburne|h|616
+eleanor_bishop|Eleanor Bishop||Vera Farmiga|v|616
+jean_grey_sink|Jean Grey||Sadie Sink|a|616
+bill_metzger|Bill Metzger||Tramell Tillman|v|616
+jocasta|Jo Carrington|Jocasta|T'Nia Miller|v|616
+paladin|Paul Denning|Paladin|Todd Stashwick|a|616
+mr_charles|Mr. Charles||Matthew Lillard|v|616
+jack_duquesne|Jack Duquesne|Swordsman|Tony Dalton|h|616
+kirsten_mcduffie|Kirsten McDuffie||Nikki M. James|h|616
+jennifer_kale|Jennifer Kale||Sasheer Zamata|h|616
+alice_wu_gulliver|Alice Wu-Gulliver||Ali Ahn|h|616
 victor_von_doom|Victor von Doom|Doctor Doom|Robert Downey Jr.|v|-
 reed_richards_828|Reed Richards|Mister Fantastic|Pedro Pascal|h|828
 sue_storm_828|Sue Storm|Invisible Woman|Vanessa Kirby|h|828
@@ -274,15 +307,24 @@ william_stryker|William Stryker||Brian Cox / Danny Huston / Josh Helman|v|x10o
 sebastian_shaw|Sebastian Shaw||Kevin Bacon|v|x10o
 emma_frost_fox|Emma Frost||January Jones|v|x10o
 havok_fox|Alex Summers|Havok|Lucas Till|h|x10o
-moira_mactaggert|Moira MacTaggert||Rose Byrne|h|x10o
+moira_mactaggert|Moira MacTaggert||Olivia Williams / Rose Byrne|h|x10o
 bolivar_trask|Bolivar Trask||Peter Dinklage|v|x10o
 quicksilver_fox|Peter Maximoff|Quicksilver|Evan Peters|h|x10n
-apocalypse|En Sabah Nur|Apocalypse|Oscar Isaac|v|x10n
+apocalypse|En Sabah Nur|Apocalypse|Brendan Pedder / Oscar Isaac|v|x10n
 vuk|Vuk||Jessica Chastain|v|-
 yashida|Ichirō Yashida|Silver Samurai|Hal Yamanouchi|v|x10o
 mariko_yashida|Mariko Yashida||Tao Okamoto|h|x10o
 yukio|Yukio||Rila Fukushima|h|x10o
 viper_fox|Viper||Svetlana Khodchenkova|v|x10o
+banshee_fox|Sean Cassidy|Banshee|Caleb Landry Jones|h|x10o
+kayla_silverfox|Kayla Silverfox||Lynn Collins|h|x10o
+gambit_fox|Remy LeBeau|Gambit|Taylor Kitsch|h|x10o
+lady_deathstrike_fox|Yuriko Oyama|Lady Deathstrike|Kelly Hu|v|x10o
+pyro_fox|John Allerdyce|Pyro|Aaron Stanford|v|x10o
+juggernaut_fox|Cain Marko|Juggernaut|Vinnie Jones / Ryan Reynolds (Stimme, Motion Capture)|v|x10o
+angel_fox|Warren Worthington III|Angel|Ben Foster / Ben Hardy|h|x10o
+psylocke_fox|Elizabeth Braddock|Psylocke|Olivia Munn|v|x10n
+shingen_yashida|Shingen Yashida||Hiroyuki Sanada|v|x10o
 laura_kinney|Laura Kinney|X-23|Dafne Keen|h|x10n
 donald_pierce|Donald Pierce||Boyd Holbrook|v|x10n
 caliban_fox|Caliban||Stephen Merchant|h|x10n
@@ -302,6 +344,9 @@ rahne_sinclair|Rahne Sinclair|Wolfsbane|Maisie Williams|h|x10n
 sam_guthrie|Sam Guthrie|Cannonball|Charlie Heaton|h|x10n
 roberto_da_costa|Roberto da Costa|Sunspot|Henry Zaga|h|x10n
 cecilia_reyes|Cecilia Reyes||Alice Braga|a|x10n
+weasel|Weasel||T. J. Miller|h|x10n
+angel_dust|Angel Dust||Gina Carano|v|x10n
+zander_rice|Zander Rice||Richard E. Grant|v|x10n
 peter_parker_maguire|Peter Parker|Spider-Man|Tobey Maguire|h|raimi
 mary_jane_raimi|Mary Jane Watson||Kirsten Dunst|h|raimi
 harry_osborn_raimi|Harry Osborn|New Goblin|James Franco|a|raimi
@@ -311,6 +356,8 @@ jjj_raimi|J. Jonah Jameson||J. K. Simmons|a|raimi
 otto_octavius_raimi|Otto Octavius|Doc Ock|Alfred Molina|v|raimi
 flint_marko_raimi|Flint Marko|Sandman|Thomas Haden Church|v|raimi
 eddie_brock_grace|Eddie Brock|Venom|Topher Grace|v|raimi
+ben_parker_raimi|Ben Parker||Cliff Robertson|h|raimi
+gwen_stacy_raimi|Gwen Stacy||Bryce Dallas Howard|h|raimi
 peter_parker_garfield|Peter Parker|Spider-Man|Andrew Garfield|h|webb
 gwen_stacy_webb|Gwen Stacy||Emma Stone|h|webb
 curt_connors_webb|Curt Connors|Lizard|Rhys Ifans|v|webb
@@ -318,6 +365,8 @@ george_stacy|George Stacy||Denis Leary|h|webb
 may_parker_webb|May Parker||Sally Field|h|webb
 harry_osborn_webb|Harry Osborn|Green Goblin|Dane DeHaan|v|webb
 max_dillon_webb|Max Dillon|Electro|Jamie Foxx|v|webb
+ben_parker_webb|Ben Parker||Martin Sheen|h|webb
+rhino_webb|Aleksei Sytsevich|Rhino|Paul Giamatti|v|webb
 eddie_brock_hardy|Eddie Brock|Venom|Tom Hardy|a|ssu
 anne_weying|Anne Weying||Michelle Williams|h|ssu
 carlton_drake|Carlton Drake|Riot|Riz Ahmed|v|ssu
@@ -325,6 +374,10 @@ cletus_kasady|Cletus Kasady|Carnage|Woody Harrelson|v|ssu
 frances_barrison|Frances Barrison|Shriek|Naomie Harris|v|ssu
 patrick_mulligan|Patrick Mulligan|Toxin|Stephen Graham|h|ssu
 knull|Knull||Andy Serkis|v|-
+blade_knight|Eric Brooks|Blade Knight|Todd Williams (Stimme)|h|-
+blade_snipes|Eric Brooks|Blade|Wesley Snipes|h|-
+elektra_garner|Elektra Natchios|Elektra|Jennifer Garner|a|-
+johnny_storm_evans|Johnny Storm|Human Torch|Chris Evans|h|-
 rex_strickland|Rex Strickland||Chiwetel Ejiofor|a|ssu
 michael_morbius|Michael Morbius||Jared Leto|a|ssu
 milo_morbius|Lucien „Milo“||Matt Smith|v|ssu
@@ -339,6 +392,9 @@ nikolai_kravinoff|Nikolai Kravinoff||Russell Crowe|v|ssu
 dmitri_smerdyakov|Dmitri Smerdyakov|Chameleon|Fred Hechinger|v|ssu
 aleksei_sytsevich_ssu|Aleksei Sytsevich|Rhino|Alessandro Nivola|v|ssu
 calypso|Calypso||Ariana DeBose|h|ssu
+ben_parker_ssu|Ben Parker||Adam Scott|h|ssu
+teddy_paine|Teddy Paine||Juno Temple|h|ssu
+the_foreigner|The Foreigner||Christopher Abbott|v|ssu
 miles_morales|Miles Morales|Spider-Man|Shameik Moore (Stimme)|h|sv
 peter_b_parker|Peter B. Parker|Spider-Man|Jake Johnson (Stimme)|h|sv
 gwen_stacy_sv|Gwen Stacy|Spider-Woman|Hailee Steinfeld (Stimme)|h|sv
@@ -354,124 +410,127 @@ spot|Jonathan Ohnn|The Spot|Jason Schwartzman (Stimme)|v|sv
 hobie_brown|Hobie Brown|Spider-Punk|Daniel Kaluuya (Stimme)|h|sv
 pavitr_prabhakar|Pavitr Prabhakar|Spider-Man India|Karan Soni (Stimme)|h|sv
 jessica_drew|Jessica Drew|Spider-Woman|Issa Rae (Stimme)|h|sv
+george_stacy_sv|George Stacy||Shea Whigham (Stimme)|h|sv
+miles_g_morales|Miles G. Morales|Prowler|Jharrel Jerome (Stimme)|v|sv
 """
 
 # title -> "char:role ..." role l/s/c ; trailing ? = announced
 A = {
-"eyes": "noni:l",
-"cap1": "steve_rogers:l peggy_carter:s bucky_barnes:s red_skull:s howard_stark:s arnim_zola:s nick_fury:c",
+"eyes": "noni:l bkai:l basha:l tafari:l nkati:s",
+"cap1": "steve_rogers:l peggy_carter:s bucky_barnes:s red_skull:s howard_stark:s arnim_zola:s abraham_erskine:s nick_fury:c",
 "os_carter": "peggy_carter:l howard_stark:c",
-"xm_fc": "charles_xavier_fox:l magneto_fox:l mystique_fox:s beast_fox:s sebastian_shaw:s emma_frost_fox:s havok_fox:s moira_mactaggert:s logan_fox:c",
-"xm_ow": "logan_fox:l sabretooth_fox:s william_stryker:s wade_wilson:s charles_xavier_fox:c",
-"capm": "carol_danvers:l nick_fury:s talos:s yon_rogg:s maria_rambeau:s monica_rambeau:s supreme_intelligence:s ronan:s phil_coulson:s steve_rogers:c natasha_romanoff:c bruce_banner:c james_rhodes:c",
+"xm_fc": "charles_xavier_fox:l magneto_fox:l mystique_fox:s beast_fox:s sebastian_shaw:s emma_frost_fox:s havok_fox:s moira_mactaggert:s banshee_fox:s logan_fox:c",
+"xm_ow": "logan_fox:l sabretooth_fox:s william_stryker:s wade_wilson:s kayla_silverfox:s gambit_fox:s charles_xavier_fox:c",
+"capm": "carol_danvers:l nick_fury:s talos:s yon_rogg:s maria_rambeau:s monica_rambeau:s supreme_intelligence:s ronan:s phil_coulson:s mar_vell:s steve_rogers:c natasha_romanoff:c bruce_banner:c james_rhodes:c",
 "xm1": "logan_fox:l rogue_fox:l charles_xavier_fox:s magneto_fox:s jean_grey_fox:s cyclops_fox:s storm_fox:s mystique_fox:s sabretooth_fox:s iceman_fox:s",
-"sm1": "peter_parker_maguire:l norman_osborn_raimi:s mary_jane_raimi:s harry_osborn_raimi:s may_parker_raimi:s jjj_raimi:s",
-"xm2": "logan_fox:l charles_xavier_fox:s magneto_fox:s jean_grey_fox:s cyclops_fox:s storm_fox:s mystique_fox:s nightcrawler_fox:s rogue_fox:s iceman_fox:s william_stryker:s",
-"mweb": "cassandra_webb:l ezekiel_sims:s julia_carpenter:s mattie_franklin:s anya_corazon:s",
-"sm2": "peter_parker_maguire:l otto_octavius_raimi:s mary_jane_raimi:s harry_osborn_raimi:s may_parker_raimi:s jjj_raimi:s norman_osborn_raimi:c",
-"sm3": "peter_parker_maguire:l mary_jane_raimi:s harry_osborn_raimi:s flint_marko_raimi:s eddie_brock_grace:s may_parker_raimi:s jjj_raimi:s norman_osborn_raimi:c",
-"xm3": "logan_fox:l jean_grey_fox:s charles_xavier_fox:s magneto_fox:s storm_fox:s beast_fox:s rogue_fox:s iceman_fox:s kitty_pryde_fox:s mystique_fox:s cyclops_fox:s",
-"im1": "tony_stark:l pepper_potts:s obadiah_stane:s james_rhodes:s happy_hogan:s phil_coulson:s nick_fury:c",
+"sm1": "peter_parker_maguire:l norman_osborn_raimi:s mary_jane_raimi:s harry_osborn_raimi:s may_parker_raimi:s jjj_raimi:s ben_parker_raimi:s",
+"xm2": "logan_fox:l charles_xavier_fox:s magneto_fox:s jean_grey_fox:s cyclops_fox:s storm_fox:s mystique_fox:s nightcrawler_fox:s rogue_fox:s iceman_fox:s william_stryker:s lady_deathstrike_fox:s pyro_fox:s",
+"mweb": "cassandra_webb:l ezekiel_sims:s julia_carpenter:s mattie_franklin:s anya_corazon:s ben_parker_ssu:s",
+"sm2": "peter_parker_maguire:l otto_octavius_raimi:s mary_jane_raimi:s harry_osborn_raimi:s may_parker_raimi:s jjj_raimi:s norman_osborn_raimi:c ben_parker_raimi:c",
+"sm3": "peter_parker_maguire:l mary_jane_raimi:s harry_osborn_raimi:s flint_marko_raimi:s eddie_brock_grace:s may_parker_raimi:s jjj_raimi:s gwen_stacy_raimi:s norman_osborn_raimi:c ben_parker_raimi:c",
+"xm3": "logan_fox:l jean_grey_fox:s charles_xavier_fox:s magneto_fox:s storm_fox:s beast_fox:s rogue_fox:s iceman_fox:s kitty_pryde_fox:s mystique_fox:s cyclops_fox:s pyro_fox:s juggernaut_fox:s angel_fox:s moira_mactaggert:c",
+"im1": "tony_stark:l pepper_potts:s obadiah_stane:s james_rhodes:s happy_hogan:s phil_coulson:s ho_yinsen:s nick_fury:c",
 "im2": "tony_stark:l pepper_potts:s james_rhodes:s natasha_romanoff:s ivan_vanko:s justin_hammer:s nick_fury:s happy_hogan:s phil_coulson:s howard_stark:s",
 "hulk": "bruce_banner:l betty_ross:s thaddeus_ross:s emil_blonsky:s samuel_sterns:s tony_stark:c",
 "os_hammer": "phil_coulson:l",
-"thor1": "thor:l loki:s odin:s jane_foster:s erik_selvig:s darcy_lewis:s heimdall:s frigga:s sif:s phil_coulson:s clint_barton:c nick_fury:c",
+"thor1": "thor:l loki:s odin:s jane_foster:s erik_selvig:s darcy_lewis:s heimdall:s frigga:s sif:s phil_coulson:s laufey:s clint_barton:c nick_fury:c",
 "os_cons": "phil_coulson:l jasper_sitwell:l tony_stark:c thaddeus_ross:c",
-"av1": "tony_stark:l steve_rogers:l thor:l natasha_romanoff:l bruce_banner:l clint_barton:l loki:s nick_fury:s phil_coulson:s maria_hill:s erik_selvig:s thanos:c",
-"os_47": "jasper_sitwell:l",
-"thor2": "thor:l loki:s jane_foster:s malekith:s odin:s frigga:s heimdall:s darcy_lewis:s erik_selvig:s sif:s",
-"wolv2": "logan_fox:l mariko_yashida:s yukio:s yashida:s viper_fox:s jean_grey_fox:s charles_xavier_fox:c magneto_fox:c",
-"tasm1": "peter_parker_garfield:l gwen_stacy_webb:s curt_connors_webb:s george_stacy:s may_parker_webb:s",
-"im3": "tony_stark:l pepper_potts:s james_rhodes:s aldrich_killian:s trevor_slattery:s happy_hogan:s bruce_banner:c",
-"os_mand": "trevor_slattery:l",
-"cap2": "steve_rogers:l natasha_romanoff:l sam_wilson:s bucky_barnes:s nick_fury:s alexander_pierce:s brock_rumlow:s maria_hill:s sharon_carter:s arnim_zola:s jasper_sitwell:s peggy_carter:c",
-"dofp": "logan_fox:l charles_xavier_fox:l magneto_fox:s mystique_fox:s beast_fox:s bolivar_trask:s quicksilver_fox:s storm_fox:s kitty_pryde_fox:s iceman_fox:s william_stryker:s jean_grey_fox:c cyclops_fox:c rogue_fox:c",
-"gotg1": "peter_quill:l gamora:l drax:l rocket:l groot:l ronan:s nebula:s yondu:s thanos:c",
+"av1": "tony_stark:l steve_rogers:l thor:l natasha_romanoff:l bruce_banner:l clint_barton:l loki:s nick_fury:s phil_coulson:s maria_hill:s erik_selvig:s thanos:c pepper_potts:c",
+"os_47": "jasper_sitwell:s bennie_pollack:l claire_wise:l",
+"thor2": "thor:l loki:s jane_foster:s malekith:s odin:s frigga:s heimdall:s darcy_lewis:s erik_selvig:s sif:s collector:c",
+"wolv2": "logan_fox:l mariko_yashida:s yukio:s yashida:s viper_fox:s jean_grey_fox:s shingen_yashida:s charles_xavier_fox:c magneto_fox:c",
+"tasm1": "peter_parker_garfield:l gwen_stacy_webb:s curt_connors_webb:s george_stacy:s may_parker_webb:s ben_parker_webb:s",
+"im3": "tony_stark:l pepper_potts:s james_rhodes:s aldrich_killian:s trevor_slattery:s happy_hogan:s maya_hansen:s harley_keener:s bruce_banner:c",
+"os_mand": "trevor_slattery:l justin_hammer:c",
+"cap2": "steve_rogers:l natasha_romanoff:l sam_wilson:s bucky_barnes:l nick_fury:s alexander_pierce:s brock_rumlow:s maria_hill:s sharon_carter:s arnim_zola:s jasper_sitwell:s peggy_carter:c wanda_maximoff:c pietro_maximoff:c",
+"dofp": "logan_fox:l charles_xavier_fox:l magneto_fox:s mystique_fox:s beast_fox:s bolivar_trask:s quicksilver_fox:s storm_fox:s kitty_pryde_fox:s iceman_fox:s william_stryker:s jean_grey_fox:c cyclops_fox:c rogue_fox:c apocalypse:c havok_fox:c",
+"gotg1": "peter_quill:l gamora:l drax:l rocket:l groot:l ronan:s nebula:s yondu:s collector:s kraglin:s thanos:c",
 "groot1": "groot:l",
 "gotg2": "peter_quill:l gamora:l drax:l rocket:l groot:l nebula:s yondu:s ego:s mantis:s ayesha:s kraglin:s",
-"groot2": "groot:l",
-"tasm2": "peter_parker_garfield:l gwen_stacy_webb:s max_dillon_webb:s harry_osborn_webb:s may_parker_webb:s",
-"dd1": "matt_murdock:l wilson_fisk:s foggy_nelson:s karen_page:s vanessa_fisk:s stick:s madame_gao:s claire_temple:s",
-"jj1": "jessica_jones:l kilgrave:s trish_walker:s luke_cage:s jeri_hogarth:s",
-"av2": "tony_stark:l steve_rogers:l thor:l bruce_banner:l natasha_romanoff:l clint_barton:l ultron:s wanda_maximoff:s pietro_maximoff:s vision:s nick_fury:s james_rhodes:s ulysses_klaue:s sam_wilson:c thanos:c",
-"antman": "scott_lang:l hope_van_dyne:s hank_pym:s darren_cross:s sam_wilson:s",
-"xm_apo": "apocalypse:s charles_xavier_fox:l magneto_fox:l mystique_fox:l beast_fox:s cyclops_fox:s jean_grey_fox:s storm_fox:s nightcrawler_fox:s quicksilver_fox:s moira_mactaggert:s william_stryker:s logan_fox:c",
+"groot2": "groot:l rocket:c uatu:c",
+"tasm2": "peter_parker_garfield:l gwen_stacy_webb:s max_dillon_webb:s harry_osborn_webb:s may_parker_webb:s rhino_webb:s",
+"dd1": "matt_murdock:l wilson_fisk:s foggy_nelson:s karen_page:s vanessa_fisk:s stick:s madame_gao:s claire_temple:s ben_urich:s james_wesley:s",
+"jj1": "jessica_jones:l kilgrave:s trish_walker:s luke_cage:s jeri_hogarth:s will_simpson:s malcolm_ducasse:s claire_temple:c",
+"av2": "tony_stark:l steve_rogers:l thor:l bruce_banner:l natasha_romanoff:l clint_barton:l ultron:s wanda_maximoff:s pietro_maximoff:s vision:s nick_fury:s james_rhodes:s ulysses_klaue:s maria_hill:s sam_wilson:c thanos:c erik_selvig:c peggy_carter:c heimdall:c",
+"antman": "scott_lang:l hope_van_dyne:s hank_pym:s darren_cross:s sam_wilson:s cassie_lang:s luis:s steve_rogers:c bucky_barnes:c peggy_carter:c howard_stark:c janet_van_dyne:c",
+"xm_apo": "apocalypse:l charles_xavier_fox:l magneto_fox:l mystique_fox:l beast_fox:s cyclops_fox:s jean_grey_fox:s storm_fox:s nightcrawler_fox:s quicksilver_fox:s moira_mactaggert:s william_stryker:s havok_fox:s logan_fox:c angel_fox:s psylocke_fox:s",
 "xm_dp": "jean_grey_fox:l charles_xavier_fox:s magneto_fox:s mystique_fox:s beast_fox:s cyclops_fox:s storm_fox:s nightcrawler_fox:s quicksilver_fox:s vuk:s",
-"dd2": "matt_murdock:l frank_castle:s elektra:s karen_page:s foggy_nelson:s stick:s wilson_fisk:s madame_gao:s claire_temple:s",
-"lc1": "luke_cage:l cottonmouth:s mariah_dillard:s diamondback:s misty_knight:s claire_temple:s",
-"if1": "danny_rand:l colleen_wing:s ward_meachum:s harold_meachum:s madame_gao:s claire_temple:s davos:s",
-"def": "matt_murdock:l jessica_jones:l luke_cage:l danny_rand:l alexandra_reid:s elektra:s stick:s madame_gao:s colleen_wing:s claire_temple:s misty_knight:s trish_walker:s foggy_nelson:s karen_page:s",
-"dp1": "wade_wilson:l vanessa_carlysle:s ajax:s colossus_fox:s negasonic:s",
-"cw": "steve_rogers:l tony_stark:l bucky_barnes:s natasha_romanoff:s sam_wilson:s james_rhodes:s vision:s wanda_maximoff:s clint_barton:s scott_lang:s tchalla:s peter_parker_holland:s helmut_zemo:s thaddeus_ross:s sharon_carter:s",
-"bw": "natasha_romanoff:l yelena_belova:s alexei_shostakov:s melina_vostokoff:s dreykov:s antonia_dreykov:s valentina:c",
+"dd2": "matt_murdock:l frank_castle:s elektra:s karen_page:s foggy_nelson:s stick:s wilson_fisk:s madame_gao:s claire_temple:s jeri_hogarth:c",
+"lc1": "luke_cage:l cottonmouth:s mariah_dillard:s diamondback:s misty_knight:s claire_temple:s shades:s",
+"if1": "danny_rand:l colleen_wing:s ward_meachum:s harold_meachum:s madame_gao:s claire_temple:s davos:s bakuto:s joy_meachum:s",
+"def": "matt_murdock:l jessica_jones:l luke_cage:l danny_rand:l alexandra_reid:s elektra:s stick:s madame_gao:s colleen_wing:s claire_temple:s misty_knight:s trish_walker:s foggy_nelson:s karen_page:s malcolm_ducasse:s bakuto:s jeri_hogarth:c",
+"dp1": "wade_wilson:l vanessa_carlysle:s ajax:s colossus_fox:s negasonic:s weasel:s angel_dust:s",
+"cw": "steve_rogers:l tony_stark:l bucky_barnes:s natasha_romanoff:s sam_wilson:s james_rhodes:s vision:s wanda_maximoff:s clint_barton:s scott_lang:s tchalla:s peter_parker_holland:s helmut_zemo:s thaddeus_ross:s sharon_carter:s brock_rumlow:s everett_ross:s howard_stark:c may_parker_holland:c",
+"bw": "natasha_romanoff:l yelena_belova:l alexei_shostakov:s melina_vostokoff:s dreykov:s antonia_dreykov:s valentina:c thaddeus_ross:c",
 "bp": "tchalla:l killmonger:s nakia:s okoye:s shuri:s ramonda:s mbaku:s everett_ross:s ulysses_klaue:s bucky_barnes:c",
 "smh": "peter_parker_holland:l tony_stark:s adrian_toomes:s happy_hogan:s may_parker_holland:s ned_leeds_holland:s mj_holland:s mac_gargan:s pepper_potts:c steve_rogers:c",
-"pun1": "frank_castle:l billy_russo:s david_lieberman:s dinah_madani:s curtis_hoyle:s karen_page:s",
+"pun1": "frank_castle:l billy_russo:s david_lieberman:s dinah_madani:s curtis_hoyle:s karen_page:s william_rawlins:s",
 "ds1": "stephen_strange:l wong:s mordo:s ancient_one:s kaecilius:s christine_palmer:s dormammu:s thor:c",
 "jj2": "jessica_jones:l trish_walker:s alisa_jones:s jeri_hogarth:s kilgrave:c",
-"lc2": "luke_cage:l bushmaster:s mariah_dillard:s misty_knight:s claire_temple:s danny_rand:s",
+"lc2": "luke_cage:l bushmaster:s mariah_dillard:s misty_knight:s claire_temple:s danny_rand:c shades:s",
 "if2": "danny_rand:l colleen_wing:s ward_meachum:s davos:s mary_walker:s misty_knight:s",
 "dd3": "matt_murdock:l wilson_fisk:s bullseye:s karen_page:s foggy_nelson:s vanessa_fisk:s",
 "thor3": "thor:l loki:s bruce_banner:s valkyrie:s hela:s grandmaster:s korg:s heimdall:s odin:s stephen_strange:c",
-"dp2": "wade_wilson:l cable:s domino:s russell_collins:s colossus_fox:s negasonic:s vanessa_carlysle:s",
+"dp2": "wade_wilson:l cable:s domino:s russell_collins:s colossus_fox:s negasonic:s vanessa_carlysle:s juggernaut_fox:s",
 "pun2": "frank_castle:l billy_russo:s amy_bendix:s john_pilgrim:s dinah_madani:s curtis_hoyle:s",
 "jj3": "jessica_jones:l trish_walker:s gregory_salinger:s jeri_hogarth:s luke_cage:c",
 "venom1": "eddie_brock_hardy:l carlton_drake:s anne_weying:s cletus_kasady:c",
-"antwasp": "scott_lang:l hope_van_dyne:l hank_pym:s janet_van_dyne:s ava_starr:s cassie_lang:s",
-"iw": "thanos:l tony_stark:l steve_rogers:s thor:l bruce_banner:s natasha_romanoff:s stephen_strange:s peter_parker_holland:s peter_quill:s gamora:s loki:s vision:s wanda_maximoff:s tchalla:s rocket:s groot:s nebula:s nick_fury:c",
-"eg": "tony_stark:l steve_rogers:l thor:l natasha_romanoff:l bruce_banner:l clint_barton:l rocket:s nebula:s scott_lang:s carol_danvers:s thanos:s james_rhodes:s pepper_potts:s peter_parker_holland:s peggy_carter:c loki_tva:c",
+"antwasp": "scott_lang:l hope_van_dyne:l hank_pym:s janet_van_dyne:s ava_starr:s cassie_lang:s jimmy_woo:s bill_foster:s luis:s",
+"iw": "thanos:l tony_stark:l steve_rogers:s thor:l bruce_banner:s natasha_romanoff:s stephen_strange:s peter_parker_holland:s peter_quill:s gamora:s loki:s vision:s wanda_maximoff:s tchalla:s rocket:s groot:s nebula:s drax:s mantis:s james_rhodes:s sam_wilson:s bucky_barnes:s okoye:s shuri:s wong:s nick_fury:c heimdall:c red_skull:c pepper_potts:c maria_hill:c",
+"eg": "tony_stark:l steve_rogers:l thor:l natasha_romanoff:l bruce_banner:l clint_barton:l rocket:s nebula:s scott_lang:s carol_danvers:s thanos:s james_rhodes:s pepper_potts:s peter_parker_holland:s gamora:s stephen_strange:s sam_wilson:s peggy_carter:c loki_tva:c wanda_maximoff:c tchalla:c bucky_barnes:c okoye:c ancient_one:c howard_stark:c frigga:c peter_quill:c hope_van_dyne:c valkyrie:c cassie_lang:c red_skull:c",
 "loki1": "loki_tva:l mobius:l sylvie:l ravonna_renslayer:s hunter_b15:s miss_minutes:s he_who_remains:s casey:s",
-"wi1": "uatu:l captain_carter:s strange_supreme:s tchalla_starlord:s killmonger:s ultron:s natasha_romanoff:s thor:s nick_fury:s gamora:s",
-"zomb": "kamala_khan:l yelena_belova:l riri_williams:l kate_bishop:l alexei_shostakov:s shang_chi:s katy:s wanda_maximoff:s",
+"wi1": "uatu:l captain_carter:s strange_supreme:s tchalla_starlord:s killmonger:s ultron:s natasha_romanoff:s thor:s nick_fury:s gamora:s steve_rogers:s red_skull:s thanos:s loki:s hank_pym:s christine_palmer:s bruce_banner:s peter_parker_holland:s tony_stark:s",
+"zomb": "kamala_khan:l yelena_belova:l riri_williams:l kate_bishop:l alexei_shostakov:s shang_chi:s katy:s wanda_maximoff:s thor:s valkyrie:s helmut_zemo:s peter_parker_holland:s blade_knight:s",
 "wv": "wanda_maximoff:l vision:l agatha_harkness:s monica_rambeau:s jimmy_woo:s darcy_lewis:s tyler_hayward:s white_vision:s billy_maximoff:s tommy_maximoff:s",
-"sc": "shang_chi:l katy:s wenwu:s xialing:s ying_nan:s wong:s trevor_slattery:s emil_blonsky:s carol_danvers:c bruce_banner:c",
-"fws": "sam_wilson:l bucky_barnes:l john_walker:s karli_morgenthau:s helmut_zemo:s sharon_carter:s isaiah_bradley:s joaquin_torres:s valentina:s",
+"sc": "shang_chi:l katy:s wenwu:s xialing:s ying_nan:s wong:c trevor_slattery:s emil_blonsky:c carol_danvers:c bruce_banner:c",
+"fws": "sam_wilson:l bucky_barnes:l john_walker:s karli_morgenthau:s helmut_zemo:s sharon_carter:s isaiah_bradley:s joaquin_torres:s valentina:c",
 "ffh": "peter_parker_holland:l mysterio:s mj_holland:s ned_leeds_holland:s nick_fury:s talos:s happy_hogan:s may_parker_holland:s maria_hill:s jjj_616:c",
 "eter": "sersi:l ikaris:s thena:s ajak:s kingo:s sprite:s phastos:s makkari:s druig:s gilgamesh:s kro:s dane_whitman:s arishem:s eros:c",
-"ltbc": "eddie_brock_hardy:l cletus_kasady:s frances_barrison:s anne_weying:s patrick_mulligan:s",
+"ltbc": "eddie_brock_hardy:l cletus_kasady:s frances_barrison:s anne_weying:s patrick_mulligan:s jjj_616:c peter_parker_holland:c",
 "nwh": "peter_parker_holland:l peter_parker_maguire:s peter_parker_garfield:s stephen_strange:s mj_holland:s ned_leeds_holland:s may_parker_holland:s happy_hogan:s wong:s norman_osborn_raimi:s otto_octavius_raimi:s max_dillon_webb:s curt_connors_webb:s flint_marko_raimi:s jjj_616:s matt_murdock:c eddie_brock_hardy:c",
 "morb": "michael_morbius:l milo_morbius:s martine_bancroft:s adrian_toomes:c",
 "itsv": "miles_morales:l peter_b_parker:s gwen_stacy_sv:s kingpin_sv:s aaron_davis:s olivia_octavius:s jefferson_davis:s spider_noir:s peni_parker:s spider_ham:s miguel_ohara:c",
-"atsv": "miles_morales:l gwen_stacy_sv:l spot:s miguel_ohara:s peter_b_parker:s hobie_brown:s pavitr_prabhakar:s jessica_drew:s jefferson_davis:s aaron_davis:s",
-"mom": "stephen_strange:l wanda_maximoff:s america_chavez:s wong:s christine_palmer_838:s mordo_838:s charles_xavier_838:s reed_richards_838:s peggy_carter_838:s maria_rambeau_838:s black_bolt:s clea:c",
-"hawk": "clint_barton:l kate_bishop:l yelena_belova:s maya_lopez:s wilson_fisk:s",
+"atsv": "miles_morales:l gwen_stacy_sv:l spot:s miguel_ohara:s peter_b_parker:s hobie_brown:s pavitr_prabhakar:s jessica_drew:s jefferson_davis:s aaron_davis:c george_stacy_sv:s miles_g_morales:s",
+"mom": "stephen_strange:l wanda_maximoff:s america_chavez:s wong:s christine_palmer_838:s mordo_838:s charles_xavier_838:s reed_richards_838:s peggy_carter_838:s maria_rambeau_838:s black_bolt:s clea:c christine_palmer:c",
+"hawk": "clint_barton:l kate_bishop:l yelena_belova:s maya_lopez:s wilson_fisk:s eleanor_bishop:s",
 "mk": "marc_spector:l layla_el_faouly:s arthur_harrow:s khonshu:s",
 "bp2": "shuri:l ramonda:s okoye:s nakia:s mbaku:s namor:s riri_williams:s everett_ross:s valentina:s",
-"echo": "maya_lopez:l wilson_fisk:s matt_murdock:s",
+"echo": "maya_lopez:l wilson_fisk:s matt_murdock:c",
 "shulk": "jennifer_walters:l bruce_banner:s emil_blonsky:s titania:s todd_phelps:s wong:s matt_murdock:s",
 "msm": "kamala_khan:l bruno_carrelli:s kamran:s najma:s carol_danvers:c",
-"thor4": "thor:l jane_foster:l gorr:s valkyrie:s korg:s zeus:s peter_quill:c",
+"thor4": "thor:l jane_foster:l gorr:s valkyrie:s korg:s zeus:s peter_quill:c drax:c mantis:c nebula:c rocket:c groot:c kraglin:c heimdall:c sif:c darcy_lewis:c erik_selvig:c",
 "iheart": "riri_williams:l parker_robbins:s natalie_washington:s mephisto:s",
 "wbn": "jack_russell:l elsa_bloodstone:l verussa_bloodstone:s man_thing:s",
 "hol": "mantis:l drax:l peter_quill:s rocket:s groot:s nebula:s kraglin:s cosmo:s",
-"quant": "scott_lang:l hope_van_dyne:l kang:s janet_van_dyne:s hank_pym:s cassie_lang:s darren_cross:s loki_tva:c mobius:c",
+"quant": "scott_lang:l hope_van_dyne:l kang:s janet_van_dyne:s hank_pym:s cassie_lang:s darren_cross:s loki_tva:c mobius:c victor_timely:c",
 "gotg3": "rocket:l peter_quill:l gamora:s drax:s mantis:s nebula:s groot:s high_evolutionary:s adam_warlock:s kraglin:s cosmo:s ayesha:s",
 "si": "nick_fury:l talos:s g_iah:s gravik:s maria_hill:s james_rhodes:s sonya_falsworth:s everett_ross:c",
 "marv": "carol_danvers:l monica_rambeau:l kamala_khan:l nick_fury:s dar_benn:s valkyrie:c kate_bishop:c beast_fox:c",
-"loki2": "loki_tva:l sylvie:s mobius:s ouroboros:s victor_timely:s ravonna_renslayer:s miss_minutes:s hunter_b15:s casey:s he_who_remains:s",
-"wi2": "uatu:l captain_carter:s kahhori:s strange_supreme:s nebula:s peter_quill:s happy_hogan:s hela:s",
+"loki2": "loki_tva:l sylvie:s mobius:l ouroboros:s victor_timely:s ravonna_renslayer:s miss_minutes:s hunter_b15:s casey:s he_who_remains:s",
+"wi2": "uatu:l captain_carter:s kahhori:s strange_supreme:s nebula:s peter_quill:s happy_hogan:s hela:s tony_stark:s",
 "nm": "dani_moonstar:l illyana_rasputin:s rahne_sinclair:s sam_guthrie:s roberto_da_costa:s cecilia_reyes:s",
-"logan": "logan_fox:l charles_xavier_fox:s laura_kinney:s donald_pierce:s caliban_fox:s",
-"dw": "wade_wilson:l logan_fox:l cassandra_nova:s mr_paradox:s laura_kinney:s gambit_tatum:s hunter_b15:s",
-"krav": "sergei_kravinoff:l nikolai_kravinoff:s dmitri_smerdyakov:s aleksei_sytsevich_ssu:s calypso:s",
-"v3": "eddie_brock_hardy:l knull:s rex_strickland:s patrick_mulligan:s",
-"agatha": "agatha_harkness:l billy_maximoff:s rio_vidal:s lilia_calderu:s",
+"logan": "logan_fox:l charles_xavier_fox:s laura_kinney:s donald_pierce:s caliban_fox:s zander_rice:s",
+"dw": "wade_wilson:l logan_fox:l cassandra_nova:s mr_paradox:s laura_kinney:s gambit_tatum:s hunter_b15:s vanessa_carlysle:s blade_snipes:s elektra_garner:s johnny_storm_evans:c",
+"krav": "sergei_kravinoff:l nikolai_kravinoff:s dmitri_smerdyakov:s aleksei_sytsevich_ssu:s calypso:s the_foreigner:s",
+"v3": "eddie_brock_hardy:l knull:s rex_strickland:s patrick_mulligan:s teddy_paine:s",
+"agatha": "agatha_harkness:l billy_maximoff:s rio_vidal:s lilia_calderu:s jennifer_kale:s alice_wu_gulliver:s",
 "wi3": "uatu:l captain_carter:s strange_supreme:s kahhori:s bruce_banner:s alexei_shostakov:s bucky_barnes:s agatha_harkness:s",
-"ddba1": "matt_murdock:l wilson_fisk:l vanessa_fisk:s karen_page:s foggy_nelson:s frank_castle:s white_tiger:s muse:s heather_glenn:s daniel_blake:s buck_cashman:s bullseye:s",
-"cap4": "sam_wilson:l joaquin_torres:s thaddeus_ross:s isaiah_bradley:s samuel_sterns:s sidewinder:s ruth_bat_seraph:s betty_ross:c",
+"ddba1": "matt_murdock:l wilson_fisk:l vanessa_fisk:s karen_page:s foggy_nelson:s frank_castle:s white_tiger:s muse:s heather_glenn:s daniel_blake:s buck_cashman:s bullseye:s kirsten_mcduffie:s",
+"cap4": "sam_wilson:l joaquin_torres:s thaddeus_ross:s isaiah_bradley:s samuel_sterns:s sidewinder:s ruth_bat_seraph:s betty_ross:c bucky_barnes:c",
 "tbolts": "yelena_belova:l bucky_barnes:s alexei_shostakov:s john_walker:s ava_starr:s bob_reynolds:s valentina:s antonia_dreykov:s",
 "ff": "reed_richards_828:l sue_storm_828:l johnny_storm_828:l ben_grimm_828:l galactus:s shalla_bal:s harvey_elder:s franklin_richards_828:s victor_von_doom:c",
 "wm": "simon_williams:l trevor_slattery:l von_kovak:s demarr_davis:s p_cleary:s",
-"ddba2": "matt_murdock:l wilson_fisk:l karen_page:s jessica_jones:s bullseye:s heather_glenn:s vanessa_fisk:s daniel_blake:s buck_cashman:s",
-"pun_olk": "frank_castle:l ma_gnucci:s curtis_hoyle:s?",
-"vq": "white_vision:l ultron:s tommy_maximoff:s",
-"smbnd": "peter_parker_holland:l mj_holland:s ned_leeds_holland:s bruce_banner:s frank_castle:s mac_gargan:s tombstone:c",
-"encore": "victor_von_doom:s bruce_banner:s loki_tva:s mobius:s casey:s ouroboros:s steve_rogers:s? peggy_carter:s?",
+"ddba2": "matt_murdock:l wilson_fisk:l karen_page:s jessica_jones:s bullseye:s heather_glenn:s vanessa_fisk:s daniel_blake:s buck_cashman:s mr_charles:s jack_duquesne:s kirsten_mcduffie:s foggy_nelson:c luke_cage:c",
+"pun_olk": "frank_castle:l ma_gnucci:s curtis_hoyle:s karen_page:c",
+"vq": "white_vision:l ultron:s tommy_maximoff:l jocasta:s paladin:s billy_maximoff:c wanda_maximoff:c victor_von_doom:c",
+"smbnd": "peter_parker_holland:l mj_holland:s ned_leeds_holland:s bruce_banner:s frank_castle:s mac_gargan:s jean_grey_sink:s yelena_belova:s bill_metzger:s tombstone:c may_parker_holland:c stephen_strange:c wong:c",
+"encore": "victor_von_doom:s bruce_banner:s loki_tva:s mobius:s casey:s ouroboros:s steve_rogers:s peggy_carter:s miss_minutes:c",
 "doom": " ".join(f"{c}?" for c in (
     "victor_von_doom:l thor:l steve_rogers:s sam_wilson:s bucky_barnes:s yelena_belova:s alexei_shostakov:s "
     "john_walker:s ava_starr:s bob_reynolds:s joaquin_torres:s shuri:s mbaku:s namor:s scott_lang:s shang_chi:s "
     "loki_tva:s reed_richards_828:s sue_storm_828:s johnny_storm_828:s ben_grimm_828:s charles_xavier_fox:s "
-    "magneto_fox:s cyclops_fox:s nightcrawler_fox:s mystique_fox:s beast_fox:s gambit_tatum:s").split()),
+    "magneto_fox:s cyclops_fox:s nightcrawler_fox:s mystique_fox:s beast_fox:s gambit_tatum:s peggy_carter:s "
+    "cassie_lang:s kate_bishop:s mobius:s kamala_khan:s").split()),
 }
 
 TB = ["yelena_belova", "bucky_barnes", "alexei_shostakov", "john_walker", "ava_starr", "bob_reynolds"]

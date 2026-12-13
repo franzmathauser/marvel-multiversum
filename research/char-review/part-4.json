@@ -1,0 +1,283 @@
+{
+ "range": "67-88",
+ "checked_titles": [
+  "sc",
+  "fws",
+  "ffh",
+  "eter",
+  "ltbc",
+  "nwh",
+  "morb",
+  "itsv",
+  "atsv",
+  "mom",
+  "hawk",
+  "mk",
+  "bp2",
+  "echo",
+  "shulk",
+  "msm",
+  "thor4",
+  "iheart",
+  "wbn",
+  "hol",
+  "quant",
+  "gotg3"
+ ],
+ "corrections": [
+  {
+   "op": "role",
+   "title": "sc",
+   "character": "emil_blonsky",
+   "role": "c",
+   "reason": "Abomination only appears briefly in the Golden Daggers fight-club scene.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "role",
+   "title": "sc",
+   "character": "wong",
+   "role": "c",
+   "reason": "Wong only appears in the fight-club scene and the mid-credits scene.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings"
+  },
+  {
+   "op": "role",
+   "title": "fws",
+   "character": "valentina",
+   "role": "c",
+   "reason": "Valentina only has two short scenes (ep. 5 with Walker, ep. 6 coda); first appearance as a teaser.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "ltbc",
+   "character": "jjj_616",
+   "role": "c",
+   "announced": false,
+   "reason": "Post-credits scene: Eddie/Venom land in the MCU and watch J. Jonah Jameson (MCU/J.K. Simmons) reveal Spider-Man's identity on TV.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "ltbc",
+   "character": "peter_parker_holland",
+   "role": "c",
+   "announced": false,
+   "reason": "Post-credits scene shows Tom Holland's Peter Parker on the TV broadcast (FFH reveal footage); it is the SSU/MCU crossover link.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage"
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "george_stacy_sv",
+    "name": "George Stacy",
+    "alias": "",
+    "actor": "Shea Whigham (Stimme)",
+    "alignment": "h",
+    "home": "sv"
+   },
+   "reason": "Gwen's father (Earth-65) has a major subplot in Across the Spider-Verse; george_stacy (Denis Leary) is the Webb variant and must not be reused.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "atsv",
+   "character": "george_stacy_sv",
+   "role": "s",
+   "announced": false,
+   "reason": "Earth-65 Captain George Stacy, main supporting figure in Gwen's storyline.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "miles_g_morales",
+    "name": "Miles G. Morales",
+    "alias": "Prowler",
+    "actor": "Jharrel Jerome (Stimme)",
+    "alignment": "v",
+    "home": "sv"
+   },
+   "reason": "Earth-42 Prowler, the film's closing twist villain and set up for Beyond the Spider-Verse.",
+   "confidence": "medium"
+  },
+  {
+   "op": "add",
+   "title": "atsv",
+   "character": "miles_g_morales",
+   "role": "s",
+   "announced": false,
+   "reason": "Earth-42 Miles/Prowler shows up in the final act (Earth-42).",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse"
+  },
+  {
+   "op": "role",
+   "title": "atsv",
+   "character": "aaron_davis",
+   "role": "c",
+   "reason": "Earth-1610 Aaron died in Into the Spider-Verse. ATSV only has the living Earth-42 Uncle Aaron (Mahershala Ali) in the final act, so the role is brief and strictly speaking a variant.",
+   "confidence": "medium",
+   "source": "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse"
+  },
+  {
+   "op": "add",
+   "title": "mom",
+   "character": "christine_palmer",
+   "role": "c",
+   "announced": false,
+   "reason": "The Earth-616 Christine Palmer appears at her wedding at the start of the film. Only the 838 variant is assigned so far.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "new_character",
+   "character": {
+    "id": "eleanor_bishop",
+    "name": "Eleanor Bishop",
+    "alias": "",
+    "actor": "Vera Farmiga",
+    "alignment": "v",
+    "home": "616"
+   },
+   "reason": "Kate's mother, revealed as the antagonist who works for Fisk; a main villain of Hawkeye.",
+   "confidence": "high"
+  },
+  {
+   "op": "add",
+   "title": "hawk",
+   "character": "eleanor_bishop",
+   "role": "s",
+   "announced": false,
+   "reason": "Main antagonist alongside Fisk (has Armand III killed, works for Kingpin).",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "role",
+   "title": "echo",
+   "character": "matt_murdock",
+   "role": "c",
+   "reason": "Daredevil only appears in one flashback fight in episode 1.",
+   "confidence": "high",
+   "source": null
+  },
+  {
+   "op": "add",
+   "title": "thor4",
+   "character": "drax",
+   "role": "c",
+   "announced": false,
+   "reason": "The Guardians appear together in the opening segment (only Quill is assigned so far).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+  },
+  {
+   "op": "add",
+   "title": "thor4",
+   "character": "mantis",
+   "role": "c",
+   "announced": false,
+   "reason": "The Guardians appear together in the opening segment (only Quill is assigned so far).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+  },
+  {
+   "op": "add",
+   "title": "thor4",
+   "character": "nebula",
+   "role": "c",
+   "announced": false,
+   "reason": "The Guardians appear together in the opening segment (only Quill is assigned so far).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+  },
+  {
+   "op": "add",
+   "title": "thor4",
+   "character": "rocket",
+   "role": "c",
+   "announced": false,
+   "reason": "The Guardians appear together in the opening segment (only Quill is assigned so far).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+  },
+  {
+   "op": "add",
+   "title": "thor4",
+   "character": "groot",
+   "role": "c",
+   "announced": false,
+   "reason": "The Guardians appear together in the opening segment (only Quill is assigned so far).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+  },
+  {
+   "op": "add",
+   "title": "thor4",
+   "character": "kraglin",
+   "role": "c",
+   "announced": false,
+   "reason": "The Guardians appear together in the opening segment (only Quill is assigned so far).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+  },
+  {
+   "op": "add",
+   "title": "thor4",
+   "character": "heimdall",
+   "role": "c",
+   "announced": false,
+   "reason": "Post-credits scene in Valhalla (Idris Elba).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+  },
+  {
+   "op": "add",
+   "title": "thor4",
+   "character": "sif",
+   "role": "c",
+   "announced": false,
+   "reason": "Short scene: Thor and Jane rescue the injured Sif.",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+  },
+  {
+   "op": "add",
+   "title": "thor4",
+   "character": "darcy_lewis",
+   "role": "c",
+   "announced": false,
+   "reason": "Short appearance (Kat Dennings).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+  },
+  {
+   "op": "add",
+   "title": "thor4",
+   "character": "erik_selvig",
+   "role": "c",
+   "announced": false,
+   "reason": "Short appearance (Stellan Skarsgård).",
+   "confidence": "high",
+   "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+  },
+  {
+   "op": "add",
+   "title": "quant",
+   "character": "victor_timely",
+   "role": "c",
+   "announced": false,
+   "reason": "Post-credits scene: Loki and Mobius watch Victor Timely's show (1901). Already assigned: loki_tva and mobius from the same scene.",
+   "confidence": "high",
+   "source": null
+  }
+ ]
+}
