@@ -68,6 +68,7 @@ function sheetHtml(data: AppData, id: string, spoilers: boolean): string {
   const t = data.byId.get(id)!;
   // same count as the path dialog it opens: the whole required chain, spoiler-filtered
   const must = pathDag(spoilerSafe(data.relations, spoilers), id, 'must').column.size - 1;
+  const spoilerHidden = !must && !spoilers && data.relations.some((r) => r.to === id && r.spoiler);
   const cameos = t.appearances.filter((a) => a.role !== 'primary').map((a) => data.universeById.get(a.universe)!.label);
   return `<div class="scrim" data-action="close-sheet"></div>
   <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
@@ -77,7 +78,7 @@ function sheetHtml(data: AppData, id: string, spoilers: boolean): string {
     <div id="sheet-title" class="sheet-title">${esc(t.title_de)}</div>
     <div class="small muted">${esc(data.universeById.get(primaryUniverse(t))!.label)}${cameos.length ? ` · auch: ${esc(cameos.join(', '))}` : ''}</div>
     ${seenToggleHtml(t)}
-    <div class="sheet-actions"><a class="btn" href="#/pfad/${esc(id)}">Pfad · ${must} Pflicht-Titel davor</a><a class="btn primary" href="#/titel/${esc(id)}">Details</a></div>
+    <div class="sheet-actions"><a class="btn" href="#/pfad/${esc(id)}">${spoilerHidden ? 'Pfad · Vorgänger als Spoiler ausgeblendet' : `Pfad · ${must} Pflicht-Titel davor`}</a><a class="btn primary" href="#/titel/${esc(id)}">Details</a></div>
   </section>`;
 }
 

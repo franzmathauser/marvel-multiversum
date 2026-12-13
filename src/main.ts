@@ -21,6 +21,7 @@ const search = document.getElementById('search') as HTMLInputElement;
 const mq = matchMedia('(max-width: 899px)');
 const topbar = document.querySelector<HTMLElement>('.topbar')!;
 const footer = document.querySelector<HTMLElement>('.footer')!;
+const skip = document.querySelector<HTMLElement>('.skip-link')!;
 const SCROLLERS = ['.filters', '.detail', '.sheet', '.path-dialog'];
 let wasModal = false;
 let lastId: string | undefined; // title the user last looked at, to put focus back on its row
@@ -90,7 +91,7 @@ function render(routeChanged = false) {
 function setModal(dialog: HTMLElement | null) {
   const pathOpen = !!dialog && overlay.contains(dialog);
   view.inert = pathOpen;
-  topbar.inert = footer.inert = !!dialog;
+  topbar.inert = footer.inert = skip.inert = !!dialog;
   // bottom sheets live inside #view, so inert their siblings instead
   if (dialog && !pathOpen) dialog.parentElement!.querySelectorAll<HTMLElement>(':scope > :not(.sheet, .scrim)').forEach((el) => { el.inert = true; });
   document.body.style.overflow = dialog ? 'hidden' : '';

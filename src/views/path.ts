@@ -63,7 +63,7 @@ export function pathOverlayHtml(data: AppData, target: Title, c: PathCtx): strin
       <svg width="${width}" height="${height}" aria-hidden="true"><defs>
         <marker id="arrow-m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e23636"/></marker>
         <marker id="arrow-h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8f8a80"/></marker>
-      </defs>${lines}</svg>${labels}${cards}</div>` : '<p class="muted">Für diesen Titel sind keine Vorgänger erfasst.</p>'}</div>
+      </defs>${lines}</svg>${labels}${cards}</div>` : `<p class="muted">${!c.spoilers && data.relations.some((r) => r.to === target.id && r.spoiler) ? 'Die Vorgänger dieses Titels sind als Spoiler ausgeblendet. „Spoiler zeigen“ blendet sie ein.' : 'Für diesen Titel sind keine Vorgänger erfasst.'}</p>`}</div>
     <h3>Reihenfolge der Pflicht-Titel · ${order.length - 1} bis zum Ziel, ${nSeen} davon gesehen</h3>
     <ol class="psteps">${steps}</ol>
   </section>`;
