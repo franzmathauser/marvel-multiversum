@@ -2,6 +2,9 @@ import type { Relation, Title } from './types';
 
 export type Scope = 'must' | 'all';
 
+/** Relations the reader may see: spoiler relations only when "Spoiler zeigen" is on. */
+export const spoilerSafe = <R extends Relation>(relations: R[], spoilers: boolean) => relations.filter((r) => spoilers || !r.spoiler);
+
 /** Incoming relations of a title, one per predecessor (essential wins), sorted by watch order. */
 export function prerequisites(relations: Relation[], byId: Map<string, Title>, tid: string) {
   const best = new Map<string, Relation>();

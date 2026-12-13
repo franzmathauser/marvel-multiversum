@@ -1,16 +1,18 @@
 import { esc, metaLine } from '../labels';
-import { pathDag, type Scope } from '../paths';
+import { pathDag, spoilerSafe, type Scope } from '../paths';
 import { isSeen } from '../store';
 import type { AppData, Title } from '../types';
 
-export interface PathCtx { scope: Scope; depth: number }
+export interface PathCtx { scope: Scope; depth: number; spoilers: boolean }
 
 const W = 200, H = 72, GX = 64, GY = 14, TOP = 24;
 
 /** Modal "what must I watch before X": backward DAG, deepest left, target right. */
 export function pathOverlayHtml(data: AppData, target: Title, c: PathCtx): string {
-  const { column, edges } = pathDag(data.relations, target.id, c.scope, c.depth);
-  const must = pathDag(data.relations, target.id, 'must', c.depth).column;
+  const rels = spoilerSafe(data.relations, c.spoilers);
+  const { column, edges } = pathDag(rels, target.id, c.scope, c.depth);
+  // the ordered list is always the full chain; "Tiefe" only trims the diagram
+  const must = pathDag(rels, target.id, 'must').column;
   const maxCol = Math.max(...column.values());
   const cols: Title[][] = Array.from({ length: maxCol + 1 }, () => []);
   column.forEach((col, id) => cols[col].push(data.byId.get(id)!));
@@ -55,6 +57,7 @@ export function pathOverlayHtml(data: AppData, target: Title, c: PathCtx): strin
     <div class="path-controls">
       <div role="group" aria-label="Umfang"><span class="muted small">Umfang</span>${chip('Nur Pflicht', c.scope === 'must', 'path-scope', 'must')}${chip('Mit Empfehlungen', c.scope === 'all', 'path-scope', 'all')}</div>
       <div role="group" aria-label="Tiefe"><span class="muted small">Tiefe</span>${[1, 2, 3].map((d) => chip(String(d), c.depth === d, 'path-depth', String(d))).join('')}${chip('Alles', c.depth === Infinity, 'path-depth', 'all')}</div>
+      <div role="group" aria-label="Spoiler">${chip('Spoiler zeigen', c.spoilers, 'spoilers', '')}</div>
     </div>
     <div class="path-canvas">${column.size > 1 ? `<div class="path-host" style="width:${width}px;height:${height}px">
       <svg width="${width}" height="${height}" aria-hidden="true"><defs>

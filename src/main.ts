@@ -19,6 +19,13 @@ const view = document.getElementById('view')!;
 const overlay = document.getElementById('overlay')!;
 const search = document.getElementById('search') as HTMLInputElement;
 const mq = matchMedia('(max-width: 899px)');
+const topbar = document.querySelector<HTMLElement>('.topbar')!;
+const footer = document.querySelector<HTMLElement>('.footer')!;
+const SCROLLERS = ['.filters', '.detail', '.sheet', '.path-dialog'];
+let wasModal = false;
+let lastId: string | undefined; // title the user last looked at, to put focus back on its row
+let pathFromSheet = false; // mobile: path dialog was opened from the bottom sheet, not the detail page
+let reopenSheet: string | null = null;
 
 type Route = { name: 'timeline' | 'titel' | 'pfad' | 'figuren'; id?: string };
 function route(): Route {
@@ -28,7 +35,7 @@ function route(): Route {
   return { name: 'timeline' };
 }
 
-function render() {
+function render(routeChanged = false) {
   const r = route();
   const mobile = mq.matches;
   // re-rendering replaces the DOM; remember which control had focus so keyboard users keep their place
@@ -44,21 +51,50 @@ function render() {
 
   if (r.name === 'figuren') {
     overlay.innerHTML = '';
+    setModal(null);
     renderCharacters(view, data);
     return;
   }
+  // innerHTML resets scroll of inner panels; keep it unless the content is a different title now
+  const keep = routeChanged ? ['.filters'] : SCROLLERS;
+  const scroll = keep.map((sel) => document.querySelector(sel)?.scrollTop ?? 0);
   const ctx = { spoilers: state.filters.spoilers, revealed: state.revealed, scope: state.scope };
   view.innerHTML = mobile && r.name === 'titel'
     ? `<article class="mobile-detail">${detailHtml(data, data.byId.get(r.id!)!, ctx, true)}</article>`
     : timelineHtml(data, state, r.id, mobile);
   overlay.innerHTML = r.name === 'pfad'
-    ? pathOverlayHtml(data, data.byId.get(r.id!)!, { scope: state.pathScope, depth: state.pathDepth })
+    ? pathOverlayHtml(data, data.byId.get(r.id!)!, { scope: state.pathScope, depth: state.pathDepth, spoilers: state.filters.spoilers })
     : '';
+  keep.forEach((sel, i) => { const el = document.querySelector(sel); if (el) el.scrollTop = scroll[i]; });
+
+  const dialog = overlay.querySelector<HTMLElement>('.path-dialog') ?? (mobile ? view.querySelector<HTMLElement>('.sheet') : null);
+  const opened = !!dialog && !wasModal, closed = !dialog && wasModal;
+  setModal(dialog);
+  if (r.id || state.sheet) lastId = r.id ?? state.sheet!;
 
   if (focusKey) {
     const sel = `[data-action="${CSS.escape(focusKey[0])}"]` + (focusKey[1] ? `[data-arg="${CSS.escape(focusKey[1])}"]` : '');
     (overlay.querySelector<HTMLElement>(sel) ?? view.querySelector<HTMLElement>(sel))?.focus();
   }
+  if (dialog && (opened || !dialog.contains(document.activeElement))) {
+    dialog.querySelector<HTMLElement>('button[data-action^="close-"]')?.focus({ preventScroll: true });
+  } else if (!dialog && (routeChanged || closed) && (!document.activeElement || document.activeElement === document.body)) {
+    // the focused link/row was replaced: put keyboard users back where they were
+    const to = mobile && r.name === 'titel' ? view.querySelector<HTMLElement>('.detail-title')
+      : lastId ? view.querySelector<HTMLElement>(`[data-row="${CSS.escape(lastId)}"]`) : null;
+    to?.focus({ preventScroll: true });
+  }
+}
+
+/** Modal open: everything behind it is inert and the page does not scroll. */
+function setModal(dialog: HTMLElement | null) {
+  const pathOpen = !!dialog && overlay.contains(dialog);
+  view.inert = pathOpen;
+  topbar.inert = footer.inert = !!dialog;
+  // bottom sheets live inside #view, so inert their siblings instead
+  if (dialog && !pathOpen) dialog.parentElement!.querySelectorAll<HTMLElement>(':scope > :not(.sheet, .scrim)').forEach((el) => { el.inert = true; });
+  document.body.style.overflow = dialog ? 'hidden' : '';
+  wasModal = !!dialog;
 }
 
 const f = () => state.filters;
@@ -90,12 +126,16 @@ const actions: Record<string, (arg: string) => void> = {
   'close-filters': () => { state.filterSheet = false; },
 };
 
+// replace, not push: closing must not add a history entry (Back would reopen the dialog)
 function closePath() {
-  location.hash = `#/titel/${route().id}`;
+  const id = route().id!;
+  if (mq.matches && pathFromSheet) { reopenSheet = id; location.replace('#/'); }
+  else location.replace(`#/titel/${encodeURIComponent(id)}`);
 }
 
 document.addEventListener('click', (e) => {
   const target = e.target as HTMLElement;
+  if (target.closest('.skip-link')) { e.preventDefault(); view.focus(); return; } // href="#view" would hit the router
   const row = target.closest<HTMLElement>('[data-row]');
   if (row && mq.matches) {
     e.preventDefault(); // mobile: a tap opens the bottom sheet, "Details" leads to the full page
@@ -124,13 +164,15 @@ document.addEventListener('keydown', (e) => {
 
 search.addEventListener('input', () => {
   state.query = search.value;
-  if (route().name === 'figuren') location.hash = '#/';
+  if (route().name !== 'timeline') location.hash = '#/'; // results only show on the timeline
   else render();
 });
 
-window.addEventListener('hashchange', () => {
-  state.sheet = null;
-  render();
+window.addEventListener('hashchange', (e) => {
+  state.sheet = reopenSheet;
+  reopenSheet = null;
+  if (route().name === 'pfad') pathFromSheet = !new URL(e.oldURL).hash.startsWith('#/titel/');
+  render(true);
   const r = route();
   if (r.name === 'figuren' || (mq.matches && r.name === 'titel')) window.scrollTo(0, 0);
 });

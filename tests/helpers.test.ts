@@ -52,3 +52,27 @@ describe('pathDag', () => {
     expect(column.size).toBeGreaterThan(3);
   });
 });
+
+describe('spoiler-safe path (A4)', () => {
+  it('drops spoiler relations from the DAG unless spoilers are shown', async () => {
+    const { spoilerSafe } = await import('../src/paths');
+    const rels = [rel('bt', 'b', 't'), { ...rel('at', 'a', 't'), spoiler: true }];
+    expect([...pathDag(spoilerSafe(rels, false), 't', 'must').column.keys()].sort()).toEqual(['b', 't']);
+    expect([...pathDag(spoilerSafe(rels, true), 't', 'must').column.keys()].sort()).toEqual(['a', 'b', 't']);
+  });
+});
+
+describe('lane graph (S2)', () => {
+  it('draws every bridged connection the summary counts, including same-lane ones', async () => {
+    (globalThis as { window?: unknown }).window ??= { addEventListener() {} }; // store.ts listens for storage events
+    const { applyFilters, defaultFilters } = await import('../src/filters');
+    const { laneGraphHtml } = await import('../src/graph');
+    const d = buildAppData({ 'marvel-multiverse.json': main });
+    const f = { ...defaultFilters(d), types: new Set(['film'] as const) };
+    const { titles, relations } = applyFilters(d, f, '');
+    const derived = relations.filter((r) => r.derived).length;
+    expect(derived).toBeGreaterThan(0);
+    const html = laneGraphHtml(d, titles, relations, { lanes: d.universes.map((u) => u.id), laneWidth: 28, rowHeight: 58 });
+    expect(html.match(/class="derived"/g)?.length).toBe(derived);
+  });
+});

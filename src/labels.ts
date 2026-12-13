@@ -13,7 +13,11 @@ export const MECH_DE: Record<string, string> = {
   archive_footage: 'Archivmaterial', re_release_scene: 'Zusatzszene', indirect: 'indirekt',
 };
 
-export const metaLine = (t: Title) => `${TYPE_DE[t.type]} · ${t.release_year ?? 'o. J.'} · ${PLAT_DE[t.platform]}`;
+const deDate = (iso: string | null) => iso ? iso.split('-').reverse().join('.') : 'angekündigt';
+export const upcoming = (t: Title) => t.status === 'upcoming';
+/** HTML: plain meta text, plus a "Kinostart" badge for titles not yet released. */
+export const metaLine = (t: Title) => `${TYPE_DE[t.type]} · ${t.release_year ?? 'o. J.'} · ${PLAT_DE[t.platform]}` +
+  (upcoming(t) ? ` <span class="badge">Kinostart ${deDate(t.release_date)}</span>` : '');
 
 export function primaryUniverse(t: Title): string {
   return (t.appearances.find((a) => a.role === 'primary') ?? t.appearances[0]).universe;

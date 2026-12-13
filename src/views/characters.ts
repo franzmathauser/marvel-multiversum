@@ -13,6 +13,7 @@ const LETTERS = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ', '#'];
 interface Entry {
   c: Character;
   display: string;
+  key: string;
   letter: string;
   haystack: string;
   apps: { app: CharacterAppearance; title: Title }[];
@@ -34,19 +35,25 @@ function buildEntries(data: AppData): Entry[] {
   return (data.characters ?? [])
     .map((c) => {
       const display = c.alias && c.alias !== c.name ? `${c.alias} · ${c.name}` : c.name;
-      const first = fold(display).charAt(0).toUpperCase();
+      const key = display.replace(/^[^\p{L}\p{N}]+/u, ''); // '"Ned"' sorts under N, not before A
+      const first = fold(key).charAt(0).toUpperCase();
       return {
         c,
         display,
+        key,
         letter: /[A-Z]/.test(first) ? first : '#',
         haystack: fold([c.name, c.alias, c.actor].filter(Boolean).join(' ')),
         apps: (appsByChar.get(c.id) ?? []).sort((a, b) => a.title.order - b.title.order),
       };
     })
-    .sort((a, b) => a.display.localeCompare(b.display, 'de'));
+    .sort((a, b) => a.key.localeCompare(b.key, 'de'));
 }
 
+let offSeen: (() => void) | undefined; // one listener at a time, however often the view is opened
+
 export function renderCharacters(root: HTMLElement, data: AppData): void {
+  offSeen?.();
+  offSeen = undefined;
   const entries = buildEntries(data);
   const state = { q: '', align: 'all' as AlignFilter, seenOnly: false };
 
@@ -142,7 +149,8 @@ export function renderCharacters(root: HTMLElement, data: AppData): void {
       )
       .join('');
     list.innerHTML = n
-      ? [...groups]
+      ? LETTERS.filter((l) => groups.has(l))
+          .map((l) => [l, groups.get(l)!] as const)
           .map(([l, cards]) => `<section class="ch-group" id="ch-letter-${l === '#' ? 'other' : l}" aria-labelledby="ch-h-${l === '#' ? 'other' : l}">
             <h2 class="ch-letter-h" id="ch-h-${l === '#' ? 'other' : l}">${l}</h2>
             <ul class="ch-cards">${cards.join('')}</ul>
@@ -172,7 +180,7 @@ export function renderCharacters(root: HTMLElement, data: AppData): void {
     h?.scrollIntoView({ block: 'start' });
   });
 
-  const off = onSeenChange(() => (page.isConnected ? render() : off()));
+  offSeen = onSeenChange(() => (page.isConnected ? render() : offSeen?.()));
   render();
 
   const target = new URLSearchParams(location.hash.split('?')[1] ?? '').get('c');

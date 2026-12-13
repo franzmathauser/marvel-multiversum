@@ -5,7 +5,7 @@ import type { AppData, Title, ViewRelation } from './types';
 export interface LaneGraphOpts { lanes: string[]; laneWidth: number; rowHeight: number; selected?: string; compact?: boolean }
 
 const SECTION_H = 36;
-const X0 = 8;
+export const X0 = 8;
 const BG = '#0a0a0c';
 const onTrack = (t: Title, u: string) => t.appearances.some((a) => a.universe === u && (a.role === 'primary' || a.role === 'secondary'));
 
@@ -45,18 +45,20 @@ export function laneGraphHtml(data: AppData, titles: Title[], relations: ViewRel
     }
   }
 
+  // lane of a title for an edge: the relation's universe, else its primary lane, else any visible lane it appears in
+  const laneOf = (t: Title, u?: string | null) =>
+    [u, primaryUniverse(t), ...t.appearances.map((a) => a.universe)].find((x): x is string => !!x && lx.has(x));
   for (const r of relations) {
     const f = data.byId.get(r.from)!, t = data.byId.get(r.to)!;
-    const fu = lx.has(r.from_universe ?? '') ? r.from_universe! : primaryUniverse(f);
-    const tu = lx.has(r.to_universe ?? '') ? r.to_universe! : primaryUniverse(t);
-    if (!lx.has(fu) || !lx.has(tu) || !ys.has(r.from) || !ys.has(r.to)) continue;
+    const fu = laneOf(f, r.from_universe), tu = laneOf(t, r.to_universe);
+    if (!fu || !tu || !ys.has(r.from) || !ys.has(r.to)) continue;
     const x1 = lx.get(fu)!, y1 = ys.get(r.from)!, x2 = lx.get(tu)!, y2 = ys.get(r.to)!;
     let d: string;
     if (fu === tu) {
-      // same lane: the lane line already shows it, unless the edge bridges hidden titles in another lane
+      // same lane: the lane line already shows direct edges; bridged ones arc out (towards the hidden lane if visible)
+      if (!r.derived) continue;
       const viaLane = r.via.map((id) => primaryUniverse(data.byId.get(id)!)).find((u) => u !== fu && lx.has(u));
-      if (!r.derived || !viaLane) continue;
-      const vx = lx.get(viaLane)!;
+      const vx = viaLane ? lx.get(viaLane)! : x1 + LW * 0.45;
       d = `M${x1} ${y1}C${vx} ${y1 + 24},${vx} ${y2 - 24},${x2} ${y2}`;
     } else {
       const k = (y2 - y1) * 0.55;

@@ -1,5 +1,6 @@
 import { filterGraph } from '../data/multiverse-filter.js';
 import { PLAT_DE, RTYPE_DE, TYPE_DE, esc } from './labels';
+import { spoilerSafe } from './paths';
 import { isSeen } from './store';
 import type { AppData, RelationType, Title } from './types';
 
@@ -40,8 +41,7 @@ export function applyFilters(data: AppData, f: Filters, query: string) {
     (!withChar || withChar.has(t.id)) &&
     (!q || t.title_de.toLowerCase().includes(q) || t.title_original.toLowerCase().includes(q));
   const view = filterGraph(data, pred, { relationTypes: [...f.relTypes], contract: f.contract });
-  const relations = f.spoilers ? view.relations : view.relations.filter((r) => !r.spoiler);
-  return { titles: view.titles, relations };
+  return { titles: view.titles, relations: spoilerSafe(view.relations, f.spoilers) };
 }
 
 /** Toggles a value in a set-valued filter; keeps at least one value so the view never goes silently empty. */
@@ -72,8 +72,11 @@ export function filtersHtml(data: AppData, f: Filters, summary: string): string 
   const charSelect = data.characters.length
     ? `<label class="fgroup"><span class="overline faint">Figur</span><select data-change="character">
         <option value="">Alle Figuren</option>
-        ${[...data.characters].sort((a, b) => a.name.localeCompare(b.name, 'de'))
-          .map((c) => `<option value="${esc(c.id)}"${c.id === f.character ? ' selected' : ''}>${esc(c.name)}${c.actor ? ` (${esc(c.actor)})` : ''}</option>`).join('')}
+        ${([['hero', 'Helden'], ['villain', 'Schurken'], ['antihero', 'Antihelden']] as const).map(([al, label]) => {
+          const opts = data.characters.filter((c) => c.alignment === al).sort((a, b) => a.name.localeCompare(b.name, 'de'))
+            .map((c) => `<option value="${esc(c.id)}"${c.id === f.character ? ' selected' : ''}>${esc(c.name)}${c.actor ? ` (${esc(c.actor)})` : ''}</option>`).join('');
+          return opts ? `<optgroup label="${label}">${opts}</optgroup>` : '';
+        }).join('')}
       </select></label>`
     : '';
   return `
