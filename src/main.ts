@@ -27,6 +27,7 @@ let wasModal = false;
 let lastId: string | undefined; // title the user last looked at, to put focus back on its row
 let pathFromSheet = false; // mobile: path dialog was opened from the bottom sheet, not the detail page
 let reopenSheet: string | null = null;
+let keyNav = false; // selection was moved with the arrow keys: scroll the new row into view
 
 type Route = { name: 'timeline' | 'titel' | 'pfad' | 'figuren'; id?: string };
 function route(): Route {
@@ -170,10 +171,28 @@ document.addEventListener('change', (e) => {
 });
 
 document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') return stepTitle(e);
   if (e.key !== 'Escape') return;
   if (route().name === 'pfad') closePath();
   else if (state.sheet || state.filterSheet) { state.sheet = null; state.filterSheet = false; render(); }
 });
+
+/** Desktop shortcut: ↑/↓ move the selection through the visible timeline rows. */
+function stepTitle(e: KeyboardEvent) {
+  const r = route();
+  if (mq.matches || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || (r.name !== 'timeline' && r.name !== 'titel')) return;
+  if ((e.target as HTMLElement).closest('input, select, textarea, [contenteditable]')) return; // keep native arrow behaviour there
+  const rows = [...view.querySelectorAll<HTMLElement>('[data-row]')];
+  if (!rows.length) return;
+  e.preventDefault();
+  const down = e.key === 'ArrowDown';
+  const i = rows.findIndex((el) => el.dataset.row === r.id);
+  const next = rows[i < 0 ? (down ? 0 : rows.length - 1) : Math.min(rows.length - 1, Math.max(0, i + (down ? 1 : -1)))];
+  if (next.dataset.row === r.id) return;
+  lastId = next.dataset.row;
+  keyNav = true;
+  location.replace('#/titel/' + encodeURIComponent(next.dataset.row!)); // replace: arrow steps must not flood the history
+}
 
 search.addEventListener('input', () => {
   state.query = search.value;
@@ -186,6 +205,12 @@ window.addEventListener('hashchange', (e) => {
   reopenSheet = null;
   if (route().name === 'pfad') pathFromSheet = !new URL(e.oldURL).hash.startsWith('#/titel/');
   render(true);
+  if (keyNav) {
+    keyNav = false;
+    const row = view.querySelector<HTMLElement>(`[data-row="${CSS.escape(lastId ?? '')}"]`);
+    row?.focus({ preventScroll: true });
+    row?.scrollIntoView({ block: 'nearest' });
+  }
   const r = route();
   if (r.name === 'figuren' || (mq.matches && r.name === 'titel')) window.scrollTo(0, 0);
 });

@@ -12,6 +12,7 @@ const LEGEND = `<div class="legend" aria-label="Legende">
   <span><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="#b8b3aa" stroke-width="1.75" stroke-dasharray="2.5 2.5"/></svg>Cameo</span>
   <span><svg width="26" height="16" aria-hidden="true"><path d="M2 8H24" stroke="#b8b3aa" stroke-width="2" stroke-dasharray="6 5"/></svg>überbrückt</span>
   <span><svg width="26" height="16" aria-hidden="true"><path d="M2 8H24" stroke="#b8b3aa" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/></svg><svg width="10" height="16" aria-hidden="true"><circle cx="5" cy="8" r="2.5" fill="#b8b3aa"/></svg>Verweis</span>
+  <span class="kbd-hint"><kbd>↑</kbd><kbd>↓</kbd> Titel wechseln</span>
 </div>`;
 
 /** Visible text for bridged edges (the SVG <title> tooltip is mouse-only). */
