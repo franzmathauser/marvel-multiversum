@@ -1,0 +1,111 @@
+order	id	title_de	title_original	type	release_year
+1	eyes	Eyes of Wakanda	Eyes of Wakanda	animated_series	2025
+2	cap1	Captain America: The First Avenger	Captain America: The First Avenger	film	2011
+3	os_carter	Marvel One-Shot: Agent Carter	Marvel One-Shot: Agent Carter	short	2013
+4	xm_fc	X-Men: Erste Entscheidung	X-Men: First Class	film	2011
+5	xm_ow	X-Men Origins: Wolverine	X-Men Origins: Wolverine	film	2009
+6	capm	Captain Marvel	Captain Marvel	film	2019
+7	xm1	X-Men	X-Men	film	2000
+8	sm1	Spider-Man	Spider-Man	film	2002
+9	xm2	X-Men 2	X2	film	2003
+10	mweb	Madame Web	Madame Web	film	2024
+11	sm2	Spider-Man 2	Spider-Man 2	film	2004
+12	sm3	Spider-Man 3	Spider-Man 3	film	2007
+13	xm3	X-Men: Der letzte Widerstand	X-Men: The Last Stand	film	2006
+14	im1	Iron Man	Iron Man	film	2008
+15	im2	Iron Man 2	Iron Man 2	film	2010
+16	hulk	Der unglaubliche Hulk	The Incredible Hulk	film	2008
+17	os_hammer	One-Shot: Etwas Lustiges geschah auf dem Weg zu Thors Hammer	Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer	short	2011
+18	thor1	Thor	Thor	film	2011
+19	os_cons	One-Shot: The Consultant (dt. auch „Der Berater“)	Marvel One-Shot: The Consultant	short	2011
+20	av1	Marvel’s The Avengers	The Avengers	film	2012
+21	os_47	Marvel One-Shot: Item 47	Marvel One-Shot: Item 47	short	2012
+22	thor2	Thor – The Dark Kingdom	Thor: The Dark World	film	2013
+23	wolv2	Wolverine: Weg des Kriegers	The Wolverine	film	2013
+24	tasm1	The Amazing Spider-Man	The Amazing Spider-Man	film	2012
+25	im3	Iron Man 3	Iron Man 3	film	2013
+26	os_mand	Marvel One-Shot: Der Mandarin	Marvel One-Shot: All Hail the King	short	2014
+27	cap2	The Return of the First Avenger	Captain America: The Winter Soldier	film	2014
+28	dofp	X-Men: Zukunft ist Vergangenheit	X-Men: Days of Future Past	film	2014
+29	gotg1	Guardians of the Galaxy	Guardians of the Galaxy	film	2014
+30	groot1	Ich bin Groot – Staffel 1, Folge 1	I Am Groot (S1 E1)	short	2022
+31	gotg2	Guardians of the Galaxy Vol. 2	Guardians of the Galaxy Vol. 2	film	2017
+32	groot2	Ich bin Groot – S1 Folgen 2–5 & Staffel 2	I Am Groot (S1 E2–5, S2)	short	None
+33	tasm2	The Amazing Spider-Man: Rise of Electro	The Amazing Spider-Man 2	film	2014
+34	dd1	Marvel’s Daredevil – Staffel 1	Marvel's Daredevil (S1)	series	2015
+35	jj1	Marvel’s Jessica Jones – Staffel 1	Marvel's Jessica Jones (S1)	series	2015
+36	av2	Avengers: Age of Ultron	Avengers: Age of Ultron	film	2015
+37	antman	Ant-Man	Ant-Man	film	2015
+38	xm_apo	X-Men: Apocalypse	X-Men: Apocalypse	film	2016
+39	xm_dp	X-Men: Dark Phoenix	Dark Phoenix	film	2019
+40	dd2	Marvel’s Daredevil – Staffel 2	Marvel's Daredevil (S2)	series	2016
+41	lc1	Marvel’s Luke Cage – Staffel 1	Marvel's Luke Cage (S1)	series	2016
+42	if1	Marvel’s Iron Fist – Staffel 1	Marvel's Iron Fist (S1)	series	2017
+43	def	Marvel’s The Defenders	Marvel's The Defenders	series	2017
+44	dp1	Deadpool	Deadpool	film	2016
+45	cw	The First Avenger: Civil War	Captain America: Civil War	film	2016
+46	bw	Black Widow	Black Widow	film	2021
+47	bp	Black Panther	Black Panther	film	2018
+48	smh	Spider-Man: Homecoming	Spider-Man: Homecoming	film	2017
+49	pun1	Marvel’s The Punisher – Staffel 1	Marvel's The Punisher (S1)	series	2017
+50	ds1	Doctor Strange	Doctor Strange	film	2016
+51	jj2	Marvel’s Jessica Jones – Staffel 2	Marvel's Jessica Jones (S2)	series	2018
+52	lc2	Marvel’s Luke Cage – Staffel 2	Marvel's Luke Cage (S2)	series	2018
+53	if2	Marvel’s Iron Fist – Staffel 2	Marvel's Iron Fist (S2)	series	2018
+54	dd3	Marvel’s Daredevil – Staffel 3	Marvel's Daredevil (S3)	series	2018
+55	thor3	Thor: Tag der Entscheidung	Thor: Ragnarok	film	2017
+56	dp2	Deadpool 2	Deadpool 2	film	2018
+57	pun2	Marvel’s The Punisher – Staffel 2	Marvel's The Punisher (S2)	series	2019
+58	jj3	Marvel’s Jessica Jones – Staffel 3	Marvel's Jessica Jones (S3)	series	2019
+59	venom1	Venom	Venom	film	2018
+60	antwasp	Ant-Man and the Wasp	Ant-Man and the Wasp	film	2018
+61	iw	Avengers: Infinity War	Avengers: Infinity War	film	2018
+62	eg	Avengers: Endgame	Avengers: Endgame	film	2019
+63	loki1	Loki – Staffel 1	Loki (S1)	series	2021
+64	wi1	What If…? – Staffel 1	What If...? (S1)	animated_series	2021
+65	zomb	Marvel Zombies	Marvel Zombies	animated_series	2025
+66	wv	WandaVision	WandaVision	series	2021
+67	sc	Shang-Chi and the Legend of the Ten Rings	Shang-Chi and the Legend of the Ten Rings	film	2021
+68	fws	The Falcon and the Winter Soldier	The Falcon and the Winter Soldier	series	2021
+69	ffh	Spider-Man: Far From Home	Spider-Man: Far From Home	film	2019
+70	eter	Eternals	Eternals	film	2021
+71	ltbc	Venom: Let There Be Carnage	Venom: Let There Be Carnage	film	2021
+72	nwh	Spider-Man: No Way Home	Spider-Man: No Way Home	film	2021
+73	morb	Morbius	Morbius	film	2022
+74	itsv	Spider-Man: A New Universe	Spider-Man: Into the Spider-Verse	film	2018
+75	atsv	Spider-Man: Across the Spider-Verse	Spider-Man: Across the Spider-Verse	film	2023
+76	mom	Doctor Strange in the Multiverse of Madness	Doctor Strange in the Multiverse of Madness	film	2022
+77	hawk	Hawkeye	Hawkeye	series	2021
+78	mk	Moon Knight	Moon Knight	series	2022
+79	bp2	Black Panther: Wakanda Forever	Black Panther: Wakanda Forever	film	2022
+80	echo	Echo	Echo	series	2024
+81	shulk	She-Hulk: Die Anwältin	She-Hulk: Attorney at Law	series	2022
+82	msm	Ms. Marvel	Ms. Marvel	series	2022
+83	thor4	Thor: Love and Thunder	Thor: Love and Thunder	film	2022
+84	iheart	Ironheart	Ironheart	series	2025
+85	wbn	Werewolf by Night	Werewolf by Night	special	2022
+86	hol	The Guardians of the Galaxy Holiday Special	The Guardians of the Galaxy Holiday Special	special	2022
+87	quant	Ant-Man and the Wasp: Quantumania	Ant-Man and the Wasp: Quantumania	film	2023
+88	gotg3	Guardians of the Galaxy Vol. 3	Guardians of the Galaxy Vol. 3	film	2023
+89	si	Secret Invasion	Secret Invasion	series	2023
+90	marv	The Marvels	The Marvels	film	2023
+91	loki2	Loki – Staffel 2	Loki (S2)	series	2023
+92	wi2	What If…? – Staffel 2	What If...? (S2)	animated_series	2023
+93	nm	The New Mutants	The New Mutants	film	2020
+94	logan	Logan – The Wolverine	Logan	film	2017
+95	dw	Deadpool & Wolverine	Deadpool & Wolverine	film	2024
+96	krav	Kraven the Hunter	Kraven the Hunter	film	2024
+97	v3	Venom: The Last Dance	Venom: The Last Dance	film	2024
+98	agatha	Agatha All Along	Agatha All Along	series	2024
+99	wi3	What If…? – Staffel 3	What If...? (S3)	animated_series	2024
+100	ddba1	Daredevil: Born Again – Staffel 1	Daredevil: Born Again (S1)	series	2025
+101	cap4	Captain America: Brave New World	Captain America: Brave New World	film	2025
+102	tbolts	Thunderbolts*	Thunderbolts*	film	2025
+103	ff	The Fantastic Four: First Steps	The Fantastic Four: First Steps	film	2025
+104	wm	Wonder Man	Wonder Man	series	2026
+105	ddba2	Daredevil: Born Again – Staffel 2	Daredevil: Born Again (S2)	series	2026
+106	pun_olk	The Punisher: One Last Kill	The Punisher: One Last Kill	special	2026
+107	vq	VisionQuest	VisionQuest	series	2026
+108	smbnd	Spider-Man: Brand New Day	Spider-Man: Brand New Day	film	2026
+109	encore	Avengers: Endgame – Encore (4 Zusatzszenen)	Avengers: Endgame – Encore	film	2026
+110	doom	Avengers: Doomsday	Avengers: Doomsday	film	2026

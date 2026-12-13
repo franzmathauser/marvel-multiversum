@@ -1,0 +1,497 @@
+{
+  "eyes": {
+    "imdb_id": "tt13968252",
+    "imdb_url": "https://www.imdb.com/title/tt13968252/",
+    "trailer_url": "https://www.youtube.com/watch?v=HE5OfJSISiU",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "IMDb: series page"
+  },
+  "cap1": {
+    "imdb_id": "tt0458339",
+    "imdb_url": "https://www.imdb.com/title/tt0458339/",
+    "trailer_url": "https://www.youtube.com/watch?v=zuQT5KBrFUA",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck Heimkino",
+    "verified": true,
+    "note": "no official-channel German upload found (German distributor Paramount); third-party German trailer upload"
+  },
+  "os_carter": {
+    "imdb_id": "tt3067038",
+    "imdb_url": "https://www.imdb.com/title/tt3067038/",
+    "trailer_url": null,
+    "trailer_lang": null,
+    "trailer_channel": null,
+    "verified": false,
+    "note": "no trailer exists for this One-Shot (home-video bonus short); official English clip only: https://www.youtube.com/watch?v=Sxw2PCdqN1U (Marvel UK)"
+  },
+  "xm_fc": {
+    "imdb_id": "tt1270798",
+    "imdb_url": "https://www.imdb.com/title/tt1270798/",
+    "trailer_url": "https://www.youtube.com/watch?v=DEqekrQ1M3s",
+    "trailer_lang": "de",
+    "trailer_channel": "20th Century Studios Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "xm_ow": {
+    "imdb_id": "tt0458525",
+    "imdb_url": "https://www.imdb.com/title/tt0458525/",
+    "trailer_url": "https://www.youtube.com/watch?v=cPRJYwFz1t4",
+    "trailer_lang": "de",
+    "trailer_channel": "20th Century Studios Deutschland",
+    "verified": true,
+    "note": "Trailer 2"
+  },
+  "capm": {
+    "imdb_id": "tt4154664",
+    "imdb_url": "https://www.imdb.com/title/tt4154664/",
+    "trailer_url": "https://www.youtube.com/watch?v=tCJJRqKDrGY",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "xm1": {
+    "imdb_id": "tt0120903",
+    "imdb_url": "https://www.imdb.com/title/tt0120903/",
+    "trailer_url": "https://www.youtube.com/watch?v=KOU7EUAjomI",
+    "trailer_lang": "de",
+    "trailer_channel": "Trailerposter1",
+    "verified": true,
+    "note": "third-party German trailer upload; no official-channel German upload found"
+  },
+  "sm1": {
+    "imdb_id": "tt0145487",
+    "imdb_url": "https://www.imdb.com/title/tt0145487/",
+    "trailer_url": "https://www.youtube.com/watch?v=t06RUxPbp_c",
+    "trailer_lang": "en",
+    "trailer_channel": "Sony Pictures Entertainment",
+    "verified": true,
+    "note": "official English trailer; official German channel (Sony Pics at Home DE) lists only an OmU version, direct link not found in search; dubbed uploads only third-party"
+  },
+  "xm2": {
+    "imdb_id": "tt0290334",
+    "imdb_url": "https://www.imdb.com/title/tt0290334/",
+    "trailer_url": "https://www.youtube.com/watch?v=CFo4iILaj44",
+    "trailer_lang": "de",
+    "trailer_channel": "Moviedinho",
+    "verified": true,
+    "note": "third-party German trailer upload; no official-channel German upload found"
+  },
+  "mweb": {
+    "imdb_id": "tt11057302",
+    "imdb_url": "https://www.imdb.com/title/tt11057302/",
+    "trailer_url": "https://www.youtube.com/watch?v=rhZOVDgUuFg",
+    "trailer_lang": "de",
+    "trailer_channel": "SonyPicturesGermany",
+    "verified": true,
+    "note": null
+  },
+  "sm2": {
+    "imdb_id": "tt0316654",
+    "imdb_url": "https://www.imdb.com/title/tt0316654/",
+    "trailer_url": "https://www.youtube.com/watch?v=CA5vsCnLm34",
+    "trailer_lang": "en",
+    "trailer_channel": "Sony Pics at Home",
+    "verified": true,
+    "note": "official English trailer; German version on Sony Pics at Home DE is OmU, direct link not found in search"
+  },
+  "sm3": {
+    "imdb_id": "tt0413300",
+    "imdb_url": "https://www.imdb.com/title/tt0413300/",
+    "trailer_url": "https://www.youtube.com/watch?v=UzK1crJDlrc",
+    "trailer_lang": "de",
+    "trailer_channel": "Sony Pics at Home DE",
+    "verified": true,
+    "note": null
+  },
+  "xm3": {
+    "imdb_id": "tt0376994",
+    "imdb_url": "https://www.imdb.com/title/tt0376994/",
+    "trailer_url": "https://www.youtube.com/watch?v=kN-qQsuB2cs",
+    "trailer_lang": "de",
+    "trailer_channel": "Moviedinho",
+    "verified": true,
+    "note": "third-party German trailer upload; no official-channel German upload found"
+  },
+  "im1": {
+    "imdb_id": "tt0371746",
+    "imdb_url": "https://www.imdb.com/title/tt0371746/",
+    "trailer_url": "https://www.youtube.com/watch?v=x3LbqNE8Opw",
+    "trailer_lang": "de",
+    "trailer_channel": "Moviedinho",
+    "verified": true,
+    "note": "third-party German trailer upload; no official-channel German upload found (distributor Concorde, now LEONINE)"
+  },
+  "im2": {
+    "imdb_id": "tt1228705",
+    "imdb_url": "https://www.imdb.com/title/tt1228705/",
+    "trailer_url": "https://www.youtube.com/watch?v=RcT6WhvqhOQ",
+    "trailer_lang": "de",
+    "trailer_channel": "LEONINE Studios",
+    "verified": true,
+    "note": "LEONINE (formerly Concorde) is the German distributor"
+  },
+  "hulk": {
+    "imdb_id": "tt0800080",
+    "imdb_url": "https://www.imdb.com/title/tt0800080/",
+    "trailer_url": "https://www.youtube.com/watch?v=M6LPGlYK3TQ",
+    "trailer_lang": "de",
+    "trailer_channel": "LEONINE Studios",
+    "verified": true,
+    "note": "Trailer 02; LEONINE (formerly Concorde) is the German distributor"
+  },
+  "os_hammer": {
+    "imdb_id": "tt2011109",
+    "imdb_url": "https://www.imdb.com/title/tt2011109/",
+    "trailer_url": null,
+    "trailer_lang": null,
+    "trailer_channel": null,
+    "verified": false,
+    "note": "no trailer exists for this One-Shot (home-video bonus short); no official clip found, only unofficial full uploads"
+  },
+  "thor1": {
+    "imdb_id": "tt0800369",
+    "imdb_url": "https://www.imdb.com/title/tt0800369/",
+    "trailer_url": "https://www.youtube.com/watch?v=4Zgdayg1MuU",
+    "trailer_lang": "de",
+    "trailer_channel": "vipmagazin Kino",
+    "verified": true,
+    "note": "third-party German trailer upload; no official-channel German upload found (distributor Paramount)"
+  },
+  "os_cons": {
+    "imdb_id": "tt2011118",
+    "imdb_url": "https://www.imdb.com/title/tt2011118/",
+    "trailer_url": null,
+    "trailer_lang": null,
+    "trailer_channel": null,
+    "verified": false,
+    "note": "no trailer exists for this One-Shot (home-video bonus short); official English clip only: https://www.youtube.com/watch?v=TBJMq-isHU4 (Marvel Entertainment)"
+  },
+  "av1": {
+    "imdb_id": "tt0848228",
+    "imdb_url": "https://www.imdb.com/title/tt0848228/",
+    "trailer_url": "https://www.youtube.com/watch?v=sBm77QeVQ9E",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck Heimkino",
+    "verified": true,
+    "note": "third-party German trailer upload; no official-channel German upload found"
+  },
+  "os_47": {
+    "imdb_id": "tt2247732",
+    "imdb_url": "https://www.imdb.com/title/tt2247732/",
+    "trailer_url": null,
+    "trailer_lang": null,
+    "trailer_channel": null,
+    "verified": false,
+    "note": "no trailer exists for this One-Shot (home-video bonus short); official English clip only: https://www.youtube.com/watch?v=-vg3EyaxHWU (Marvel Australia & New Zealand)"
+  },
+  "thor2": {
+    "imdb_id": "tt1981115",
+    "imdb_url": "https://www.imdb.com/title/tt1981115/",
+    "trailer_url": "https://www.youtube.com/watch?v=l6v24HjPj0Q",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Switzerland",
+    "verified": true,
+    "note": "official Marvel channel (Switzerland), German trailer"
+  },
+  "wolv2": {
+    "imdb_id": "tt1430132",
+    "imdb_url": "https://www.imdb.com/title/tt1430132/",
+    "trailer_url": "https://www.youtube.com/watch?v=R5B3UD3XVL8",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "third-party German trailer upload; no official-channel German upload found"
+  },
+  "tasm1": {
+    "imdb_id": "tt0948470",
+    "imdb_url": "https://www.imdb.com/title/tt0948470/",
+    "trailer_url": "https://www.youtube.com/watch?v=bpEnAMqKPAY",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck Heimkino",
+    "verified": true,
+    "note": "third-party German trailer upload; no official-channel German upload found"
+  },
+  "im3": {
+    "imdb_id": "tt1300854",
+    "imdb_url": "https://www.imdb.com/title/tt1300854/",
+    "trailer_url": "https://www.youtube.com/watch?v=I-JXqQR_FKk",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "third-party German trailer upload; no official-channel German upload found"
+  },
+  "os_mand": {
+    "imdb_id": "tt3438640",
+    "imdb_url": "https://www.imdb.com/title/tt3438640/",
+    "trailer_url": null,
+    "trailer_lang": null,
+    "trailer_channel": null,
+    "verified": false,
+    "note": "no trailer exists for this One-Shot (home-video bonus short); official English clip only: https://www.youtube.com/watch?v=Ja5ngzBOziQ (Marvel Entertainment)"
+  },
+  "cap2": {
+    "imdb_id": "tt1843866",
+    "imdb_url": "https://www.imdb.com/title/tt1843866/",
+    "trailer_url": "https://www.youtube.com/watch?v=0OhvHjlJlRQ",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "dofp": {
+    "imdb_id": "tt1877832",
+    "imdb_url": "https://www.imdb.com/title/tt1877832/",
+    "trailer_url": "https://www.youtube.com/watch?v=d2ckpuvh-IM",
+    "trailer_lang": "de",
+    "trailer_channel": "20th Century Studios Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "gotg1": {
+    "imdb_id": "tt2015381",
+    "imdb_url": "https://www.imdb.com/title/tt2015381/",
+    "trailer_url": "https://www.youtube.com/watch?v=7X1CcBObtWY",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "groot1": {
+    "imdb_id": "tt13623148",
+    "imdb_url": "https://www.imdb.com/title/tt13623148/",
+    "trailer_url": "https://www.youtube.com/watch?v=_m1uzKMFJ7E",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "IMDb: series page of I Am Groot (S1 E1); season 1 trailer; third-party upload, no Marvel Deutschland S1 upload found yet"
+  },
+  "gotg2": {
+    "imdb_id": "tt3896198",
+    "imdb_url": "https://www.imdb.com/title/tt3896198/",
+    "trailer_url": "https://www.youtube.com/watch?v=-Pf7yM2sgWo",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "groot2": {
+    "imdb_id": "tt13623148",
+    "imdb_url": "https://www.imdb.com/title/tt13623148/",
+    "trailer_url": "https://www.youtube.com/watch?v=JlfiEeGwq7M",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "IMDb: series page of I Am Groot (S1 E2-5 and S2); trailer for the new episodes (season 2)"
+  },
+  "tasm2": {
+    "imdb_id": "tt1872181",
+    "imdb_url": "https://www.imdb.com/title/tt1872181/",
+    "trailer_url": "https://www.youtube.com/watch?v=NukarmpGMv8",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "third-party German trailer upload; no official-channel German upload found"
+  },
+  "dd1": {
+    "imdb_id": "tt3322312",
+    "imdb_url": "https://www.imdb.com/title/tt3322312/",
+    "trailer_url": "https://www.youtube.com/watch?v=DGxO-_Sq8SI",
+    "trailer_lang": "de",
+    "trailer_channel": "Netflix Deutschland, Österreich und Schweiz",
+    "verified": true,
+    "note": "IMDb: series page, season 1; video title names no season; assumed season 1 trailer (2015)"
+  },
+  "jj1": {
+    "imdb_id": "tt2357547",
+    "imdb_url": "https://www.imdb.com/title/tt2357547/",
+    "trailer_url": "https://www.youtube.com/watch?v=eM_FNLantTQ",
+    "trailer_lang": "de",
+    "trailer_channel": "Netflix Deutschland, Österreich und Schweiz",
+    "verified": true,
+    "note": "IMDb: series page, season 1; video title names no season; assumed season 1 trailer (2015)"
+  },
+  "av2": {
+    "imdb_id": "tt2395427",
+    "imdb_url": "https://www.imdb.com/title/tt2395427/",
+    "trailer_url": "https://www.youtube.com/watch?v=ElfuVuaRjdI",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "antman": {
+    "imdb_id": "tt0478970",
+    "imdb_url": "https://www.imdb.com/title/tt0478970/",
+    "trailer_url": "https://www.youtube.com/watch?v=6lm_qNJV-sM",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "xm_apo": {
+    "imdb_id": "tt3385516",
+    "imdb_url": "https://www.imdb.com/title/tt3385516/",
+    "trailer_url": "https://www.youtube.com/watch?v=JD_gJBJs0FE",
+    "trailer_lang": "de",
+    "trailer_channel": "20th Century Studios Deutschland",
+    "verified": true,
+    "note": "Trailer 2"
+  },
+  "xm_dp": {
+    "imdb_id": "tt6565702",
+    "imdb_url": "https://www.imdb.com/title/tt6565702/",
+    "trailer_url": "https://www.youtube.com/watch?v=wGT2kr7jOVg",
+    "trailer_lang": "de",
+    "trailer_channel": "20th Century Studios Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "dd2": {
+    "imdb_id": "tt3322312",
+    "imdb_url": "https://www.imdb.com/title/tt3322312/",
+    "trailer_url": "https://www.youtube.com/watch?v=l3Buwq64ikQ",
+    "trailer_lang": "de",
+    "trailer_channel": "Netflix Deutschland, Österreich und Schweiz",
+    "verified": true,
+    "note": "IMDb: series page, season 2; season 2 official trailer 2"
+  },
+  "lc1": {
+    "imdb_id": "tt3322314",
+    "imdb_url": "https://www.imdb.com/title/tt3322314/",
+    "trailer_url": "https://www.youtube.com/watch?v=oa3JTA2QgyI",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "IMDb: series page, season 1; video title names no season; assumed season 1 trailer (2016)"
+  },
+  "if1": {
+    "imdb_id": "tt3322310",
+    "imdb_url": "https://www.imdb.com/title/tt3322310/",
+    "trailer_url": "https://www.youtube.com/watch?v=LdeBgEhE13U",
+    "trailer_lang": "de",
+    "trailer_channel": "Netflix Deutschland, Österreich und Schweiz",
+    "verified": true,
+    "note": "IMDb: series page, season 1; video title names no season; assumed season 1 trailer (2017)"
+  },
+  "def": {
+    "imdb_id": "tt4230076",
+    "imdb_url": "https://www.imdb.com/title/tt4230076/",
+    "trailer_url": "https://www.youtube.com/watch?v=qFh3FFH25yY",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "IMDb: miniseries page; third-party German trailer upload; no official-channel German upload found"
+  },
+  "dp1": {
+    "imdb_id": "tt1431045",
+    "imdb_url": "https://www.imdb.com/title/tt1431045/",
+    "trailer_url": "https://www.youtube.com/watch?v=QdrtgVkXihk",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "third-party German trailer upload; no official-channel German upload found (distributor 20th Century Fox)"
+  },
+  "cw": {
+    "imdb_id": "tt3498820",
+    "imdb_url": "https://www.imdb.com/title/tt3498820/",
+    "trailer_url": "https://www.youtube.com/watch?v=_KpajtgcIM8",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "bw": {
+    "imdb_id": "tt3480822",
+    "imdb_url": "https://www.imdb.com/title/tt3480822/",
+    "trailer_url": "https://www.youtube.com/watch?v=FPMqq--LuRE",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "bp": {
+    "imdb_id": "tt1825683",
+    "imdb_url": "https://www.imdb.com/title/tt1825683/",
+    "trailer_url": "https://www.youtube.com/watch?v=pCIUeUtSJs8",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "2nd official trailer"
+  },
+  "smh": {
+    "imdb_id": "tt2250912",
+    "imdb_url": "https://www.imdb.com/title/tt2250912/",
+    "trailer_url": "https://www.youtube.com/watch?v=B9wEZt0_IbY",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "2nd official trailer"
+  },
+  "pun1": {
+    "imdb_id": "tt5675620",
+    "imdb_url": "https://www.imdb.com/title/tt5675620/",
+    "trailer_url": "https://www.youtube.com/watch?v=iYmGPVYXI0E",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "IMDb: series page, season 1; third-party German trailer upload; no official-channel German upload found"
+  },
+  "ds1": {
+    "imdb_id": "tt1211837",
+    "imdb_url": "https://www.imdb.com/title/tt1211837/",
+    "trailer_url": "https://www.youtube.com/watch?v=csVu15mEfQo",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "2nd official trailer"
+  },
+  "jj2": {
+    "imdb_id": "tt2357547",
+    "imdb_url": "https://www.imdb.com/title/tt2357547/",
+    "trailer_url": "https://www.youtube.com/watch?v=1kryChAGWK0",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "IMDb: series page, season 2"
+  },
+  "lc2": {
+    "imdb_id": "tt3322314",
+    "imdb_url": "https://www.imdb.com/title/tt3322314/",
+    "trailer_url": "https://www.youtube.com/watch?v=Tj9qMPiHRg4",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "IMDb: series page, season 2; third-party German trailer upload; no official-channel German upload found"
+  },
+  "if2": {
+    "imdb_id": "tt3322310",
+    "imdb_url": "https://www.imdb.com/title/tt3322310/",
+    "trailer_url": "https://www.youtube.com/watch?v=fCoNwHkGVNo",
+    "trailer_lang": "de",
+    "trailer_channel": "Netflix Deutschland, Österreich und Schweiz",
+    "verified": true,
+    "note": "IMDb: series page, season 2"
+  },
+  "dd3": {
+    "imdb_id": "tt3322312",
+    "imdb_url": "https://www.imdb.com/title/tt3322312/",
+    "trailer_url": "https://www.youtube.com/watch?v=KkzReM34XAc",
+    "trailer_lang": "de",
+    "trailer_channel": "Netflix Deutschland, Österreich und Schweiz",
+    "verified": true,
+    "note": "IMDb: series page, season 3"
+  },
+  "thor3": {
+    "imdb_id": "tt3501632",
+    "imdb_url": "https://www.imdb.com/title/tt3501632/",
+    "trailer_url": "https://www.youtube.com/watch?v=HEjGD7v67hQ",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  }
+}

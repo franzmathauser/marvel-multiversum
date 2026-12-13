@@ -1,0 +1,497 @@
+{
+  "dp2": {
+    "imdb_id": "tt5463162",
+    "imdb_url": "https://www.imdb.com/title/tt5463162/",
+    "trailer_url": "https://www.youtube.com/watch?v=-SQxHrMxU-U",
+    "trailer_lang": "de",
+    "trailer_channel": "20th Century Studios Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "pun2": {
+    "imdb_id": "tt5675620",
+    "imdb_url": "https://www.imdb.com/title/tt5675620/",
+    "trailer_url": "https://www.youtube.com/watch?v=tNFLcwKhi3A",
+    "trailer_lang": "de",
+    "trailer_channel": "Netflix Deutschland, Österreich und Schweiz",
+    "verified": true,
+    "note": "season 2 of series page"
+  },
+  "jj3": {
+    "imdb_id": "tt2357547",
+    "imdb_url": "https://www.imdb.com/title/tt2357547/",
+    "trailer_url": "https://www.youtube.com/watch?v=igrIPd0fM14",
+    "trailer_lang": "de",
+    "trailer_channel": "Netflix Deutschland, Österreich und Schweiz",
+    "verified": true,
+    "note": "season 3 of series page"
+  },
+  "venom1": {
+    "imdb_id": "tt1270797",
+    "imdb_url": "https://www.imdb.com/title/tt1270797/",
+    "trailer_url": "https://www.youtube.com/watch?v=_8IObFWQNuI",
+    "trailer_lang": "de",
+    "trailer_channel": "SonyPicturesGermany",
+    "verified": true,
+    "note": null
+  },
+  "antwasp": {
+    "imdb_id": "tt5095030",
+    "imdb_url": "https://www.imdb.com/title/tt5095030/",
+    "trailer_url": "https://www.youtube.com/watch?v=8R12gnecpjU",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "iw": {
+    "imdb_id": "tt4154756",
+    "imdb_url": "https://www.imdb.com/title/tt4154756/",
+    "trailer_url": "https://www.youtube.com/watch?v=wMTH-CU9WlY",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "eg": {
+    "imdb_id": "tt4154796",
+    "imdb_url": "https://www.imdb.com/title/tt4154796/",
+    "trailer_url": "https://www.youtube.com/watch?v=H7a5hXprRvM",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "loki1": {
+    "imdb_id": "tt9140554",
+    "imdb_url": "https://www.imdb.com/title/tt9140554/",
+    "trailer_url": "https://www.youtube.com/watch?v=RwDi2MKs-oo",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "season 1 of series page"
+  },
+  "wi1": {
+    "imdb_id": "tt10168312",
+    "imdb_url": "https://www.imdb.com/title/tt10168312/",
+    "trailer_url": "https://www.youtube.com/watch?v=BB7NwaAyE5Y",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "season 1 of series page"
+  },
+  "zomb": {
+    "imdb_id": "tt16027014",
+    "imdb_url": "https://www.imdb.com/title/tt16027014/",
+    "trailer_url": "https://www.youtube.com/watch?v=79JAVON_yBo",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "wv": {
+    "imdb_id": "tt9140560",
+    "imdb_url": "https://www.imdb.com/title/tt9140560/",
+    "trailer_url": "https://www.youtube.com/watch?v=ABIJj_kJ3Ag",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "sc": {
+    "imdb_id": "tt9376612",
+    "imdb_url": "https://www.imdb.com/title/tt9376612/",
+    "trailer_url": "https://www.youtube.com/watch?v=a80_XZDYljM",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "fws": {
+    "imdb_id": "tt9208876",
+    "imdb_url": "https://www.imdb.com/title/tt9208876/",
+    "trailer_url": "https://www.youtube.com/watch?v=XdDMroZP1uw",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "ffh": {
+    "imdb_id": "tt6320628",
+    "imdb_url": "https://www.imdb.com/title/tt6320628/",
+    "trailer_url": "https://www.youtube.com/watch?v=clMKgIZxXU8",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "eter": {
+    "imdb_id": "tt9032400",
+    "imdb_url": "https://www.imdb.com/title/tt9032400/",
+    "trailer_url": "https://www.youtube.com/watch?v=hTNzCORZigo",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "ltbc": {
+    "imdb_id": "tt7097896",
+    "imdb_url": "https://www.imdb.com/title/tt7097896/",
+    "trailer_url": "https://www.youtube.com/watch?v=irAG4fMHR5A",
+    "trailer_lang": "de",
+    "trailer_channel": "SonyPicturesGermany",
+    "verified": true,
+    "note": null
+  },
+  "nwh": {
+    "imdb_id": "tt10872600",
+    "imdb_url": "https://www.imdb.com/title/tt10872600/",
+    "trailer_url": "https://www.youtube.com/watch?v=X5ibkB5ftH0",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "morb": {
+    "imdb_id": "tt5108870",
+    "imdb_url": "https://www.imdb.com/title/tt5108870/",
+    "trailer_url": "https://www.youtube.com/watch?v=p-pIRcG_rgI",
+    "trailer_lang": "de",
+    "trailer_channel": "SonyPicturesGermany",
+    "verified": true,
+    "note": null
+  },
+  "itsv": {
+    "imdb_id": "tt4633694",
+    "imdb_url": "https://www.imdb.com/title/tt4633694/",
+    "trailer_url": "https://www.youtube.com/watch?v=E0Rxgpgu0zU",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "atsv": {
+    "imdb_id": "tt9362722",
+    "imdb_url": "https://www.imdb.com/title/tt9362722/",
+    "trailer_url": "https://www.youtube.com/watch?v=DCYDSyI_IT0",
+    "trailer_lang": "de",
+    "trailer_channel": "SonyPicturesGermany",
+    "verified": true,
+    "note": null
+  },
+  "mom": {
+    "imdb_id": "tt9419884",
+    "imdb_url": "https://www.imdb.com/title/tt9419884/",
+    "trailer_url": "https://www.youtube.com/watch?v=MeyVnCbqCDk",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "hawk": {
+    "imdb_id": "tt10160804",
+    "imdb_url": "https://www.imdb.com/title/tt10160804/",
+    "trailer_url": "https://www.youtube.com/watch?v=OQLj3n_F_9U",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "mk": {
+    "imdb_id": "tt10234724",
+    "imdb_url": "https://www.imdb.com/title/tt10234724/",
+    "trailer_url": "https://www.youtube.com/watch?v=sag2ePAruYw",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "German trailer from KinoCheck (not an official studio channel); no official Marvel DE trailer upload found, only TV spots"
+  },
+  "bp2": {
+    "imdb_id": "tt9114286",
+    "imdb_url": "https://www.imdb.com/title/tt9114286/",
+    "trailer_url": "https://www.youtube.com/watch?v=VEiy9aZLL9o",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "echo": {
+    "imdb_id": "tt13966962",
+    "imdb_url": "https://www.imdb.com/title/tt13966962/",
+    "trailer_url": "https://www.youtube.com/watch?v=lIw0VYdVrK8",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "shulk": {
+    "imdb_id": "tt10857160",
+    "imdb_url": "https://www.imdb.com/title/tt10857160/",
+    "trailer_url": "https://www.youtube.com/watch?v=zdXVKQ7hzcU",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "msm": {
+    "imdb_id": "tt10857164",
+    "imdb_url": "https://www.imdb.com/title/tt10857164/",
+    "trailer_url": "https://www.youtube.com/watch?v=IRWCoTTIdcY",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "thor4": {
+    "imdb_id": "tt10648342",
+    "imdb_url": "https://www.imdb.com/title/tt10648342/",
+    "trailer_url": "https://www.youtube.com/watch?v=DuykDNe9BFs",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "iheart": {
+    "imdb_id": "tt13623126",
+    "imdb_url": "https://www.imdb.com/title/tt13623126/",
+    "trailer_url": "https://www.youtube.com/watch?v=QdsTSiQi2zs",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "wbn": {
+    "imdb_id": "tt15318872",
+    "imdb_url": "https://www.imdb.com/title/tt15318872/",
+    "trailer_url": "https://www.youtube.com/watch?v=bLEFqhS5WmI",
+    "trailer_lang": "en",
+    "trailer_channel": "Marvel Entertainment",
+    "verified": true,
+    "note": "no German trailer found on official channels; official English trailer (Marvel Entertainment)"
+  },
+  "hol": {
+    "imdb_id": "tt13623136",
+    "imdb_url": "https://www.imdb.com/title/tt13623136/",
+    "trailer_url": "https://www.youtube.com/watch?v=_0vXmjfGWDQ",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "Marvel Deutschland upload; video title is English, German audio not confirmed"
+  },
+  "quant": {
+    "imdb_id": "tt10954600",
+    "imdb_url": "https://www.imdb.com/title/tt10954600/",
+    "trailer_url": "https://www.youtube.com/watch?v=pj5C_buFOXc",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "gotg3": {
+    "imdb_id": "tt6791350",
+    "imdb_url": "https://www.imdb.com/title/tt6791350/",
+    "trailer_url": "https://www.youtube.com/watch?v=9_Rb4tse9Uc",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "si": {
+    "imdb_id": "tt13157618",
+    "imdb_url": "https://www.imdb.com/title/tt13157618/",
+    "trailer_url": "https://www.youtube.com/watch?v=-avKbdIJHXM",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "marv": {
+    "imdb_id": "tt10676048",
+    "imdb_url": "https://www.imdb.com/title/tt10676048/",
+    "trailer_url": "https://www.youtube.com/watch?v=tkkV1FV_bT4",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "loki2": {
+    "imdb_id": "tt9140554",
+    "imdb_url": "https://www.imdb.com/title/tt9140554/",
+    "trailer_url": "https://www.youtube.com/watch?v=pdvSIKYirIw",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "season 2 of series page"
+  },
+  "wi2": {
+    "imdb_id": "tt10168312",
+    "imdb_url": "https://www.imdb.com/title/tt10168312/",
+    "trailer_url": "https://www.youtube.com/watch?v=zlDC19Hj06U",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "season 2 of series page"
+  },
+  "nm": {
+    "imdb_id": "tt4682266",
+    "imdb_url": "https://www.imdb.com/title/tt4682266/",
+    "trailer_url": "https://www.youtube.com/watch?v=k-fdWolIKDk",
+    "trailer_lang": "de",
+    "trailer_channel": "20th Century Studios Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "logan": {
+    "imdb_id": "tt3315342",
+    "imdb_url": "https://www.imdb.com/title/tt3315342/",
+    "trailer_url": "https://www.youtube.com/watch?v=rvT449baGwI",
+    "trailer_lang": "de",
+    "trailer_channel": "20th Century Studios Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "dw": {
+    "imdb_id": "tt6263850",
+    "imdb_url": "https://www.imdb.com/title/tt6263850/",
+    "trailer_url": "https://www.youtube.com/watch?v=Eu2R9YGH7uw",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "krav": {
+    "imdb_id": "tt8790086",
+    "imdb_url": "https://www.imdb.com/title/tt8790086/",
+    "trailer_url": "https://www.youtube.com/watch?v=T2kKIiPFq5U",
+    "trailer_lang": "de",
+    "trailer_channel": "SonyPicturesGermany",
+    "verified": true,
+    "note": null
+  },
+  "v3": {
+    "imdb_id": "tt16366836",
+    "imdb_url": "https://www.imdb.com/title/tt16366836/",
+    "trailer_url": "https://www.youtube.com/watch?v=M0suCEhUAx0",
+    "trailer_lang": "de",
+    "trailer_channel": "SonyPicturesGermany",
+    "verified": true,
+    "note": null
+  },
+  "agatha": {
+    "imdb_id": "tt15571732",
+    "imdb_url": "https://www.imdb.com/title/tt15571732/",
+    "trailer_url": "https://www.youtube.com/watch?v=BmDTI2JYTVs",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "wi3": {
+    "imdb_id": "tt10168312",
+    "imdb_url": "https://www.imdb.com/title/tt10168312/",
+    "trailer_url": "https://www.youtube.com/watch?v=yBA_QVHSv38",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "season 3 of series page"
+  },
+  "ddba1": {
+    "imdb_id": "tt18923754",
+    "imdb_url": "https://www.imdb.com/title/tt18923754/",
+    "trailer_url": "https://www.youtube.com/watch?v=bebJGwv1vTQ",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "season 1 of series page"
+  },
+  "cap4": {
+    "imdb_id": "tt14513804",
+    "imdb_url": "https://www.imdb.com/title/tt14513804/",
+    "trailer_url": "https://www.youtube.com/watch?v=a-vXGaiznYk",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "tbolts": {
+    "imdb_id": "tt20969586",
+    "imdb_url": "https://www.imdb.com/title/tt20969586/",
+    "trailer_url": "https://www.youtube.com/watch?v=vYpCmXcjhKU",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "ff": {
+    "imdb_id": "tt10676052",
+    "imdb_url": "https://www.imdb.com/title/tt10676052/",
+    "trailer_url": "https://www.youtube.com/watch?v=SEkYbU68KHY",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "wm": {
+    "imdb_id": "tt21066182",
+    "imdb_url": "https://www.imdb.com/title/tt21066182/",
+    "trailer_url": "https://www.youtube.com/watch?v=DH5zqYUufgg",
+    "trailer_lang": "de",
+    "trailer_channel": "Disney+ Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "ddba2": {
+    "imdb_id": "tt18923754",
+    "imdb_url": "https://www.imdb.com/title/tt18923754/",
+    "trailer_url": "https://www.youtube.com/watch?v=EXdIY16HwHg",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Switzerland",
+    "verified": true,
+    "note": "season 2 of series page; trailer from Marvel Switzerland (German-language); Marvel Deutschland only has a short S2 announcement"
+  },
+  "pun_olk": {
+    "imdb_id": "tt36042156",
+    "imdb_url": "https://www.imdb.com/title/tt36042156/",
+    "trailer_url": "https://www.youtube.com/watch?v=q12DJeA-uUg",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "vq": {
+    "imdb_id": "tt23112594",
+    "imdb_url": "https://www.imdb.com/title/tt23112594/",
+    "trailer_url": "https://www.youtube.com/watch?v=rcw2IBSlHwE",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": null
+  },
+  "smbnd": {
+    "imdb_id": "tt22084616",
+    "imdb_url": "https://www.imdb.com/title/tt22084616/",
+    "trailer_url": "https://www.youtube.com/watch?v=G0Nmw8LbpCk",
+    "trailer_lang": "de",
+    "trailer_channel": "SonyPicturesGermany",
+    "verified": true,
+    "note": null
+  },
+  "encore": {
+    "imdb_id": "tt4154796",
+    "imdb_url": "https://www.imdb.com/title/tt4154796/",
+    "trailer_url": "https://www.youtube.com/watch?v=Xmni0tLK1ik",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "no own IMDb entry found (IMDb search for \"Avengers Endgame Encore/Extended\" returns only Endgame); uses Avengers: Endgame page; German release title is \"Avengers: Endgame Extended\""
+  },
+  "doom": {
+    "imdb_id": "tt21357150",
+    "imdb_url": "https://www.imdb.com/title/tt21357150/",
+    "trailer_url": "https://www.youtube.com/watch?v=IXoUkkzkvLc",
+    "trailer_lang": "de",
+    "trailer_channel": "Marvel Deutschland",
+    "verified": true,
+    "note": "unreleased (DE start 16.12.2026)"
+  }
+}

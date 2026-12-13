@@ -1,0 +1,4217 @@
+{
+  "meta": {
+    "title": "Marvel-Multiversum – Watch-Zeitleiste",
+    "version": "1.0",
+    "as_of": "2026-12-13",
+    "language": "de",
+    "order_field": "order = empfohlene Schaureihenfolge (1 = zuerst)",
+    "enums": {
+      "type": [
+        "film",
+        "series",
+        "short",
+        "animated_series",
+        "special"
+      ],
+      "franchise": [
+        "mcu",
+        "fox_x_men",
+        "raimi_spider_man",
+        "webb_spider_man",
+        "sony_spider_man_universe",
+        "spider_verse"
+      ],
+      "platform": [
+        "cinema",
+        "disney_plus",
+        "netflix_original",
+        "bonus_material"
+      ],
+      "appearance.role": [
+        "primary",
+        "secondary",
+        "cameo",
+        "reference"
+      ],
+      "certainty": [
+        "confirmed",
+        "unconfirmed",
+        "disputed",
+        "announced"
+      ],
+      "relation.type": [
+        "continuation",
+        "crossover",
+        "reference"
+      ],
+      "relation.mechanism": [
+        "plot",
+        "post_credit",
+        "cameo",
+        "dialogue",
+        "archive_footage",
+        "re_release_scene"
+      ],
+      "relation.strength": [
+        "essential",
+        "helpful"
+      ],
+      "universe.kind": [
+        "universe",
+        "timeline",
+        "meta"
+      ],
+      "universe.designation_source": [
+        "official_film",
+        "official_marvel",
+        "handbook",
+        null
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": 1,
+      "title": "Frühe Geschichte & Vorgeschichte (bis 2012)",
+      "description": "Fundament des MCU sowie der frühen X-Men- und Spider-Man-Zeitlinien."
+    },
+    {
+      "id": 2,
+      "title": "Die Erweiterung der Welten (2013–2015)",
+      "description": "Webbs Spider-Man startet, Zukunft ist Vergangenheit spaltet die X-Men-Zeitlinie."
+    },
+    {
+      "id": 3,
+      "title": "Zersplitterung & der Weg zu Thanos (2015–2018)",
+      "description": "Neue X-Men-Zeitlinie mit Deadpool; auf Erde-616 zerbrechen die Avengers."
+    },
+    {
+      "id": 4,
+      "title": "Der Blip & die Öffnung des Multiversums (2018–2024)",
+      "description": "Nach Endgame bricht das Multiversum auf – Spider-Man- und Venom-Welten laufen zusammen."
+    },
+    {
+      "id": 5,
+      "title": "Kollision der Welten bis Avengers: Doomsday (2025–2028)",
+      "description": "X-Men, SSU-Finale, Fantastic Four und MCU steuern auf die große Kollision zu."
+    }
+  ],
+  "universes": [
+    {
+      "id": "x10o",
+      "label": "Erde-10005 · alt",
+      "description": "Fox X-Men bis 1973-Bruch",
+      "color": "#f47230",
+      "designation": "Erde-10005",
+      "number": 10005,
+      "designation_source": "official_film",
+      "kind": "timeline",
+      "note": "Ursprüngliche Fox-Zeitlinie; wird durch die Zeitreise in X-Men: Zukunft ist Vergangenheit überschrieben.",
+      "ends_at": "dofp"
+    },
+    {
+      "id": "x10n",
+      "label": "Erde-10005 · neu",
+      "description": "Fox X-Men ab DOFP",
+      "color": "#f47230",
+      "designation": "Erde-10005",
+      "number": 10005,
+      "designation_source": "official_film",
+      "kind": "timeline",
+      "branch": {
+        "from_universe": "x10o",
+        "at_title": "dofp",
+        "event": "Logans Bewusstsein reist nach 1973 und verändert die Geschichte"
+      }
+    },
+    {
+      "id": "raimi",
+      "label": "Erde-96283",
+      "description": "Raimi-Spider-Man",
+      "color": "#00b894",
+      "designation": "Erde-96283",
+      "number": 96283,
+      "designation_source": "handbook",
+      "kind": "universe",
+      "note": "Im Film nur „Raimi-Verse“."
+    },
+    {
+      "id": "webb",
+      "label": "Erde-120703",
+      "description": "Webb-Spider-Man",
+      "color": "#f2a600",
+      "designation": "Erde-120703",
+      "number": 120703,
+      "designation_source": "handbook",
+      "kind": "universe",
+      "note": "Im Film nur „Webb-Verse“."
+    },
+    {
+      "id": "ssu",
+      "label": "Erde-688",
+      "description": "Sony Spider-Man-Univ.",
+      "color": "#ee7fac",
+      "designation": "Erde-688",
+      "number": 688,
+      "designation_source": "official_film",
+      "kind": "universe",
+      "aka": [
+        "Earth-TRN688 (Fan-Wiki)"
+      ]
+    },
+    {
+      "id": "616",
+      "label": "Erde-616",
+      "description": "MCU / Heilige Zeitlinie",
+      "color": "#257de0",
+      "designation": "Erde-616",
+      "number": 616,
+      "designation_source": "official_film",
+      "kind": "universe",
+      "aka": [
+        "Earth-199999 (Across the Spider-Verse)"
+      ],
+      "note": "Heilige Zeitlinie / MCU-Hauptuniversum."
+    },
+    {
+      "id": "tva",
+      "label": "TVA / Multiversum",
+      "description": "Loki · What If · Zombies",
+      "color": "#8c8c8c",
+      "designation": null,
+      "number": null,
+      "designation_source": null,
+      "kind": "meta",
+      "note": "Außerhalb der Zeit: TVA und das verzweigte Multiversum (Loki, What If, Marvel Zombies).",
+      "branch": {
+        "from_universe": "616",
+        "at_title": "loki1",
+        "event": "Tod von „Er, der bleibt“ – die Heilige Zeitlinie verzweigt sich"
+      }
+    },
+    {
+      "id": "828",
+      "label": "Erde-828",
+      "description": "Fantastic Four",
+      "color": "#008a17",
+      "designation": "Erde-828",
+      "number": 828,
+      "designation_source": "official_marvel",
+      "kind": "universe"
+    },
+    {
+      "id": "838",
+      "label": "Erde-838",
+      "description": "Illuminati-Welt",
+      "color": "#6a4ce2",
+      "designation": "Erde-838",
+      "number": 838,
+      "designation_source": "official_film",
+      "kind": "universe"
+    },
+    {
+      "id": "sv",
+      "label": "Erde-1610",
+      "description": "Spider-Verse (animiert)",
+      "color": "#ec4647",
+      "designation": "Erde-1610",
+      "number": 1610,
+      "designation_source": "official_film",
+      "kind": "universe",
+      "aka": [
+        "Earth-1610B (Fan-Wiki)"
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "id": "eyes",
+      "order": 1,
+      "section": 1,
+      "title_de": "Eyes of Wakanda",
+      "title_original": "Eyes of Wakanda",
+      "type": "animated_series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2025,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "1260 v. Chr. – 1896",
+        "year_from": -1260,
+        "year_to": 1896
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "cap1",
+      "order": 2,
+      "section": 1,
+      "title_de": "Captain America: The First Avenger",
+      "title_original": "Captain America: The First Avenger",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2011,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "1942–1945",
+        "year_from": 1942,
+        "year_to": 1945
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "os_carter",
+      "order": 3,
+      "section": 1,
+      "title_de": "Marvel One-Shot: Agent Carter",
+      "title_original": "Marvel One-Shot: Agent Carter",
+      "type": "short",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "bonus_material",
+      "release_year": 2013,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "1946",
+        "year_from": 1946,
+        "year_to": 1946
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "xm_fc",
+      "order": 4,
+      "section": 1,
+      "title_de": "X-Men: Erste Entscheidung",
+      "title_original": "X-Men: First Class",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2011,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "1962",
+        "year_from": 1962,
+        "year_to": 1962
+      },
+      "appearances": [
+        {
+          "universe": "x10o",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "gemeinsamer Stamm beider Fox-Zeitlinien",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "xm_ow",
+      "order": 5,
+      "section": 1,
+      "title_de": "X-Men Origins: Wolverine",
+      "title_original": "X-Men Origins: Wolverine",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2009,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "1979 (Prolog 1845)",
+        "year_from": 1979,
+        "year_to": 1979
+      },
+      "appearances": [
+        {
+          "universe": "x10o",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "capm",
+      "order": 6,
+      "section": 1,
+      "title_de": "Captain Marvel",
+      "title_original": "Captain Marvel",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2019,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "1995",
+        "year_from": 1995,
+        "year_to": 1995
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "xm1",
+      "order": 7,
+      "section": 1,
+      "title_de": "X-Men",
+      "title_original": "X-Men",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2000,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "„nahe Zukunft“, ca. 2000",
+        "year_from": 2000,
+        "year_to": 2000
+      },
+      "appearances": [
+        {
+          "universe": "x10o",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "sm1",
+      "order": 8,
+      "section": 1,
+      "title_de": "Spider-Man",
+      "title_original": "Spider-Man",
+      "type": "film",
+      "franchise": "raimi_spider_man",
+      "studio": "Sony Pictures",
+      "platform": "cinema",
+      "release_year": 2002,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "ca. 2000–2002",
+        "year_from": 2000,
+        "year_to": 2002
+      },
+      "appearances": [
+        {
+          "universe": "raimi",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": true
+    },
+    {
+      "id": "xm2",
+      "order": 9,
+      "section": 1,
+      "title_de": "X-Men 2",
+      "title_original": "X2",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2003,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "ca. 2003",
+        "year_from": 2003,
+        "year_to": 2003
+      },
+      "appearances": [
+        {
+          "universe": "x10o",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "mweb",
+      "order": 10,
+      "section": 1,
+      "title_de": "Madame Web",
+      "title_original": "Madame Web",
+      "type": "film",
+      "franchise": "sony_spider_man_universe",
+      "studio": "Sony Pictures",
+      "platform": "cinema",
+      "release_year": 2024,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2003 (Prolog 1973)",
+        "year_from": 2003,
+        "year_to": 2003
+      },
+      "appearances": [
+        {
+          "universe": "ssu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": true
+    },
+    {
+      "id": "sm2",
+      "order": 11,
+      "section": 1,
+      "title_de": "Spider-Man 2",
+      "title_original": "Spider-Man 2",
+      "type": "film",
+      "franchise": "raimi_spider_man",
+      "studio": "Sony Pictures",
+      "platform": "cinema",
+      "release_year": 2004,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "ca. 2004",
+        "year_from": 2004,
+        "year_to": 2004
+      },
+      "appearances": [
+        {
+          "universe": "raimi",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "sm3",
+      "order": 12,
+      "section": 1,
+      "title_de": "Spider-Man 3",
+      "title_original": "Spider-Man 3",
+      "type": "film",
+      "franchise": "raimi_spider_man",
+      "studio": "Sony Pictures",
+      "platform": "cinema",
+      "release_year": 2007,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "ca. 2005",
+        "year_from": 2005,
+        "year_to": 2005
+      },
+      "appearances": [
+        {
+          "universe": "raimi",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "xm3",
+      "order": 13,
+      "section": 1,
+      "title_de": "X-Men: Der letzte Widerstand",
+      "title_original": "X-Men: The Last Stand",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2006,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "ca. 2006",
+        "year_from": 2006,
+        "year_to": 2006
+      },
+      "appearances": [
+        {
+          "universe": "x10o",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "im1",
+      "order": 14,
+      "section": 1,
+      "title_de": "Iron Man",
+      "title_original": "Iron Man",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2008,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2008",
+        "year_from": 2008,
+        "year_to": 2008
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "im2",
+      "order": 15,
+      "section": 1,
+      "title_de": "Iron Man 2",
+      "title_original": "Iron Man 2",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2010,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2010",
+        "year_from": 2010,
+        "year_to": 2010
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "hulk",
+      "order": 16,
+      "section": 1,
+      "title_de": "Der unglaubliche Hulk",
+      "title_original": "The Incredible Hulk",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2008,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2010",
+        "year_from": 2010,
+        "year_to": 2010
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "os_hammer",
+      "order": 17,
+      "section": 1,
+      "title_de": "One-Shot: Etwas Lustiges geschah auf dem Weg zu Thors Hammer",
+      "title_original": "Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer",
+      "type": "short",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "bonus_material",
+      "release_year": 2011,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2010",
+        "year_from": 2010,
+        "year_to": 2010
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "thor1",
+      "order": 18,
+      "section": 1,
+      "title_de": "Thor",
+      "title_original": "Thor",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2011,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2010",
+        "year_from": 2010,
+        "year_to": 2010
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "os_cons",
+      "order": 19,
+      "section": 1,
+      "title_de": "One-Shot: The Consultant (dt. auch „Der Berater“)",
+      "title_original": "Marvel One-Shot: The Consultant",
+      "type": "short",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "bonus_material",
+      "release_year": 2011,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2010",
+        "year_from": 2010,
+        "year_to": 2010
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Disney+-DE-Titel",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "av1",
+      "order": 20,
+      "section": 1,
+      "title_de": "Marvel’s The Avengers",
+      "title_original": "The Avengers",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2012,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2012",
+        "year_from": 2012,
+        "year_to": 2012
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "os_47",
+      "order": 21,
+      "section": 1,
+      "title_de": "Marvel One-Shot: Item 47",
+      "title_original": "Marvel One-Shot: Item 47",
+      "type": "short",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "bonus_material",
+      "release_year": 2012,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2012",
+        "year_from": 2012,
+        "year_to": 2012
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Titel statt „Objekt 47“",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "thor2",
+      "order": 22,
+      "section": 2,
+      "title_de": "Thor – The Dark Kingdom",
+      "title_original": "Thor: The Dark World",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2013,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Herbst 2013",
+        "year_from": 2013,
+        "year_to": 2013
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "wolv2",
+      "order": 23,
+      "section": 2,
+      "title_de": "Wolverine: Weg des Kriegers",
+      "title_original": "The Wolverine",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2013,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "ca. 2013",
+        "year_from": 2013,
+        "year_to": 2013
+      },
+      "appearances": [
+        {
+          "universe": "x10o",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "tasm1",
+      "order": 24,
+      "section": 2,
+      "title_de": "The Amazing Spider-Man",
+      "title_original": "The Amazing Spider-Man",
+      "type": "film",
+      "franchise": "webb_spider_man",
+      "studio": "Sony Pictures",
+      "platform": "cinema",
+      "release_year": 2012,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2012",
+        "year_from": 2012,
+        "year_to": 2012
+      },
+      "appearances": [
+        {
+          "universe": "webb",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Daily Bugle im Film: 12.10.2012",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "im3",
+      "order": 25,
+      "section": 2,
+      "title_de": "Iron Man 3",
+      "title_original": "Iron Man 3",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2013,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Dez. 2013",
+        "year_from": 2013,
+        "year_to": 2013
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "lt. offiz. Timeline-Buch; Filmdialog deutet auf Weihnachten 2012",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "os_mand",
+      "order": 26,
+      "section": 2,
+      "title_de": "Marvel One-Shot: Der Mandarin",
+      "title_original": "Marvel One-Shot: All Hail the King",
+      "type": "short",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "bonus_material",
+      "release_year": 2014,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2014",
+        "year_from": 2014,
+        "year_to": 2014
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "cap2",
+      "order": 27,
+      "section": 2,
+      "title_de": "The Return of the First Avenger",
+      "title_original": "Captain America: The Winter Soldier",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2014,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2014",
+        "year_from": 2014,
+        "year_to": 2014
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "dofp",
+      "order": 28,
+      "section": 2,
+      "title_de": "X-Men: Zukunft ist Vergangenheit",
+      "title_original": "X-Men: Days of Future Past",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2014,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2023 / 1973",
+        "year_from": 1973,
+        "year_to": 2023
+      },
+      "appearances": [
+        {
+          "universe": "x10o",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "x10n",
+          "role": "secondary",
+          "note": "Zeitreise 1973 erzeugt die neue Zeitlinie",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": true
+    },
+    {
+      "id": "gotg1",
+      "order": 29,
+      "section": 2,
+      "title_de": "Guardians of the Galaxy",
+      "title_original": "Guardians of the Galaxy",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2014,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Sommer 2014",
+        "year_from": 2014,
+        "year_to": 2014
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "groot1",
+      "order": 30,
+      "section": 2,
+      "title_de": "Ich bin Groot – Staffel 1, Folge 1",
+      "title_original": "I Am Groot (S1 E1)",
+      "type": "short",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2022,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Sommer 2014",
+        "year_from": 2014,
+        "year_to": 2014
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "gotg2",
+      "order": 31,
+      "section": 2,
+      "title_de": "Guardians of the Galaxy Vol. 2",
+      "title_original": "Guardians of the Galaxy Vol. 2",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2017,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Herbst 2014",
+        "year_from": 2014,
+        "year_to": 2014
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "groot2",
+      "order": 32,
+      "section": 2,
+      "title_de": "Ich bin Groot – S1 Folgen 2–5 & Staffel 2",
+      "title_original": "I Am Groot (S1 E2–5, S2)",
+      "type": "short",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": null,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Herbst 2014",
+        "year_from": 2014,
+        "year_to": 2014
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "tasm2",
+      "order": 33,
+      "section": 2,
+      "title_de": "The Amazing Spider-Man: Rise of Electro",
+      "title_original": "The Amazing Spider-Man 2",
+      "type": "film",
+      "franchise": "webb_spider_man",
+      "studio": "Sony Pictures",
+      "platform": "cinema",
+      "release_year": 2014,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "ca. 2014–2015",
+        "year_from": 2014,
+        "year_to": 2015
+      },
+      "appearances": [
+        {
+          "universe": "webb",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "dd1",
+      "order": 34,
+      "section": 2,
+      "title_de": "Marvel’s Daredevil – Staffel 1",
+      "title_original": "Marvel's Daredevil (S1)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2015,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2015",
+        "year_from": 2015,
+        "year_to": 2015
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "jj1",
+      "order": 35,
+      "section": 2,
+      "title_de": "Marvel’s Jessica Jones – Staffel 1",
+      "title_original": "Marvel's Jessica Jones (S1)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2015,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2015",
+        "year_from": 2015,
+        "year_to": 2015
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "av2",
+      "order": 36,
+      "section": 2,
+      "title_de": "Avengers: Age of Ultron",
+      "title_original": "Avengers: Age of Ultron",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2015,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Frühjahr 2015",
+        "year_from": 2015,
+        "year_to": 2015
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "antman",
+      "order": 37,
+      "section": 2,
+      "title_de": "Ant-Man",
+      "title_original": "Ant-Man",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2015,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Sommer 2015",
+        "year_from": 2015,
+        "year_to": 2015
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "xm_apo",
+      "order": 38,
+      "section": 3,
+      "title_de": "X-Men: Apocalypse",
+      "title_original": "X-Men: Apocalypse",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2016,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "1983",
+        "year_from": 1983,
+        "year_to": 1983
+      },
+      "appearances": [
+        {
+          "universe": "x10n",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "xm_dp",
+      "order": 39,
+      "section": 3,
+      "title_de": "X-Men: Dark Phoenix",
+      "title_original": "Dark Phoenix",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2019,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "1992",
+        "year_from": 1992,
+        "year_to": 1992
+      },
+      "appearances": [
+        {
+          "universe": "x10n",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "dd2",
+      "order": 40,
+      "section": 3,
+      "title_de": "Marvel’s Daredevil – Staffel 2",
+      "title_original": "Marvel's Daredevil (S2)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2016,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2015",
+        "year_from": 2015,
+        "year_to": 2015
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "lc1",
+      "order": 41,
+      "section": 3,
+      "title_de": "Marvel’s Luke Cage – Staffel 1",
+      "title_original": "Marvel's Luke Cage (S1)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2016,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2015",
+        "year_from": 2015,
+        "year_to": 2015
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "if1",
+      "order": 42,
+      "section": 3,
+      "title_de": "Marvel’s Iron Fist – Staffel 1",
+      "title_original": "Marvel's Iron Fist (S1)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2017,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2016",
+        "year_from": 2016,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "def",
+      "order": 43,
+      "section": 3,
+      "title_de": "Marvel’s The Defenders",
+      "title_original": "Marvel's The Defenders",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2017,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2016",
+        "year_from": 2016,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Miniserie",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "dp1",
+      "order": 44,
+      "section": 3,
+      "title_de": "Deadpool",
+      "title_original": "Deadpool",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2016,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "ca. 2016",
+        "year_from": 2016,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "x10n",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "cw",
+      "order": 45,
+      "section": 3,
+      "title_de": "The First Avenger: Civil War",
+      "title_original": "Captain America: Civil War",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2016,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Mai/Juni 2016",
+        "year_from": 2016,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "bw",
+      "order": 46,
+      "section": 3,
+      "title_de": "Black Widow",
+      "title_original": "Black Widow",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2021,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2016",
+        "year_from": 2016,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "bp",
+      "order": 47,
+      "section": 3,
+      "title_de": "Black Panther",
+      "title_original": "Black Panther",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2018,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2016",
+        "year_from": 2016,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "smh",
+      "order": 48,
+      "section": 3,
+      "title_de": "Spider-Man: Homecoming",
+      "title_original": "Spider-Man: Homecoming",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Sony Pictures / Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2017,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Herbst 2016",
+        "year_from": 2016,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "pun1",
+      "order": 49,
+      "section": 3,
+      "title_de": "Marvel’s The Punisher – Staffel 1",
+      "title_original": "Marvel's The Punisher (S1)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2017,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Ende 2016",
+        "year_from": 2016,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "ds1",
+      "order": 50,
+      "section": 3,
+      "title_de": "Doctor Strange",
+      "title_original": "Doctor Strange",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2016,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2016–2017",
+        "year_from": 2016,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "jj2",
+      "order": 51,
+      "section": 3,
+      "title_de": "Marvel’s Jessica Jones – Staffel 2",
+      "title_original": "Marvel's Jessica Jones (S2)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2018,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2017",
+        "year_from": 2017,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "lc2",
+      "order": 52,
+      "section": 3,
+      "title_de": "Marvel’s Luke Cage – Staffel 2",
+      "title_original": "Marvel's Luke Cage (S2)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2018,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2017",
+        "year_from": 2017,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "if2",
+      "order": 53,
+      "section": 3,
+      "title_de": "Marvel’s Iron Fist – Staffel 2",
+      "title_original": "Marvel's Iron Fist (S2)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2018,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2017",
+        "year_from": 2017,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "dd3",
+      "order": 54,
+      "section": 3,
+      "title_de": "Marvel’s Daredevil – Staffel 3",
+      "title_original": "Marvel's Daredevil (S3)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2018,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2017",
+        "year_from": 2017,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "thor3",
+      "order": 55,
+      "section": 3,
+      "title_de": "Thor: Tag der Entscheidung",
+      "title_original": "Thor: Ragnarok",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2017,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2017",
+        "year_from": 2017,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "dp2",
+      "order": 56,
+      "section": 3,
+      "title_de": "Deadpool 2",
+      "title_original": "Deadpool 2",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2018,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "ca. 2018",
+        "year_from": 2018,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "x10n",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Abspann: Zeitreise-Korrekturen in der eigenen Welt",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "pun2",
+      "order": 57,
+      "section": 3,
+      "title_de": "Marvel’s The Punisher – Staffel 2",
+      "title_original": "Marvel's The Punisher (S2)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2019,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2018",
+        "year_from": 2018,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "jj3",
+      "order": 58,
+      "section": 3,
+      "title_de": "Marvel’s Jessica Jones – Staffel 3",
+      "title_original": "Marvel's Jessica Jones (S3)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Television",
+      "platform": "netflix_original",
+      "release_year": 2019,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2018",
+        "year_from": 2018,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "venom1",
+      "order": 59,
+      "section": 3,
+      "title_de": "Venom",
+      "title_original": "Venom",
+      "type": "film",
+      "franchise": "sony_spider_man_universe",
+      "studio": "Sony Pictures",
+      "platform": "cinema",
+      "release_year": 2018,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2018",
+        "year_from": 2018,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "ssu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "antwasp",
+      "order": 60,
+      "section": 3,
+      "title_de": "Ant-Man and the Wasp",
+      "title_original": "Ant-Man and the Wasp",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2018,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Frühjahr 2018",
+        "year_from": 2018,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "iw",
+      "order": 61,
+      "section": 3,
+      "title_de": "Avengers: Infinity War",
+      "title_original": "Avengers: Infinity War",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2018,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Frühjahr 2018",
+        "year_from": 2018,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "eg",
+      "order": 62,
+      "section": 4,
+      "title_de": "Avengers: Endgame",
+      "title_original": "Avengers: Endgame",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2019,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2018 & Okt. 2023",
+        "year_from": 2018,
+        "year_to": 2023
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Loki (2012) entkommt mit dem Tesserakt",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "loki1",
+      "order": 63,
+      "section": 4,
+      "title_de": "Loki – Staffel 1",
+      "title_original": "Loki (S1)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2021,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "TVA / außerhalb der Zeit",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "tva",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": true
+    },
+    {
+      "id": "wi1",
+      "order": 64,
+      "section": 4,
+      "title_de": "What If…? – Staffel 1",
+      "title_original": "What If...? (S1)",
+      "type": "animated_series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2021,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Multiversum",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "tva",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "zomb",
+      "order": 65,
+      "section": 4,
+      "title_de": "Marvel Zombies",
+      "title_original": "Marvel Zombies",
+      "type": "animated_series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2025,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Zombie-Welt aus What If S1, ~2023+",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "tva",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "kein Erde-616; offiziell direkt nach What If",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "wv",
+      "order": 66,
+      "section": 4,
+      "title_de": "WandaVision",
+      "title_original": "WandaVision",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2021,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Okt./Nov. 2023",
+        "year_from": 2023,
+        "year_to": 2023
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "sc",
+      "order": 67,
+      "section": 4,
+      "title_de": "Shang-Chi and the Legend of the Ten Rings",
+      "title_original": "Shang-Chi and the Legend of the Ten Rings",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2021,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Frühjahr 2024",
+        "year_from": 2024,
+        "year_to": 2024
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "fws",
+      "order": 68,
+      "section": 4,
+      "title_de": "The Falcon and the Winter Soldier",
+      "title_original": "The Falcon and the Winter Soldier",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2021,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Frühjahr 2024",
+        "year_from": 2024,
+        "year_to": 2024
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "ffh",
+      "order": 69,
+      "section": 4,
+      "title_de": "Spider-Man: Far From Home",
+      "title_original": "Spider-Man: Far From Home",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Sony Pictures / Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2019,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Sommer 2024",
+        "year_from": 2024,
+        "year_to": 2024
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "eter",
+      "order": 70,
+      "section": 4,
+      "title_de": "Eternals",
+      "title_original": "Eternals",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2021,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2024",
+        "year_from": 2024,
+        "year_to": 2024
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "ltbc",
+      "order": 71,
+      "section": 4,
+      "title_de": "Venom: Let There Be Carnage",
+      "title_original": "Venom: Let There Be Carnage",
+      "type": "film",
+      "franchise": "sony_spider_man_universe",
+      "studio": "Sony Pictures",
+      "platform": "cinema",
+      "release_year": 2021,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "ca. 2020/21",
+        "year_from": 2020,
+        "year_to": 2021
+      },
+      "appearances": [
+        {
+          "universe": "ssu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": true
+    },
+    {
+      "id": "nwh",
+      "order": 72,
+      "section": 4,
+      "title_de": "Spider-Man: No Way Home",
+      "title_original": "Spider-Man: No Way Home",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Sony Pictures / Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2021,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Herbst – Weihnachten 2024",
+        "year_from": 2024,
+        "year_to": 2024
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "raimi",
+          "role": "cameo",
+          "note": "Tobey Maguire, Green Goblin, Doc Ock, Sandman",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "webb",
+          "role": "cameo",
+          "note": "Andrew Garfield, Lizard, Electro",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "ssu",
+          "role": "cameo",
+          "note": "Eddie Brock & Venom (Abspann)",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Crossover Raimi / Webb / Venom; Cameo Netflix-Daredevil",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "morb",
+      "order": 73,
+      "section": 4,
+      "title_de": "Morbius",
+      "title_original": "Morbius",
+      "type": "film",
+      "franchise": "sony_spider_man_universe",
+      "studio": "Sony Pictures",
+      "platform": "cinema",
+      "release_year": 2022,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Abspann nach NWH",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "ssu",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "616",
+          "role": "cameo",
+          "note": "Adrian Toomes / Vulture aus dem MCU (Abspann)",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": true
+    },
+    {
+      "id": "itsv",
+      "order": 74,
+      "section": 4,
+      "title_de": "Spider-Man: A New Universe",
+      "title_original": "Spider-Man: Into the Spider-Verse",
+      "type": "film",
+      "franchise": "spider_verse",
+      "studio": "Sony Pictures Animation",
+      "platform": "cinema",
+      "release_year": 2018,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Erde-1610 (eigene Zeit)",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "sv",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Universum „Erde-1610“ statt „1610B“",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "atsv",
+      "order": 75,
+      "section": 4,
+      "title_de": "Spider-Man: Across the Spider-Verse",
+      "title_original": "Spider-Man: Across the Spider-Verse",
+      "type": "film",
+      "franchise": "spider_verse",
+      "studio": "Sony Pictures Animation",
+      "platform": "cinema",
+      "release_year": 2023,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Spider-Society-Multiversum",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "sv",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "ssu",
+          "role": "secondary",
+          "note": "Spot besucht Erde-688",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "616",
+          "role": "reference",
+          "note": "Miguel verweist auf NWH („Erde-199999“), Archivmaterial",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": true
+    },
+    {
+      "id": "mom",
+      "order": 76,
+      "section": 4,
+      "title_de": "Doctor Strange in the Multiverse of Madness",
+      "title_original": "Doctor Strange in the Multiverse of Madness",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2022,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2024",
+        "year_from": 2024,
+        "year_to": 2024
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "838",
+          "role": "secondary",
+          "note": "Strange & America Chavez auf Erde-838 (Illuminati)",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": true
+    },
+    {
+      "id": "hawk",
+      "order": 77,
+      "section": 4,
+      "title_de": "Hawkeye",
+      "title_original": "Hawkeye",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2021,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Dez. 2024",
+        "year_from": 2024,
+        "year_to": 2024
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "mk",
+      "order": 78,
+      "section": 5,
+      "title_de": "Moon Knight",
+      "title_original": "Moon Knight",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2022,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Frühjahr 2025",
+        "year_from": 2025,
+        "year_to": 2025
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "bp2",
+      "order": 79,
+      "section": 5,
+      "title_de": "Black Panther: Wakanda Forever",
+      "title_original": "Black Panther: Wakanda Forever",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2022,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2025",
+        "year_from": 2025,
+        "year_to": 2025
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "echo",
+      "order": 80,
+      "section": 5,
+      "title_de": "Echo",
+      "title_original": "Echo",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2024,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Mai 2025",
+        "year_from": 2025,
+        "year_to": 2025
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "shulk",
+      "order": 81,
+      "section": 5,
+      "title_de": "She-Hulk: Die Anwältin",
+      "title_original": "She-Hulk: Attorney at Law",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2022,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Sommer 2025",
+        "year_from": 2025,
+        "year_to": 2025
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "msm",
+      "order": 82,
+      "section": 5,
+      "title_de": "Ms. Marvel",
+      "title_original": "Ms. Marvel",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2022,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Herbst 2025",
+        "year_from": 2025,
+        "year_to": 2025
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "thor4",
+      "order": 83,
+      "section": 5,
+      "title_de": "Thor: Love and Thunder",
+      "title_original": "Thor: Love and Thunder",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2022,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Herbst 2025",
+        "year_from": 2025,
+        "year_to": 2025
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "iheart",
+      "order": 84,
+      "section": 5,
+      "title_de": "Ironheart",
+      "title_original": "Ironheart",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2025,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Ende 2025",
+        "year_from": 2025,
+        "year_to": 2025
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "wbn",
+      "order": 85,
+      "section": 5,
+      "title_de": "Werewolf by Night",
+      "title_original": "Werewolf by Night",
+      "type": "special",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2022,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Ende 2025",
+        "year_from": 2025,
+        "year_to": 2025
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "hol",
+      "order": 86,
+      "section": 5,
+      "title_de": "The Guardians of the Galaxy Holiday Special",
+      "title_original": "The Guardians of the Galaxy Holiday Special",
+      "type": "special",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2022,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Dez. 2025",
+        "year_from": 2025,
+        "year_to": 2025
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "quant",
+      "order": 87,
+      "section": 5,
+      "title_de": "Ant-Man and the Wasp: Quantumania",
+      "title_original": "Ant-Man and the Wasp: Quantumania",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2023,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2026",
+        "year_from": 2026,
+        "year_to": 2026
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Quantenebene",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "gotg3",
+      "order": 88,
+      "section": 5,
+      "title_de": "Guardians of the Galaxy Vol. 3",
+      "title_original": "Guardians of the Galaxy Vol. 3",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2023,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2026",
+        "year_from": 2026,
+        "year_to": 2026
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "si",
+      "order": 89,
+      "section": 5,
+      "title_de": "Secret Invasion",
+      "title_original": "Secret Invasion",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2023,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2026",
+        "year_from": 2026,
+        "year_to": 2026
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "marv",
+      "order": 90,
+      "section": 5,
+      "title_de": "The Marvels",
+      "title_original": "The Marvels",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2023,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2026",
+        "year_from": 2026,
+        "year_to": 2026
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "x10n",
+          "role": "secondary",
+          "note": "Monica strandet bei Beast & Binary – Universum unbenannt",
+          "certainty": "unconfirmed"
+        }
+      ],
+      "note": "Abspann: Monica strandet bei Beast – Universum unbenannt",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "loki2",
+      "order": 91,
+      "section": 5,
+      "title_de": "Loki – Staffel 2",
+      "title_original": "Loki (S2)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2023,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "TVA / außerhalb der Zeit",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "tva",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "offizielle Staffel-Position nach The Marvels",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "wi2",
+      "order": 92,
+      "section": 5,
+      "title_de": "What If…? – Staffel 2",
+      "title_original": "What If...? (S2)",
+      "type": "animated_series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2023,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Multiversum",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "tva",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "nm",
+      "order": 93,
+      "section": 5,
+      "title_de": "The New Mutants",
+      "title_original": "The New Mutants",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2020,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "x10n",
+          "role": "primary",
+          "certainty": "disputed"
+        }
+      ],
+      "note": "Kontinuität zu den X-Men-Filmen unklar",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "logan",
+      "order": 94,
+      "section": 5,
+      "title_de": "Logan – The Wolverine",
+      "title_original": "Logan",
+      "type": "film",
+      "franchise": "fox_x_men",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 2017,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2029",
+        "year_from": 2029,
+        "year_to": 2029
+      },
+      "appearances": [
+        {
+          "universe": "x10n",
+          "role": "primary",
+          "certainty": "disputed"
+        }
+      ],
+      "note": "Zeitlinie umstritten; Logans Tod ist Auslöser von D&W",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "dw",
+      "order": 95,
+      "section": 5,
+      "title_de": "Deadpool & Wolverine",
+      "title_original": "Deadpool & Wolverine",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2024,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Prolog 2018 (616), Hauptteil ca. 2024",
+        "year_from": 2018,
+        "year_to": 2024
+      },
+      "appearances": [
+        {
+          "universe": "x10n",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "tva",
+          "role": "secondary",
+          "note": "TVA (Paradox) holt Wade",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "616",
+          "role": "secondary",
+          "note": "Prolog 2018: Wade bewirbt sich bei den Avengers",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "TVA; Void: Blade, Elektra, Johnny Storm",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "krav",
+      "order": 96,
+      "section": 5,
+      "title_de": "Kraven the Hunter",
+      "title_original": "Kraven the Hunter",
+      "type": "film",
+      "franchise": "sony_spider_man_universe",
+      "studio": "Sony Pictures",
+      "platform": "cinema",
+      "release_year": 2024,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "ca. 2017–2020 (Rückblende ~2001)",
+        "year_from": 2017,
+        "year_to": 2020
+      },
+      "appearances": [
+        {
+          "universe": "ssu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Platz nach Erscheinen, nicht Handlung",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "v3",
+      "order": 97,
+      "section": 5,
+      "title_de": "Venom: The Last Dance",
+      "title_original": "Venom: The Last Dance",
+      "type": "film",
+      "franchise": "sony_spider_man_universe",
+      "studio": "Sony Pictures",
+      "platform": "cinema",
+      "release_year": 2024,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "direkt nach NWH-Abspann",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "ssu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "schließt die Venom-Trilogie ab",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "agatha",
+      "order": 98,
+      "section": 5,
+      "title_de": "Agatha All Along",
+      "title_original": "Agatha All Along",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2024,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Herbst 2026",
+        "year_from": 2026,
+        "year_to": 2026
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "wi3",
+      "order": 99,
+      "section": 5,
+      "title_de": "What If…? – Staffel 3",
+      "title_original": "What If...? (S3)",
+      "type": "animated_series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2024,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Multiversum",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "tva",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "ddba1",
+      "order": 100,
+      "section": 5,
+      "title_de": "Daredevil: Born Again – Staffel 1",
+      "title_original": "Daredevil: Born Again (S1)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2025,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "Ende 2026 / Anfang 2027",
+        "year_from": 2026,
+        "year_to": 2027
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "cap4",
+      "order": 101,
+      "section": 5,
+      "title_de": "Captain America: Brave New World",
+      "title_original": "Captain America: Brave New World",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2025,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2027",
+        "year_from": 2027,
+        "year_to": 2027
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "tbolts",
+      "order": 102,
+      "section": 5,
+      "title_de": "Thunderbolts*",
+      "title_original": "Thunderbolts*",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2025,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "2027 (Abspann 14 Monate später)",
+        "year_from": 2027,
+        "year_to": 2028
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "828",
+          "role": "cameo",
+          "note": "FF-Raumschiff erreicht Erde-616 (Abspann)",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Abspann: FF-Raumschiff erreicht Erde-616",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "ff",
+      "order": 103,
+      "section": 5,
+      "title_de": "The Fantastic Four: First Steps",
+      "title_original": "The Fantastic Four: First Steps",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2025,
+      "release_date": null,
+      "status": "released",
+      "setting": {
+        "label": "1960er-Retrozukunft",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "828",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Abspann (4 Jahre später): Doom & Franklin",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "wm",
+      "order": 104,
+      "section": 5,
+      "title_de": "Wonder Man",
+      "title_original": "Wonder Man",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2026,
+      "release_date": "2026-01-27",
+      "status": "released",
+      "setting": {
+        "label": "Ende 2025 – Mitte 2027",
+        "year_from": 2025,
+        "year_to": 2027
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "ddba2",
+      "order": 105,
+      "section": 5,
+      "title_de": "Daredevil: Born Again – Staffel 2",
+      "title_original": "Daredevil: Born Again (S2)",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2026,
+      "release_date": "2026-03-24",
+      "status": "released",
+      "setting": {
+        "label": "2027",
+        "year_from": 2027,
+        "year_to": 2027
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "pun_olk",
+      "order": 106,
+      "section": 5,
+      "title_de": "The Punisher: One Last Kill",
+      "title_original": "The Punisher: One Last Kill",
+      "type": "special",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2026,
+      "release_date": "2026-05-12",
+      "status": "released",
+      "setting": {
+        "label": "2027 (parallel zu DD:BA S2)",
+        "year_from": 2027,
+        "year_to": 2027
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "vq",
+      "order": 107,
+      "section": 5,
+      "title_de": "VisionQuest",
+      "title_original": "VisionQuest",
+      "type": "series",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "disney_plus",
+      "release_year": 2026,
+      "release_date": "2026-10-14",
+      "status": "released",
+      "setting": {
+        "label": "ca. 2028",
+        "year_from": 2028,
+        "year_to": 2028
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "smbnd",
+      "order": 108,
+      "section": 5,
+      "title_de": "Spider-Man: Brand New Day",
+      "title_original": "Spider-Man: Brand New Day",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Sony Pictures / Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2026,
+      "release_date": "2026-07-29",
+      "status": "released",
+      "setting": {
+        "label": "2028 (4 Jahre nach NWH)",
+        "year_from": 2028,
+        "year_to": 2028
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "keine Multiversums-Elemente",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "encore",
+      "order": 109,
+      "section": 5,
+      "title_de": "Avengers: Endgame – Encore (4 Zusatzszenen)",
+      "title_original": "Avengers: Endgame – Encore",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2026,
+      "release_date": "2026-09-25",
+      "status": "released",
+      "setting": {
+        "label": "Doomsday-Vorlauf, ca. 2028",
+        "year_from": 2028,
+        "year_to": 2028
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "tva",
+          "role": "secondary",
+          "note": "TVA beobachtet eine Inkursion",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "x10n",
+          "role": "reference",
+          "note": "Inkursion Erde-10005 und Erde-1127",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "TVA: Inkursion Erde-10005 und Erde-1127; Doom holt Banner",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "doom",
+      "order": 110,
+      "section": 5,
+      "title_de": "Avengers: Doomsday",
+      "title_original": "Avengers: Doomsday",
+      "type": "film",
+      "franchise": "mcu",
+      "studio": "Marvel Studios",
+      "platform": "cinema",
+      "release_year": 2026,
+      "release_date": "2026-12-16",
+      "status": "upcoming",
+      "setting": {
+        "label": "ca. 2028 (14 Monate nach Thunderbolts*)",
+        "year_from": 2028,
+        "year_to": 2028
+      },
+      "appearances": [
+        {
+          "universe": "616",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "828",
+          "role": "secondary",
+          "note": "Fantastic Four",
+          "certainty": "announced"
+        },
+        {
+          "universe": "x10n",
+          "role": "secondary",
+          "note": "Fox-X-Men: Stewart, McKellen, Marsden, Cumming, Romijn, Grammer, Tatum",
+          "certainty": "announced"
+        }
+      ],
+      "note": "noch nicht im Kino (DE-Start 16.12.)",
+      "multiverse_relevant": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "r001",
+      "type": "crossover",
+      "from": "sm3",
+      "to": "nwh",
+      "from_universe": "raimi",
+      "to_universe": "616",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Peter Parker (Maguire)",
+        "Green Goblin",
+        "Doc Ock",
+        "Sandman"
+      ],
+      "description": "Zauber zieht Raimi-Figuren ins MCU",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r002",
+      "type": "crossover",
+      "from": "tasm2",
+      "to": "nwh",
+      "from_universe": "webb",
+      "to_universe": "616",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Peter Parker (Garfield)",
+        "Lizard",
+        "Electro"
+      ],
+      "description": "Zauber zieht Webb-Figuren ins MCU",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r003",
+      "type": "crossover",
+      "from": "ltbc",
+      "to": "nwh",
+      "from_universe": "ssu",
+      "to_universe": "616",
+      "mechanism": "post_credit",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Eddie Brock",
+        "Venom"
+      ],
+      "description": "Abspann: Eddie & Venom landen im MCU",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r004",
+      "type": "crossover",
+      "from": "nwh",
+      "to": "morb",
+      "from_universe": "616",
+      "to_universe": "ssu",
+      "mechanism": "post_credit",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Adrian Toomes / Vulture"
+      ],
+      "description": "Abspann Morbius: MCU-Vulture landet im SSU",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r005",
+      "type": "crossover",
+      "from": "nwh",
+      "to": "v3",
+      "from_universe": "616",
+      "to_universe": "ssu",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Eddie Brock",
+        "Venom"
+      ],
+      "description": "Eddie kehrt zurück, ein Symbiont-Rest bleibt auf 616",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r006",
+      "type": "reference",
+      "from": "nwh",
+      "to": "atsv",
+      "from_universe": "616",
+      "to_universe": "sv",
+      "mechanism": "dialogue",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [],
+      "description": "Miguel verweist auf die NWH-Ereignisse („Erde-199999“)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r007",
+      "type": "crossover",
+      "from": "eg",
+      "to": "loki1",
+      "from_universe": "616",
+      "to_universe": "tva",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Loki (Variante 2012)"
+      ],
+      "description": "Loki entkommt mit dem Tesserakt und wird von der TVA gefasst",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r008",
+      "type": "continuation",
+      "from": "loki2",
+      "to": "dw",
+      "from_universe": "tva",
+      "to_universe": "tva",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [],
+      "description": "TVA nach Lokis Opfer; Multiversum wird gehalten",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r009",
+      "type": "continuation",
+      "from": "logan",
+      "to": "dw",
+      "from_universe": "x10n",
+      "to_universe": "x10n",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Logan"
+      ],
+      "description": "Logans Tod = „Anker“-Ereignis; Wade öffnet sein Grab",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r010",
+      "type": "continuation",
+      "from": "dp2",
+      "to": "dw",
+      "from_universe": "x10n",
+      "to_universe": "x10n",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Wade Wilson"
+      ],
+      "description": "Deadpools Geschichte geht weiter",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r011",
+      "type": "continuation",
+      "from": "smbnd",
+      "to": "encore",
+      "from_universe": "616",
+      "to_universe": "616",
+      "mechanism": "re_release_scene",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Bruce Banner",
+        "Doctor Doom"
+      ],
+      "description": "Doom holt Banner (Zusatzszene)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r012",
+      "type": "continuation",
+      "from": "encore",
+      "to": "doom",
+      "from_universe": "tva",
+      "to_universe": "616",
+      "mechanism": "re_release_scene",
+      "strength": "essential",
+      "spoiler": true,
+      "characters": [
+        "Loki",
+        "Mobius",
+        "Doctor Doom"
+      ],
+      "description": "TVA meldet Inkursion mit Erde-10005; Doom schmiedet seine Maske",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r013",
+      "type": "continuation",
+      "from": "tbolts",
+      "to": "doom",
+      "from_universe": "616",
+      "to_universe": "616",
+      "mechanism": "post_credit",
+      "strength": "essential",
+      "spoiler": true,
+      "characters": [
+        "Sam Wilson",
+        "Thunderbolts"
+      ],
+      "description": "Abspann (14 Monate später): FF-Schiff erreicht 616 → Doomsday",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r014",
+      "type": "crossover",
+      "from": "ff",
+      "to": "doom",
+      "from_universe": "828",
+      "to_universe": "616",
+      "mechanism": "post_credit",
+      "strength": "essential",
+      "spoiler": true,
+      "characters": [
+        "Fantastic Four",
+        "Doctor Doom",
+        "Franklin Richards"
+      ],
+      "description": "Abspann: Doom mit Franklin; FF reisen nach 616",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r015",
+      "type": "crossover",
+      "from": "dofp",
+      "to": "doom",
+      "from_universe": "x10n",
+      "to_universe": "616",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Charles Xavier (Stewart)",
+        "Magneto (McKellen)",
+        "Cyclops",
+        "Nightcrawler",
+        "Mystique",
+        "Beast",
+        "Gambit"
+      ],
+      "description": "Rückkehr der Fox-X-Men-Darsteller",
+      "certainty": "announced"
+    },
+    {
+      "id": "r016",
+      "type": "continuation",
+      "from": "wi1",
+      "to": "zomb",
+      "from_universe": "tva",
+      "to_universe": "tva",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Spin-off der Zombie-Folge aus What If S1",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r017",
+      "type": "continuation",
+      "from": "loki1",
+      "to": "loki2",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 2 setzt direkt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r018",
+      "type": "continuation",
+      "from": "loki1",
+      "to": "wi1",
+      "from_universe": "tva",
+      "to_universe": "tva",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [],
+      "description": "Multiversum ist geöffnet",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r019",
+      "type": "continuation",
+      "from": "wi1",
+      "to": "wi2",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r020",
+      "type": "continuation",
+      "from": "wi2",
+      "to": "wi3",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r021",
+      "type": "continuation",
+      "from": "loki1",
+      "to": "mom",
+      "from_universe": "tva",
+      "to_universe": "616",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [],
+      "description": "Multiversum offen, Voraussetzung für Inkursionen",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r022",
+      "type": "continuation",
+      "from": "iw",
+      "to": "eg",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r023",
+      "type": "continuation",
+      "from": "eg",
+      "to": "wv",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Wanda Maximoff",
+        "Vision"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r024",
+      "type": "continuation",
+      "from": "wv",
+      "to": "mom",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Wanda Maximoff"
+      ],
+      "description": "Wandas Weg zur Scarlet Witch",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r025",
+      "type": "continuation",
+      "from": "wv",
+      "to": "agatha",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Agatha Harkness"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r026",
+      "type": "continuation",
+      "from": "wv",
+      "to": "vq",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "White Vision"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r027",
+      "type": "continuation",
+      "from": "agatha",
+      "to": "vq",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r028",
+      "type": "continuation",
+      "from": "wv",
+      "to": "marv",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Monica Rambeau"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r029",
+      "type": "continuation",
+      "from": "capm",
+      "to": "marv",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Carol Danvers"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r030",
+      "type": "continuation",
+      "from": "msm",
+      "to": "marv",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Kamala Khan"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r031",
+      "type": "continuation",
+      "from": "eg",
+      "to": "ffh",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Peter Parker"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r032",
+      "type": "continuation",
+      "from": "smh",
+      "to": "ffh",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Peter Parker"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r033",
+      "type": "continuation",
+      "from": "ffh",
+      "to": "nwh",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Peter Parker"
+      ],
+      "description": "Identität enthüllt (Abspann FFH)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r034",
+      "type": "continuation",
+      "from": "nwh",
+      "to": "smbnd",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Peter Parker"
+      ],
+      "description": "4 Jahre nach dem Vergessenszauber",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r035",
+      "type": "continuation",
+      "from": "sm1",
+      "to": "sm2",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r036",
+      "type": "continuation",
+      "from": "sm2",
+      "to": "sm3",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r037",
+      "type": "continuation",
+      "from": "tasm1",
+      "to": "tasm2",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r038",
+      "type": "continuation",
+      "from": "venom1",
+      "to": "ltbc",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r039",
+      "type": "continuation",
+      "from": "itsv",
+      "to": "atsv",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r040",
+      "type": "reference",
+      "from": "dd3",
+      "to": "nwh",
+      "from_universe": "616",
+      "to_universe": "616",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Matt Murdock"
+      ],
+      "description": "Cameo von Charlie Cox",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r041",
+      "type": "continuation",
+      "from": "dd3",
+      "to": "ddba1",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Matt Murdock",
+        "Wilson Fisk"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r042",
+      "type": "continuation",
+      "from": "ddba1",
+      "to": "ddba2",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r043",
+      "type": "continuation",
+      "from": "ddba2",
+      "to": "pun_olk",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Frank Castle"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r044",
+      "type": "continuation",
+      "from": "hawk",
+      "to": "echo",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Maya Lopez"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r045",
+      "type": "continuation",
+      "from": "bp2",
+      "to": "iheart",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Riri Williams"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r046",
+      "type": "continuation",
+      "from": "fws",
+      "to": "cap4",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Sam Wilson"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r047",
+      "type": "continuation",
+      "from": "bw",
+      "to": "tbolts",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Yelena Belova"
+      ],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r048",
+      "type": "continuation",
+      "from": "xm_fc",
+      "to": "dofp",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r049",
+      "type": "continuation",
+      "from": "xm3",
+      "to": "dofp",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r050",
+      "type": "continuation",
+      "from": "dofp",
+      "to": "xm_apo",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r051",
+      "type": "continuation",
+      "from": "xm_apo",
+      "to": "xm_dp",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r052",
+      "type": "continuation",
+      "from": "dp1",
+      "to": "dp2",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": null,
+      "certainty": "confirmed"
+    }
+  ]
+}
