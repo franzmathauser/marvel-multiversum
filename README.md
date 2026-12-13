@@ -34,7 +34,7 @@ Fehlen optionale Dateien, läuft die Seite trotzdem: Trailer- und IMDb-Knöpfe f
 - `data/characters.json` wird von `research/build_chars.py` erzeugt (`python3 research/build_chars.py`). Änderungen an Figuren dort vornehmen, nicht im JSON. Titel von 2026 (u. a. Doomsday, Encore, VisionQuest, Brand New Day) beruhen auf wenigen Quellen; Doomsday-Auftritte sind als `announced` markiert.
 - `data/links-*.json`: IMDb-IDs über die IMDb-Suche, Trailer über YouTube-Suche und oEmbed geprüft. „Deutsch“ ist aus Kanal und Videotitel abgeleitet, nicht angehört. Inoffizielle Uploads (meist KinoCheck) sind im Feld `note` markiert; ohne deutschen Trailer steht `trailer_lang: "en"`, die One-Shots haben keinen Trailer.
 - `data/media-*.json`: Plakate von TMDB (`poster_lang` sagt, ob das Plakat deutsch oder englisch ist). Die FSK-Freigabe stammt aus der in `fsk_source` genannten Quelle; Titel ohne bekannte Freigabe haben `fsk: null` und bleiben beim Filter „Bis FSK“ immer sichtbar.
-- `data/character-images-*.json`: Bilder aus Fandom-Fanwikis, direkt vom Fandom-CDN geladen (ohne Referrer).
+- `data/character-images-*.json`: Bilder aus Fandom-Fanwikis, direkt vom Fandom-CDN geladen. Der Browser schickt dabei nur die Herkunft der Seite als Referrer mit (`referrerpolicy="origin"`); ohne Referrer lehnt Fandom die Bilder ab.
 
 ## Hinweis
 

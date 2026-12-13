@@ -40,5 +40,5 @@ const initials = (name: string) =>
 
 /** Round character image; initials placeholder when there is none. */
 export const avatarHtml = (img: CharImage | undefined, name: string, cls: string) => img?.image_url
-  ? `<img class="avatar ${cls}" src="${esc(img.image_url)}" alt="${esc(name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fallback="${esc(initials(name))}">`
+  ? `<img class="avatar ${cls}" src="${esc(img.image_url)}" alt="${esc(name)}" loading="lazy" decoding="async" referrerpolicy="origin" data-fallback="${esc(initials(name))}">`
   : `<span class="avatar ${cls} ph" aria-hidden="true">${esc(initials(name))}</span>`;
