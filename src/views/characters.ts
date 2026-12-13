@@ -115,15 +115,19 @@ export function renderCharacters(root: HTMLElement, data: AppData): void {
       .join('');
     return `<li class="ch-card" id="ch-${esc(e.c.id)}" tabindex="-1">
       <div class="ch-card-top">
-        ${avatarHtml(img, e.c.name, 'ch-avatar')}
-        <h3 class="ch-name">${esc(e.display)}</h3>
-        <span class="ch-count">${apps.length} Titel</span>
-      </div>
-      <div class="ch-meta">
-        ${e.c.actor ? `<span class="ch-actor">${esc(e.c.actor)}</span>` : ''}
-        <span class="ch-badge ch-badge--${esc(e.c.alignment)}">${ALIGN_LABEL[e.c.alignment] ?? esc(e.c.alignment)}</span>
-        ${img?.page_url ? `<a class="ch-wiki" href="${esc(img.page_url)}" target="_blank" rel="noopener" aria-label="${esc(e.c.name)} im Fandom-Wiki (neues Fenster)">Wiki ↗</a>` : ''}
-        ${u ? `<span class="ch-home"><span class="ch-dot" style="background:${esc(u.color)}" aria-hidden="true"></span>${esc(u.label)}</span>` : ''}
+        ${avatarHtml(img, e.c.name, 'ch-portrait')}
+        <div class="ch-info">
+          <h3 class="ch-name">${esc(e.display)}</h3>
+          ${e.c.actor ? `<span class="ch-actor">${esc(e.c.actor)}</span>` : ''}
+          <div class="ch-meta">
+            <span class="ch-badge ch-badge--${esc(e.c.alignment)}">${ALIGN_LABEL[e.c.alignment] ?? esc(e.c.alignment)}</span>
+            ${u ? `<span class="ch-home"><span class="ch-dot" style="background:${esc(u.color)}" aria-hidden="true"></span>${esc(u.label)}</span>` : ''}
+          </div>
+          <div class="ch-meta">
+            <span class="ch-count">${apps.length} Titel</span>
+            ${img?.page_url ? `<a class="ch-wiki" href="${esc(img.page_url)}" target="_blank" rel="noopener" aria-label="${esc(e.c.name)} im Fandom-Wiki (neues Fenster)">Wiki ↗</a>` : ''}
+          </div>
+        </div>
       </div>
       ${chips ? `<ul class="ch-titles" aria-label="Titel">${chips}</ul>` : ''}
     </li>`;
