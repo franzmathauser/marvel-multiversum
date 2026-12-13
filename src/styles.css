@@ -155,13 +155,9 @@ select {
 .fsk-6 { background: #ffed00; } .fsk-12 { background: #00a651; } .fsk-16 { background: #1e9bd7; } .fsk-18 { background: #e2001a; color: #fff; }
 
 /* posters and character images (box size is fixed so lazy loading does not shift the layout) */
-.detail-head { display: flex; gap: 14px; align-items: flex-start; min-width: 0; }
 .poster { display: block; flex-shrink: 0; width: 120px; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 8px; background: var(--surface-2); }
 .poster.ph { border: 1px solid var(--line); }
 .poster-lg { width: min(240px, 70%); align-self: center; }
-/* the side panel is narrow: smaller poster and title so the name fits in two lines */
-.detail-head .poster { width: 84px; }
-.detail-head .detail-title { font-size: 28px; line-height: 1.05; }
 .avatar { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; border-radius: 999px; object-fit: cover; background: var(--surface-2); color: var(--muted); font-weight: 700; overflow: hidden; }
 .avatar-sm { width: 24px; height: 24px; font-size: 10px; margin-left: -6px; }
 

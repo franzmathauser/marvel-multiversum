@@ -84,8 +84,9 @@ export function detailHtml(data: AppData, t: Title, c: DetailCtx, mobile: boolea
   const head = mobile
     ? `<a class="btn back" href="#/">‹ Zeitleiste</a>${posterHtml(m, t, 'poster-lg')}
        <div class="overline">Nr. ${t.order}${t.multiverse_relevant ? ' · Multiversum-Knoten' : ''}</div><h1 class="detail-title" tabindex="-1">${esc(t.title_de)}</h1>`
-    : `<div class="row-between"><div class="detail-head">${posterHtml(m, t)}<div><div class="overline">Ausgewählt · Nr. ${t.order}</div><h2 class="detail-title">${esc(t.title_de)}</h2></div></div>
-       <a class="icon-btn" href="#/" aria-label="Details schließen">✕</a></div>`;
+    : `<div class="row-between"><div class="overline">Ausgewählt · Nr. ${t.order}</div>
+       <a class="icon-btn" href="#/" aria-label="Details schließen">✕</a></div>
+       ${posterHtml(m, t, 'poster-lg')}<h2 class="detail-title">${esc(t.title_de)}</h2>`;
   return `${head}
     <div class="muted small">${metaLine(t)} · ${esc(t.studio)}${m?.fsk != null ? ` ${fskBadge(m)}` : ''}<br>Spielt: ${esc(t.setting.label)}${t.title_original !== t.title_de ? `<br>Original: ${esc(t.title_original)}` : ''}</div>
     <ul class="apps">${apps}</ul>
