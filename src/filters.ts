@@ -14,6 +14,8 @@ export interface Filters {
   contract: boolean;
   spoilers: boolean;
   multiverseOnly: boolean;
+  /** hide titles rated above this FSK; null = all. Unknown ratings always stay visible. */
+  maxFsk: number | null;
 }
 
 export function defaultFilters(data: AppData): Filters {
@@ -27,6 +29,7 @@ export function defaultFilters(data: AppData): Filters {
     contract: true,
     spoilers: false,
     multiverseOnly: false,
+    maxFsk: null,
   };
 }
 
@@ -37,6 +40,7 @@ export function applyFilters(data: AppData, f: Filters, query: string) {
     f.types.has(t.type) && f.platforms.has(t.platform) &&
     (f.seen === 'all' || (f.seen === 'seen') === isSeen(t.id)) &&
     (!f.multiverseOnly || t.multiverse_relevant) &&
+    (f.maxFsk == null || (data.media[t.id]?.fsk ?? 0) <= f.maxFsk) &&
     t.appearances.some((a) => a.role !== 'reference' && f.universes.has(a.universe)) &&
     (!withChar || withChar.has(t.id)) &&
     (!q || t.title_de.toLowerCase().includes(q) || t.title_original.toLowerCase().includes(q));
@@ -88,6 +92,8 @@ export function filtersHtml(data: AppData, f: Filters, summary: string): string 
     ${group('Plattform', [...plats].map(([k, n]) => chip(`${PLAT_DE[k]} ${n}`, f.platforms.has(k), 'platform', k)))}
     ${group('Universen', data.universes.map((u) => chip(u.label, f.universes.has(u.id), 'universe', u.id, u.color)))}
     ${group('Verbindungen', (Object.keys(RTYPE_DE) as RelationType[]).map((k) => chip(RTYPE_DE[k], f.relTypes.has(k), 'reltype', k)))}
+    ${Object.values(data.media).some((m) => m.fsk != null) ? group('Bis FSK', ([[null, 'Alle'], [6, '6'], [12, '12'], [16, '16']] as const)
+      .map(([k, l]) => chip(l, f.maxFsk === k, 'max-fsk', String(k ?? '')))) : ''}
     ${charSelect}
     <div class="switches">
       ${switchHtml('Lücken überbrücken', f.contract, 'contract')}

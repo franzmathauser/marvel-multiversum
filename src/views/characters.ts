@@ -1,6 +1,7 @@
 import './characters.css';
 import type { AppData, Character, CharacterAppearance, Title } from '../types';
 import { isSeen, onSeenChange } from '../store';
+import { avatarHtml } from '../labels';
 
 type Align = Character['alignment'];
 type AlignFilter = 'all' | Align;
@@ -96,6 +97,7 @@ export function renderCharacters(root: HTMLElement, data: AppData): void {
 
   const card = (e: Entry, apps: Entry['apps']) => {
     const u = e.c.home_universe ? data.universeById.get(e.c.home_universe) : undefined;
+    const img = data.charImages[e.c.id];
     const chips = apps
       .map(({ app, title }) => {
         const main = title.appearances.find((a) => a.role === 'primary') ?? title.appearances[0];
@@ -113,12 +115,14 @@ export function renderCharacters(root: HTMLElement, data: AppData): void {
       .join('');
     return `<li class="ch-card" id="ch-${esc(e.c.id)}" tabindex="-1">
       <div class="ch-card-top">
+        ${avatarHtml(img, e.c.name, 'ch-avatar')}
         <h3 class="ch-name">${esc(e.display)}</h3>
         <span class="ch-count">${apps.length} Titel</span>
       </div>
       <div class="ch-meta">
         ${e.c.actor ? `<span class="ch-actor">${esc(e.c.actor)}</span>` : ''}
         <span class="ch-badge ch-badge--${esc(e.c.alignment)}">${ALIGN_LABEL[e.c.alignment] ?? esc(e.c.alignment)}</span>
+        ${img?.page_url ? `<a class="ch-wiki" href="${esc(img.page_url)}" target="_blank" rel="noopener" aria-label="${esc(e.c.name)} im Fandom-Wiki (neues Fenster)">Wiki ↗</a>` : ''}
         ${u ? `<span class="ch-home"><span class="ch-dot" style="background:${esc(u.color)}" aria-hidden="true"></span>${esc(u.label)}</span>` : ''}
       </div>
       ${chips ? `<ul class="ch-titles" aria-label="Titel">${chips}</ul>` : ''}

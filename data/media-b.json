@@ -1,0 +1,442 @@
+{
+  "dp2": {
+    "tmdb_id": "movie/383498",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mbUbTCc5oc5chSfVmJEAfcz19mn.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "pun2": {
+    "tmdb_id": "tv/67178",
+    "poster_url": "https://image.tmdb.org/t/p/w500/agNYq5XZnGfmYetUMyyM2RdPY70.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 2 poster (tv/67178/season/2); no German season poster on TMDB; no FSK db entry for Netflix series; netflix.com/de title page showed no rating to the fetcher"
+  },
+  "jj3": {
+    "tmdb_id": "tv/38472",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dOPx3bj3x6eXYXQJUUIHXvWRSSB.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 3 poster (tv/38472/season/3); no German season poster on TMDB; FSK db only has season 1 (FSK 16 max); no rating found for season 3; netflix.com/de page showed no rating to the fetcher"
+  },
+  "venom1": {
+    "tmdb_id": "movie/335983",
+    "poster_url": "https://image.tmdb.org/t/p/w500/e8XOhZTizIl4vTzOYqaUWIhI5iC.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "antwasp": {
+    "tmdb_id": "movie/363088",
+    "poster_url": "https://image.tmdb.org/t/p/w500/41imUCjSKoBjPUrfeCqib8KAvHS.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "iw": {
+    "tmdb_id": "movie/299536",
+    "poster_url": "https://image.tmdb.org/t/p/w500/lJGZlz0lGzd8nuplkkiLXG9yCbr.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "eg": {
+    "tmdb_id": "movie/299534",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ibO8Pj0aA1nwj3Q9FMpMcYZkdCA.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "loki1": {
+    "tmdb_id": "tv/84958",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8uVqe9ThcuYVNdh4O0kuijIWMLL.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 1 poster (tv/84958/season/1); no German season poster on TMDB; all episodes S1 rated 12"
+  },
+  "wi1": {
+    "tmdb_id": "tv/91363",
+    "poster_url": "https://image.tmdb.org/t/p/w500/lztz5XBMG1x6Y5ubz7CxfPFsAcW.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "season 1 poster (tv/91363/season/1); no German season poster on TMDB; series-level rating for all seasons, not season-specific"
+  },
+  "zomb": {
+    "tmdb_id": "tv/138505",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mwKj9ERGFXsWot0nXgQ5yMQf9I7.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "no German poster on TMDB"
+  },
+  "wv": {
+    "tmdb_id": "tv/85271",
+    "poster_url": "https://image.tmdb.org/t/p/w500/glKDfE6btIRcVB5zrjspRIs4r52.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; per-episode FSK 0-12; highest (ep 8-9) = 12"
+  },
+  "sc": {
+    "tmdb_id": "movie/566525",
+    "poster_url": "https://image.tmdb.org/t/p/w500/AjXzHBNlmCXZnvpONbUhGtgiUiA.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "fws": {
+    "tmdb_id": "tv/88396",
+    "poster_url": "https://image.tmdb.org/t/p/w500/o39vrKrNJOQtrojB5hMYNPoi30M.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "episodes 2-6 rated 12 (ep 1 not found in FSK db)"
+  },
+  "ffh": {
+    "tmdb_id": "movie/429617",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mp2rchOm2nchJ3E3fPzTFzkuLd3.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "eter": {
+    "tmdb_id": "movie/524434",
+    "poster_url": "https://image.tmdb.org/t/p/w500/sVvtzCxk4wowhU1g4fS6AG2MWg5.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "ltbc": {
+    "tmdb_id": "movie/580489",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ztoy8TiHu9qa22bW1DkhdNIzeF9.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "nwh": {
+    "tmdb_id": "movie/634649",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iNKf4D0AzOj9GLq8ZyG3WZaqibL.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "morb": {
+    "tmdb_id": "movie/526896",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bSV2fyGY9ce6OfUV47xEJdNsQNY.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "itsv": {
+    "tmdb_id": "movie/324857",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vOpV6HrtAkNQxCWAgtU4NmQ1KPe.jpg",
+    "poster_lang": "de",
+    "fsk": 6,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "atsv": {
+    "tmdb_id": "movie/569094",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6jYQM7zldTF0q6Ky1XbIJCNsS2L.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "mom": {
+    "tmdb_id": "movie/453395",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nRDLWnkyMpG2OnI9ZsV11y7Dh28.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "hawk": {
+    "tmdb_id": "tv/88329",
+    "poster_url": "https://image.tmdb.org/t/p/w500/2kLosa4O7g5Gw5D3Lm4AamIgzOy.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "all episodes rated 12"
+  },
+  "mk": {
+    "tmdb_id": "tv/92749",
+    "poster_url": "https://image.tmdb.org/t/p/w500/m9fANhU0knW4wPmTekBCJFOmVve.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "Disney+ series-level rating (highest episode)"
+  },
+  "bp2": {
+    "tmdb_id": "movie/505642",
+    "poster_url": "https://image.tmdb.org/t/p/w500/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB"
+  },
+  "echo": {
+    "tmdb_id": "tv/122226",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vFyJH630cF68LohVYjQW49074Sy.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "no German poster on TMDB"
+  },
+  "shulk": {
+    "tmdb_id": "tv/92783",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fUFsfY8v3mKaNRc3vvNfaSqfzWd.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": null
+  },
+  "msm": {
+    "tmdb_id": "tv/92782",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iWiBmZwboHN8WJ9wPHECCFRbW4K.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": null
+  },
+  "thor4": {
+    "tmdb_id": "movie/616037",
+    "poster_url": "https://image.tmdb.org/t/p/w500/1YvsQrN6RWDjxfaI8YMpACLM3HI.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "iheart": {
+    "tmdb_id": "tv/114471",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dOh6MJpdlQhYpLBhzhNQeYGKTZ5.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "no German poster on TMDB"
+  },
+  "wbn": {
+    "tmdb_id": "movie/894205",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mvIvNKRIJPPS7WSFarFhOAGIVnU.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "no German poster on TMDB; not in FSK database"
+  },
+  "hol": {
+    "tmdb_id": "movie/774752",
+    "poster_url": "https://image.tmdb.org/t/p/w500/i2eCryA93yXGLtXoZY6I30qNQEj.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "not in FSK database"
+  },
+  "quant": {
+    "tmdb_id": "movie/640146",
+    "poster_url": "https://image.tmdb.org/t/p/w500/j3C9sEaEmqFqoZmnzQMFzKbLuNQ.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "gotg3": {
+    "tmdb_id": "movie/447365",
+    "poster_url": "https://image.tmdb.org/t/p/w500/d1DEggMecolWV6ZUcrygiLAqxOJ.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "si": {
+    "tmdb_id": "tv/114472",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oijUhcNkGRoxwdjNjzeXrQwFF01.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "episodes 3-6 rated 16 (ep 1-2 not found in FSK db)"
+  },
+  "marv": {
+    "tmdb_id": "movie/609681",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dWIieoTI4GF1YYSqDMcU4InwVco.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "loki2": {
+    "tmdb_id": "tv/84958",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oJdVHUYrjdS2IqiNztVIP4GPB1p.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 2 poster (tv/84958/season/2); no German season poster on TMDB; all episodes S2 rated 12"
+  },
+  "wi2": {
+    "tmdb_id": "tv/91363",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3yhoq5LVMgKy9rEriH6ytq9BoJV.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "season 2 poster (tv/91363/season/2); no German season poster on TMDB; series-level rating for all seasons, not season-specific"
+  },
+  "nm": {
+    "tmdb_id": "movie/340102",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hP4gLxAYOBeTMMpuL1x9BjmWw2V.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "logan": {
+    "tmdb_id": "movie/263115",
+    "poster_url": "https://image.tmdb.org/t/p/w500/y4KWNN6ROnKaefdTFdu5kKMVN59.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "dw": {
+    "tmdb_id": "movie/533535",
+    "poster_url": "https://image.tmdb.org/t/p/w500/chDpMyvXNDFMhg3yUknITnGUCUk.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "krav": {
+    "tmdb_id": "movie/539972",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5LKX7MXMUZnWqq0roY45C1KkaYY.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "v3": {
+    "tmdb_id": "movie/912649",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vKXYRRKHBwsCHbA1SBp0ZnWlEtd.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "agatha": {
+    "tmdb_id": "tv/138501",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mGsxKwXUjojitRv2E9qMTbxbBRd.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "no German poster on TMDB"
+  },
+  "cap4": {
+    "tmdb_id": "movie/822119",
+    "poster_url": "https://image.tmdb.org/t/p/w500/38rVcEQd4sqqaGqzxdkRi65jd4b.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "tbolts": {
+    "tmdb_id": "movie/986056",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6uWxh2pJlQ40wSYF7axq6IBhK3J.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "wi3": {
+    "tmdb_id": "tv/91363",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bbGeKXKoualYRYqvFYiv8fPZK0d.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "season 3 poster (tv/91363/season/3); no German season poster on TMDB; series-level rating for all seasons, not season-specific"
+  },
+  "ddba1": {
+    "tmdb_id": "tv/202555",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9lLuhV703HGCbnz6FxnqCwIwzAZ.jpg",
+    "poster_lang": "en",
+    "fsk": 18,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "season 1 poster (tv/202555/season/1); no German season poster on TMDB; series-level rating covering both seasons, not season-specific"
+  },
+  "ddba2": {
+    "tmdb_id": "tv/202555",
+    "poster_url": "https://image.tmdb.org/t/p/w500/timvsedxh5ce795tsv6EDTZmmXW.jpg",
+    "poster_lang": "en",
+    "fsk": 18,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "season 2 poster (tv/202555/season/2); no German season poster on TMDB; series-level rating covering both seasons, not season-specific"
+  },
+  "ff": {
+    "tmdb_id": "movie/617126",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qerflS8AU23XopttgDFBsbe1L0D.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "wm": {
+    "tmdb_id": "tv/198178",
+    "poster_url": "https://image.tmdb.org/t/p/w500/2XSHwBHIvIDPpbcH4ntQIItlThG.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "no German poster on TMDB"
+  },
+  "pun_olk": {
+    "tmdb_id": "movie/1439930",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg",
+    "poster_lang": "en",
+    "fsk": 18,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "no German poster on TMDB; not in FSK database"
+  },
+  "vq": {
+    "tmdb_id": "tv/213375",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "disney+ (de-de Altersfreigabe)",
+    "note": "no German poster on TMDB"
+  },
+  "smbnd": {
+    "tmdb_id": "movie/969681",
+    "poster_url": "https://image.tmdb.org/t/p/w500/h2R2dPbIyjxXorGL6V8Mau01hJy.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "encore": {
+    "tmdb_id": "movie/299534",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ibO8Pj0aA1nwj3Q9FMpMcYZkdCA.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "poster = Avengers: Endgame (movie/299534), Encore has no own poster by design; FSK entry 'Avengers: Endgame Extended' (orig. 'Avengers: Endgame Encore'), Prüfnr. 289652, cinema 2026"
+  },
+  "doom": {
+    "tmdb_id": "movie/1003596",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  }
+}

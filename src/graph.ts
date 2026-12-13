@@ -1,4 +1,4 @@
-import { esc, metaLine, primaryUniverse } from './labels';
+import { esc, fskBadge, metaLine, primaryUniverse } from './labels';
 import { isSeen } from './store';
 import type { AppData, Title, ViewRelation } from './types';
 
@@ -27,7 +27,7 @@ export function laneGraphHtml(data: AppData, titles: Title[], relations: ViewRel
     }
     ys.set(t.id, y + RH / 2);
     y += RH;
-    rows.push(rowHtml(t, RH, padl, t.id === o.selected, !!o.compact));
+    rows.push(rowHtml(t, RH, padl, t.id === o.selected, !!o.compact, o.compact ? '' : fskBadge(data.media[t.id])));
   }
   const H = y;
   const parts: string[] = [];
@@ -93,13 +93,13 @@ export function laneGraphHtml(data: AppData, titles: Title[], relations: ViewRel
   </div>`;
 }
 
-function rowHtml(t: Title, RH: number, padl: number, selected: boolean, compact: boolean): string {
+function rowHtml(t: Title, RH: number, padl: number, selected: boolean, compact: boolean, fsk: string): string {
   const seen = isSeen(t.id);
   const meta = compact ? metaLine(t) : `${metaLine(t)} · spielt ${esc(t.setting.label)}`;
   return `<a class="trow${selected ? ' selected' : ''}" href="#/titel/${esc(t.id)}" data-row="${esc(t.id)}" style="height:${RH}px;padding-left:${padl}px"${selected ? ' aria-current="true"' : ''}>
     <span class="ord">${t.order}</span>
     <span class="tmain"><span class="ttitle">${esc(t.title_de)}${seen ? ' <span class="seen-mark" title="gesehen" aria-label="gesehen">✓</span>' : ''}${t.multiverse_relevant ? ' <span class="mv-tag">Multiversum</span>' : ''}</span>
-    <span class="tmeta">${meta}</span></span></a>`;
+    <span class="tmeta">${fsk ? `${fsk} ` : ''}${meta}</span></span></a>`;
 }
 
 /** Vertical lane labels above the graph. */

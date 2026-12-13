@@ -34,11 +34,22 @@ export interface TitleLinks {
   trailer_lang: 'de' | 'en' | null; verified?: boolean; note?: string | null;
 }
 
+export type Fsk = 0 | 6 | 12 | 16 | 18;
+/** data/media-*.json: URLs are null unless https on the allowed host (checked in data.ts) */
+export interface TitleMedia {
+  tmdb_id: number | null; poster_url: string | null; poster_lang?: 'de' | 'en' | null;
+  fsk: Fsk | null; fsk_source?: string | null; note?: string | null;
+}
+/** data/character-images-*.json */
+export interface CharImage { image_url: string | null; page_url: string | null; wiki?: string | null; note?: string | null }
+
 export interface AppData {
   sections: Section[]; universes: Universe[]; titles: Title[]; relations: Relation[];
   characters: Character[]; charApps: CharacterAppearance[];
   /** keyed by title id; may be empty while research is incomplete */
   links: Record<string, TitleLinks>;
+  media: Record<string, TitleMedia>;
+  charImages: Record<string, CharImage>;
   byId: Map<string, Title>;
   universeById: Map<string, Universe>;
   characterById: Map<string, Character>;

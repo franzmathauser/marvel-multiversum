@@ -1,4 +1,4 @@
-import { MECH_DE, ROLE_DE, RTYPE_DE, esc, metaLine, primaryUniverse, upcoming } from '../labels';
+import { MECH_DE, ROLE_DE, RTYPE_DE, avatarHtml, esc, fskBadge, metaLine, posterHtml, primaryUniverse, upcoming } from '../labels';
 import { prerequisites, type Scope } from '../paths';
 import { isSeen } from '../store';
 import type { AppData, Relation, Title } from '../types';
@@ -72,7 +72,7 @@ function characters(data: AppData, t: Title): string {
   return `<div><h3>Figuren in diesem Titel</h3><div class="chips">${apps.map((a) =>
 {
     const ch = data.characterById.get(a.character)!; // name + actor: several Peter Parkers exist
-    return `<a class="chip" href="#/figuren?c=${encodeURIComponent(a.character)}">${esc(ch.name)}${ch.actor ? ` (${esc(ch.actor)})` : ''}</a>`;
+    return `<a class="chip" href="#/figuren?c=${encodeURIComponent(a.character)}">${data.charImages[a.character]?.image_url ? avatarHtml(data.charImages[a.character], ch.name, 'avatar-sm') : ''}${esc(ch.name)}${ch.actor ? ` (${esc(ch.actor)})` : ''}</a>`;
   }).join('')}</div></div>`;
 }
 
@@ -80,13 +80,14 @@ function characters(data: AppData, t: Title): string {
 export function detailHtml(data: AppData, t: Title, c: DetailCtx, mobile: boolean): string {
   const apps = t.appearances.map((a) =>
     `<li>${dot(data.universeById.get(a.universe)!.color)}<strong>${esc(data.universeById.get(a.universe)!.label)}</strong> <span class="muted">${ROLE_DE[a.role]}${a.certainty !== 'confirmed' ? ' ?' : ''}</span></li>`).join('');
+  const m = data.media[t.id];
   const head = mobile
-    ? `<a class="btn back" href="#/">‹ Zeitleiste</a>
+    ? `<a class="btn back" href="#/">‹ Zeitleiste</a>${posterHtml(m, t, 'poster-lg')}
        <div class="overline">Nr. ${t.order}${t.multiverse_relevant ? ' · Multiversum-Knoten' : ''}</div><h1 class="detail-title" tabindex="-1">${esc(t.title_de)}</h1>`
-    : `<div class="row-between"><div><div class="overline">Ausgewählt · Nr. ${t.order}</div><h2 class="detail-title">${esc(t.title_de)}</h2></div>
+    : `<div class="row-between"><div class="detail-head">${posterHtml(m, t)}<div><div class="overline">Ausgewählt · Nr. ${t.order}</div><h2 class="detail-title">${esc(t.title_de)}</h2></div></div>
        <a class="icon-btn" href="#/" aria-label="Details schließen">✕</a></div>`;
   return `${head}
-    <div class="muted small">${metaLine(t)} · ${esc(t.studio)}<br>Spielt: ${esc(t.setting.label)}${t.title_original !== t.title_de ? `<br>Original: ${esc(t.title_original)}` : ''}</div>
+    <div class="muted small">${metaLine(t)} · ${esc(t.studio)}${m?.fsk != null ? ` ${fskBadge(m)}` : ''}<br>Spielt: ${esc(t.setting.label)}${t.title_original !== t.title_de ? `<br>Original: ${esc(t.title_original)}` : ''}</div>
     <ul class="apps">${apps}</ul>
     ${t.note ? `<div class="note">${esc(t.note)}</div>` : ''}
     ${extLinks(data, t)}

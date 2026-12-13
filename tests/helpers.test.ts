@@ -25,6 +25,23 @@ describe('buildAppData', () => {
   });
 });
 
+describe('media and character images (B4)', () => {
+  it('yields empty records without the files and drops URLs outside the allowed https hosts', () => {
+    const none = buildAppData({ 'marvel-multiverse.json': main });
+    expect(none.media).toEqual({});
+    expect(none.charImages).toEqual({});
+    const d = buildAppData({
+      'marvel-multiverse.json': main,
+      'media-a.json': { x: { tmdb_id: 1, poster_url: 'https://image.tmdb.org/t/p/w500/a.jpg', fsk: 12 } },
+      'media-b.json': { y: { tmdb_id: 2, poster_url: 'https://evil.example/t/p/w500/a.jpg', fsk: 7 } },
+      'character-images-a.json': { c: { image_url: 'http://static.wikia.nocookie.net/a.png', page_url: 'https://marvel.fandom.com/wiki/C' } },
+    });
+    expect(d.media.x).toMatchObject({ poster_url: 'https://image.tmdb.org/t/p/w500/a.jpg', fsk: 12 });
+    expect(d.media.y).toMatchObject({ poster_url: null, fsk: null });
+    expect(d.charImages.c).toMatchObject({ image_url: null, page_url: 'https://marvel.fandom.com/wiki/C' });
+  });
+});
+
 describe('prerequisites', () => {
   it('dedupes per predecessor (essential wins) and sorts by order', () => {
     const p = prerequisites([rel('1', 'c', 't', 'helpful'), rel('2', 'a', 't', 'helpful'), rel('3', 'c', 't')], byId, 't');

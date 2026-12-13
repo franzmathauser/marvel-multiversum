@@ -1,0 +1,442 @@
+{
+  "eyes": {
+    "tmdb_id": "tv/241388",
+    "poster_url": "https://image.tmdb.org/t/p/w500/64RsvJMVUfhs5CDV7xXRjiLK4w6.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 1 (miniseries) poster; no German season or series poster on TMDB; FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "cap1": {
+    "tmdb_id": "movie/1771",
+    "poster_url": "https://image.tmdb.org/t/p/w500/osELOHV9IVKCIflUpJ60cN7mgP8.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "os_carter": {
+    "tmdb_id": "movie/211387",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4vFKKWPvCVDJTOWiwReBfpAMScP.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB (only English and textless); FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "xm_fc": {
+    "tmdb_id": "movie/49538",
+    "poster_url": "https://image.tmdb.org/t/p/w500/y8uIHiqTDBaslcYtyUp19Gf9nC.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "xm_ow": {
+    "tmdb_id": "movie/2080",
+    "poster_url": "https://image.tmdb.org/t/p/w500/n5BlW5uJokOvWy81EpposIfl9NA.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "capm": {
+    "tmdb_id": "movie/299537",
+    "poster_url": "https://image.tmdb.org/t/p/w500/A7wZNpzhgS6mnER16YWrmvOHPiZ.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "xm1": {
+    "tmdb_id": "movie/36657",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6z7kT8Jz7VnyIzL2Gh8G1YqwhtS.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "sm1": {
+    "tmdb_id": "movie/557",
+    "poster_url": "https://image.tmdb.org/t/p/w500/2xSL6CAWsynawHFDGdJSGutUj9X.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "xm2": {
+    "tmdb_id": "movie/36658",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5Dgx75EGgxF8mcrQKPYa8yBM8yw.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "mweb": {
+    "tmdb_id": "movie/634492",
+    "poster_url": "https://image.tmdb.org/t/p/w500/meSRsqDcWw5m4blAhbPKiiM2iAO.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "sm2": {
+    "tmdb_id": "movie/558",
+    "poster_url": "https://image.tmdb.org/t/p/w500/r2wWhkHLpxCWzTJgPaT2pRvV3vm.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "sm3": {
+    "tmdb_id": "movie/559",
+    "poster_url": "https://image.tmdb.org/t/p/w500/idzYppC7Qztelr7451Z0cWlvFFF.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "xm3": {
+    "tmdb_id": "movie/36668",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5lLtSbUVf8nUdUqQCLjp63wzamY.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "im1": {
+    "tmdb_id": "movie/1726",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wyEqQ7dvnYPR0z8M8ZDW5VSvRwZ.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "im2": {
+    "tmdb_id": "movie/10138",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nAhGVbqwWXjUMAaZvlmPr6nJOfR.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "hulk": {
+    "tmdb_id": "movie/1724",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bwCgRJRq6WUjhXIvBZjSI1lglRv.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "os_hammer": {
+    "tmdb_id": "movie/76535",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7tWE2idJP0OsBlogK9ckAkfZA1B.jpg",
+    "poster_lang": "de",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "thor1": {
+    "tmdb_id": "movie/10195",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wtHxoL3zFjIrjZBCGlRTb8ao1IW.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "os_cons": {
+    "tmdb_id": "movie/76122",
+    "poster_url": "https://image.tmdb.org/t/p/w500/xqNLXUUvBnfVk6m3QFGGU0Grgs7.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB (only English and textless); FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "av1": {
+    "tmdb_id": "movie/24428",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hGTqvK9WaI74szUDPMHXrrHfiH3.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "os_47": {
+    "tmdb_id": "movie/119569",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hnSxG8clwLuAXEkp9emc8HCUcHD.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB (only English and textless); FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "thor2": {
+    "tmdb_id": "movie/76338",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7a3za75dP6UPviHXNKIxzZNEwyx.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "wolv2": {
+    "tmdb_id": "movie/76170",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zgLYqZUKhFCM9gzFQZy0G0DqDx.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "tasm1": {
+    "tmdb_id": "movie/1930",
+    "poster_url": "https://image.tmdb.org/t/p/w500/obiRQqEdHai44QkOCvuqyWwWl9o.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "im3": {
+    "tmdb_id": "movie/68721",
+    "poster_url": "https://image.tmdb.org/t/p/w500/h0vJ6sTYWQmqenNqRa1IiW1t0Ys.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "os_mand": {
+    "tmdb_id": "movie/253980",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qlGO4xMkHxJ5jzxkPeympC2lOWk.jpg",
+    "poster_lang": "de",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "cap2": {
+    "tmdb_id": "movie/100402",
+    "poster_url": "https://image.tmdb.org/t/p/w500/14vWmCoZHXajYmtqSsswWpSOdrd.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "dofp": {
+    "tmdb_id": "movie/127585",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pPS6I2Fp8oSMCwMctHLmXntUvqP.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "gotg1": {
+    "tmdb_id": "movie/118340",
+    "poster_url": "https://image.tmdb.org/t/p/w500/lb7orbQVX3tKY5elSpG7PJj64Ah.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "groot1": {
+    "tmdb_id": "tv/232125",
+    "poster_url": "https://image.tmdb.org/t/p/w500/opBV4WFBDo3iLZbH855LxgKz5Ju.jpg",
+    "poster_lang": "de",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 1 poster (title covers S1 E1 only); FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "gotg2": {
+    "tmdb_id": "movie/283995",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ckujEWphKR2NG3vLLhUaLzJEGny.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "groot2": {
+    "tmdb_id": "tv/232125",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qbJsIJpPxicIVHr3fmghkfV3IWF.jpg",
+    "poster_lang": "de",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 2 poster (title also covers S1 E2-5); FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "tasm2": {
+    "tmdb_id": "movie/102382",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hyvMvFK5UExemO9XYbFj3Cdzfi9.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "dd1": {
+    "tmdb_id": "tv/61889",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zFmJQzl6bFrdpHhDkxXmboyykqD.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "blu-ray.com (German Blu-ray, Disney/Buena Vista 2016, FSK-16)",
+    "note": "season 1 season poster; no German season poster on TMDB"
+  },
+  "jj1": {
+    "tmdb_id": "tv/38472",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9wwfowgVJDouHQdUsIcNhgbIUlG.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 1 season poster; no German season poster on TMDB; FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "av2": {
+    "tmdb_id": "movie/99861",
+    "poster_url": "https://image.tmdb.org/t/p/w500/1XtBHlsmSquIxaeF3ArUnC8tQWd.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "antman": {
+    "tmdb_id": "movie/102899",
+    "poster_url": "https://image.tmdb.org/t/p/w500/myC8VQDoWIFq2WAnu9AAyJVTQRH.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "xm_apo": {
+    "tmdb_id": "movie/246655",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vsv91Fj4pxOEm2QJ96jq2EXS7QT.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "xm_dp": {
+    "tmdb_id": "movie/320288",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6NbUEHvqnYljIR8dicOubDMJrEs.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "dd2": {
+    "tmdb_id": "tv/61889",
+    "poster_url": "https://image.tmdb.org/t/p/w500/opHoslNCxkgoCaGhfO66fvCSH83.jpg",
+    "poster_lang": "en",
+    "fsk": 18,
+    "fsk_source": "blu-ray.com (German Blu-ray, Disney/Buena Vista 2017, FSK-18)",
+    "note": "season 2 season poster; no German season poster on TMDB"
+  },
+  "lc1": {
+    "tmdb_id": "tv/62126",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8Z875pkCNeufkTQrHjdPcaHi7NP.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "blu-ray.com (German Blu-ray, Disney/Buena Vista 2017, FSK-16)",
+    "note": "season 1 season poster; no German season poster on TMDB"
+  },
+  "if1": {
+    "tmdb_id": "tv/62127",
+    "poster_url": "https://image.tmdb.org/t/p/w500/usGfoL4RfX15f1sQcX3Sgw4YRf4.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "blu-ray.com (German Blu-ray, Disney/Buena Vista 2018, FSK-16)",
+    "note": "season 1 season poster; no German season poster on TMDB"
+  },
+  "def": {
+    "tmdb_id": "tv/62285",
+    "poster_url": "https://image.tmdb.org/t/p/w500/a1C1z2h94TkgAeAfJTXF4bAoPwk.jpg",
+    "poster_lang": "de",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "miniseries season poster; FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "dp1": {
+    "tmdb_id": "movie/293660",
+    "poster_url": "https://image.tmdb.org/t/p/w500/VEfCqkbK062Egob26rYQWAJoE7.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "cw": {
+    "tmdb_id": "movie/271110",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7iB1ow4vPLRJ9UOnIwvEFQwRHHr.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "bw": {
+    "tmdb_id": "movie/497698",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gkyoYo9d6g98xjScnZwh3nL2Yfp.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "bp": {
+    "tmdb_id": "movie/284054",
+    "poster_url": "https://image.tmdb.org/t/p/w500/l6y476RPWK35Y7zmiMPcih4uU7A.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "smh": {
+    "tmdb_id": "movie/315635",
+    "poster_url": "https://image.tmdb.org/t/p/w500/elU7H73qN3WEQmmfdn0CdH3q8H8.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "pun1": {
+    "tmdb_id": "tv/67178",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dOkJ6TJKQjsz2XwXyp2VYpkeE5g.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 1 season poster; no German season poster on TMDB; FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "ds1": {
+    "tmdb_id": "movie/284052",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mzPnP190YLV4KFL3ZgsP7AsPEd2.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  },
+  "jj2": {
+    "tmdb_id": "tv/38472",
+    "poster_url": "https://image.tmdb.org/t/p/w500/t7jDXNDEhzFtUVYqLeAcmzBTLmj.jpg",
+    "poster_lang": "de",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 2 poster; FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "lc2": {
+    "tmdb_id": "tv/62126",
+    "poster_url": "https://image.tmdb.org/t/p/w500/quTfV803fGaSADzTeEqCbIZnt9d.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 2 season poster; no German season poster on TMDB; FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "if2": {
+    "tmdb_id": "tv/62127",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vXYvfCWvz5W0rErCpNIq09urhzW.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 2 season poster; no German season poster on TMDB; FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "dd3": {
+    "tmdb_id": "tv/61889",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zH6sgePlr1XX0jSZypbfQmr70Lf.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 3 season poster; no German season poster on TMDB; FSK unknown: no FSK/Disney+ DE rating found within time box (not in de.wikipedia infobox/Wikidata)"
+  },
+  "thor3": {
+    "tmdb_id": "movie/284053",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8etFULS6CRN39vvXykQH1mUD1yB.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "wikipedia-de",
+    "note": null
+  }
+}

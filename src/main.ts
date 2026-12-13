@@ -109,6 +109,7 @@ const actions: Record<string, (arg: string) => void> = {
   contract: () => { f().contract = !f().contract; },
   spoilers: () => { f().spoilers = !f().spoilers; },
   multiverse: () => { f().multiverseOnly = !f().multiverseOnly; },
+  'max-fsk': (v) => { f().maxFsk = v ? Number(v) : null; },
   'only-films': () => {
     const only = f().types.size === 1 && f().types.has('film');
     f().types = only ? defaultFilters(data).types : new Set(['film']);
@@ -151,6 +152,17 @@ document.addEventListener('click', (e) => {
   fn(el.dataset.arg ?? '');
   if (el.dataset.action !== 'toggle-seen' && el.dataset.action !== 'close-path') render();
 });
+
+// one capture listener for every data image (error does not bubble): a broken poster/avatar becomes a placeholder box
+document.addEventListener('error', (e) => {
+  const img = e.target;
+  if (!(img instanceof HTMLImageElement) || img.dataset.fallback === undefined) return;
+  const ph = document.createElement('span');
+  ph.className = `${img.className} ph`;
+  ph.textContent = img.dataset.fallback;
+  if (img.alt) { ph.setAttribute('role', 'img'); ph.setAttribute('aria-label', img.alt); }
+  img.replaceWith(ph);
+}, true);
 
 document.addEventListener('change', (e) => {
   const el = e.target as HTMLSelectElement;

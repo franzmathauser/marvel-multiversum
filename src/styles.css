@@ -150,6 +150,18 @@ select {
 .badge { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; background: rgba(255,255,255,.08); color: var(--muted); }
 .badge.must { background: var(--accent-deep); color: #fff; }
 
+/* FSK: German rating colours; dark text on light badges, white on red (contrast >= 4.5:1) */
+.fsk { display: inline-block; padding: 0 5px; border-radius: 4px; font-size: 10px; font-weight: 800; line-height: 16px; letter-spacing: .02em; color: #111; background: #fff; white-space: nowrap; vertical-align: 1px; }
+.fsk-6 { background: #ffed00; } .fsk-12 { background: #00a651; } .fsk-16 { background: #1e9bd7; } .fsk-18 { background: #e2001a; color: #fff; }
+
+/* posters and character images (box size is fixed so lazy loading does not shift the layout) */
+.detail-head { display: flex; gap: 14px; align-items: flex-start; min-width: 0; }
+.poster { display: block; flex-shrink: 0; width: 120px; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 8px; background: var(--surface-2); }
+.poster.ph { border: 1px solid var(--line); }
+.poster-lg { width: min(240px, 70%); align-self: center; }
+.avatar { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; border-radius: 999px; object-fit: cover; background: var(--surface-2); color: var(--muted); font-weight: 700; overflow: hidden; }
+.avatar-sm { width: 24px; height: 24px; font-size: 10px; margin-left: -6px; }
+
 /* overlays */
 .scrim { position: fixed; inset: 0; z-index: 30; background: rgba(5,5,7,.86); backdrop-filter: blur(10px); }
 .path-dialog {
@@ -177,6 +189,7 @@ select {
 .pstep.target { background: var(--grad); }
 .pstep.target .muted { color: #fff; }
 
+.footer p { margin: 4px 0; }
 .footer { padding: 28px; border-top: 1px solid var(--line); color: var(--faint); font-size: 13px; text-align: center; }
 
 /* mobile */

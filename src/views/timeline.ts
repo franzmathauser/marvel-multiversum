@@ -1,6 +1,6 @@
 import { applyFilters, filtersHtml } from '../filters';
 import { X0, laneGraphHtml, laneHeaderHtml } from '../graph';
-import { esc, primaryUniverse } from '../labels';
+import { esc, fskBadge, primaryUniverse } from '../labels';
 import { pathDag, spoilerSafe } from '../paths';
 import type { AppState } from '../state';
 import type { AppData, ViewRelation } from '../types';
@@ -76,7 +76,7 @@ function sheetHtml(data: AppData, id: string, spoilers: boolean): string {
     <div class="row-between"><div class="overline">Nr. ${t.order}${t.multiverse_relevant ? ' · Multiversum-Knoten' : ''}</div>
       <button class="icon-btn" data-action="close-sheet" aria-label="Schließen">✕</button></div>
     <div id="sheet-title" class="sheet-title">${esc(t.title_de)}</div>
-    <div class="small muted">${esc(data.universeById.get(primaryUniverse(t))!.label)}${cameos.length ? ` · auch: ${esc(cameos.join(', '))}` : ''}</div>
+    <div class="small muted">${esc(data.universeById.get(primaryUniverse(t))!.label)}${cameos.length ? ` · auch: ${esc(cameos.join(', '))}` : ''}${data.media[id]?.fsk != null ? ` ${fskBadge(data.media[id])}` : ''}</div>
     ${seenToggleHtml(t)}
     <div class="sheet-actions"><a class="btn" href="#/pfad/${esc(id)}">${spoilerHidden ? 'Pfad · Vorgänger als Spoiler ausgeblendet' : `Pfad · ${must} Pflicht-Titel davor`}</a><a class="btn primary" href="#/titel/${esc(id)}">Details</a></div>
   </section>`;
