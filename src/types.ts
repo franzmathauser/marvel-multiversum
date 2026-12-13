@@ -43,6 +43,9 @@ export interface TitleMedia {
 /** data/character-images-*.json */
 export interface CharImage { image_url: string | null; page_url: string | null; wiki?: string | null; note?: string | null }
 
+/** data/character-profiles-*.json (only abilities/weaknesses are kept) */
+export interface CharProfile { abilities: string; weaknesses: string | null }
+
 export interface AppData {
   sections: Section[]; universes: Universe[]; titles: Title[]; relations: Relation[];
   characters: Character[]; charApps: CharacterAppearance[];
@@ -50,6 +53,7 @@ export interface AppData {
   links: Record<string, TitleLinks>;
   media: Record<string, TitleMedia>;
   charImages: Record<string, CharImage>;
+  profiles: Record<string, CharProfile>;
   byId: Map<string, Title>;
   universeById: Map<string, Universe>;
   characterById: Map<string, Character>;

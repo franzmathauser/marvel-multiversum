@@ -42,6 +42,18 @@ describe('media and character images (B4)', () => {
   });
 });
 
+describe('character profiles', () => {
+  it('yields {} without the files and ignores entries without string abilities', () => {
+    expect(buildAppData({ 'marvel-multiverse.json': main }).profiles).toEqual({});
+    const d = buildAppData({
+      'marvel-multiverse.json': main,
+      'character-profiles-a.json': { x: { abilities: 42, weaknesses: 'w' }, y: { abilities: ` ${'a'.repeat(500)} `, weaknesses: null } },
+    });
+    expect(Object.keys(d.profiles)).toEqual(['y']);
+    expect(d.profiles.y).toEqual({ abilities: 'a'.repeat(400), weaknesses: null });
+  });
+});
+
 describe('prerequisites', () => {
   it('dedupes per predecessor (essential wins) and sorts by order', () => {
     const p = prerequisites([rel('1', 'c', 't', 'helpful'), rel('2', 'a', 't', 'helpful'), rel('3', 'c', 't')], byId, 't');

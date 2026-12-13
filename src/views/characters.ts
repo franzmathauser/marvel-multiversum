@@ -43,7 +43,7 @@ function buildEntries(data: AppData): Entry[] {
         display,
         key,
         letter: /[A-Z]/.test(first) ? first : '#',
-        haystack: fold([c.name, c.alias, c.actor].filter(Boolean).join(' ')),
+        haystack: fold([c.name, c.alias, c.actor, data.profiles?.[c.id]?.abilities].filter(Boolean).join(' ')),
         apps: (appsByChar.get(c.id) ?? []).sort((a, b) => a.title.order - b.title.order),
       };
     })
@@ -67,8 +67,8 @@ export function renderCharacters(root: HTMLElement, data: AppData): void {
           <p class="ch-lead" aria-live="polite"></p>
         </div>
         <div class="ch-search">
-          <label for="ch-q" class="ch-search-label">Figur oder Darsteller suchen</label>
-          <input id="ch-q" class="ch-input" type="search" placeholder="Figur oder Darsteller …" autocomplete="off">
+          <label for="ch-q" class="ch-search-label">Figur, Darsteller oder Fähigkeit suchen</label>
+          <input id="ch-q" class="ch-input" type="search" placeholder="Figur, Darsteller oder Fähigkeit …" autocomplete="off">
         </div>
       </header>
       <div class="ch-filters" role="group" aria-label="Filter">
@@ -98,6 +98,7 @@ export function renderCharacters(root: HTMLElement, data: AppData): void {
   const card = (e: Entry, apps: Entry['apps']) => {
     const u = e.c.home_universe ? data.universeById.get(e.c.home_universe) : undefined;
     const img = data.charImages[e.c.id];
+    const prof = data.profiles?.[e.c.id];
     const chips = apps
       .map(({ app, title }) => {
         const main = title.appearances.find((a) => a.role === 'primary') ?? title.appearances[0];
@@ -129,6 +130,10 @@ export function renderCharacters(root: HTMLElement, data: AppData): void {
           </div>
         </div>
       </div>
+      ${prof ? `<div class="ch-profile">
+        <p class="ch-prof"><span class="ch-prof-label">Fähigkeiten</span>${esc(prof.abilities)}</p>
+        ${prof.weaknesses ? `<p class="ch-prof"><span class="ch-prof-label">Schwächen</span>${esc(prof.weaknesses)}</p>` : ''}
+      </div>` : ''}
       ${chips ? `<ul class="ch-titles" aria-label="Titel">${chips}</ul>` : ''}
     </li>`;
   };

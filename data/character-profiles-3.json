@@ -1,0 +1,530 @@
+{
+ "arthur_harrow": {
+  "abilities": "Avatar der Göttin Ammit, der mit seinem Stock Menschen nach ihren möglichen künftigen Taten richtet. Charismatischer Kultführer, der Anhänger und Gesprächspartner geschickt manipuliert.",
+  "weaknesses": "Ohne Ammits Macht ist er körperlich ein gewöhnlicher Mensch.",
+  "confidence": "high",
+  "source": null
+ },
+ "khonshu": {
+  "abilities": "Ägyptischer Mondgott, der seinem Avatar übermenschliche Kraft, Heilung und den Anzug von Moon Knight verleiht. Er kann den Nachthimmel und die Mondphasen verschieben.",
+  "weaknesses": "Er kann in der Menschenwelt kaum selbst handeln und ist auf einen Avatar angewiesen.",
+  "confidence": "high",
+  "source": null
+ },
+ "jennifer_walters": {
+  "abilities": "Verwandelt sich nach einer Bluttransfusion von Bruce Banner in She-Hulk mit enormer Kraft und Widerstandsfähigkeit und behält dabei ihren Verstand. Dazu ist sie eine versierte Anwältin.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "titania": {
+  "abilities": "Hat übermenschliche Kraft und eine fast unverwundbare Haut. Als Influencerin nutzt sie ihre Bekanntheit und ihr Geld für Klagen und Selbstvermarktung.",
+  "weaknesses": "Eitel und impulsiv, ihr Geltungsdrang macht sie berechenbar.",
+  "confidence": "high",
+  "source": null
+ },
+ "todd_phelps": {
+  "abilities": "Reicher Tech-Unternehmer, der mit Geld und Online-Netzwerken gegen She-Hulk vorgeht.",
+  "weaknesses": "Selbstverliebt und frauenfeindlich, ohne eigene Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "kamala_khan": {
+  "abilities": "Ihr Familienarmreif lässt sie harte Lichtkonstrukte erzeugen, etwa riesige Fäuste, Schilde und Plattformen zum Laufen. Sie ist kreativ, kennt sich mit Superhelden bestens aus und improvisiert gern.",
+  "weaknesses": "Noch unerfahren, und in The Marvels tauscht sie bei Kraftnutzung ungewollt den Platz mit Carol und Monica.",
+  "confidence": "high",
+  "source": null
+ },
+ "bruno_carrelli": {
+  "abilities": "Technikbegabter Schüler, der Gadgets baut und Kamalas Kräfte wissenschaftlich untersucht.",
+  "weaknesses": "Keine Superkräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "kamran": {
+  "abilities": "Als Nachfahre der Clandestines kann er Energiegeschosse aus Noor-Energie abfeuern.",
+  "weaknesses": "Unerfahren im Umgang mit seinen Kräften.",
+  "confidence": "high",
+  "source": null
+ },
+ "najma": {
+  "abilities": "Anführerin der Clandestines, interdimensionaler Wesen, die Noor-Energie als Waffe und Schild einsetzen.",
+  "weaknesses": "Ihre Gruppe ist auf der Erde gestrandet und braucht den Armreif, um heimzukehren.",
+  "confidence": "high",
+  "source": null
+ },
+ "dar_benn": {
+  "abilities": "Kree-Anführerin mit dem Universalwaffen-Hammer und einem Quantenarmreif, mit dem sie Sprungpunkte im All öffnet und Ressourcen von Planeten abzieht.",
+  "weaknesses": "Der unvollständige Armreif ist instabil und schadet ihr bei intensiver Nutzung.",
+  "confidence": "high",
+  "source": null
+ },
+ "g_iah": {
+  "abilities": "Skrull-Gestaltwandlerin, die jede menschliche Gestalt annehmen kann und als Spionin arbeitet.",
+  "weaknesses": "Ohne Hilfsmittel körperlich nicht stärker als ein Mensch.",
+  "confidence": "high",
+  "source": null
+ },
+ "gravik": {
+  "abilities": "Skrull-Gestaltwandler und Anführer radikaler Skrulls, militärisch geschult und gut vernetzt. Mit dem Harvest erhält er Kräfte anderer Helden wie Superstärke und Regeneration.",
+  "weaknesses": "Sein Hass auf die Menschen macht ihn misstrauisch und rücksichtslos gegenüber den eigenen Leuten.",
+  "confidence": "high",
+  "source": null
+ },
+ "sonya_falsworth": {
+  "abilities": "Hochrangige MI6-Agentin mit einem großen Netz an Kontakten, Informationen und Verhörmethoden.",
+  "weaknesses": "Keine Superkräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "jack_russell": {
+  "abilities": "Verwandelt sich in einen Werwolf mit enormer Kraft, Schnelligkeit und scharfen Sinnen.",
+  "weaknesses": "Als Werwolf verliert er die Kontrolle über sich, und der Bloodstone-Stein schwächt ihn.",
+  "confidence": "high",
+  "source": null
+ },
+ "elsa_bloodstone": {
+  "abilities": "Ausgebildete Monsterjägerin, geübt im Nahkampf und mit Schusswaffen.",
+  "weaknesses": "Keine übernatürlichen Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "verussa_bloodstone": {
+  "abilities": "Matriarchin einer Monsterjägerfamilie, die über Waffen, Jäger und den magischen Bloodstone verfügt, der Monster schwächt.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "man_thing": {
+  "abilities": "Riesiges Sumpfwesen mit großer Kraft, das jene verbrennt, die Angst vor ihm zeigen.",
+  "weaknesses": "Er kann kaum sprechen und sich nur schwer verständlich machen.",
+  "confidence": "high",
+  "source": null
+ },
+ "simon_williams": {
+  "abilities": "Hat ionische Kräfte, die ihm übermenschliche Stärke und gewaltige Energieausbrüche ermöglichen, deren Ausmaß er selbst nicht kennt. Außerdem ist er ein ehrgeiziger, sehr gründlicher Schauspieler.",
+  "weaknesses": "Er hat seine Kräfte unter Stress nicht sicher im Griff und muss sie in Hollywood wegen der Doorman-Klausel verbergen.",
+  "confidence": "medium",
+  "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/wonder-man-simon-williams-superpowers-explained/"
+ },
+ "von_kovak": {
+  "abilities": "Renommierter, exzentrischer Filmregisseur, der das Wonder-Man-Remake inszeniert.",
+  "weaknesses": "Keine Superkräfte.",
+  "confidence": "medium",
+  "source": "https://www.aol.com/articles/wonder-man-creator-reveals-episode-190017327.html"
+ },
+ "demarr_davis": {
+  "abilities": "Wurde zu Doorman, einem lebenden Durchgang, durch den andere Menschen an einen anderen Ort hindurchgehen können.",
+  "weaknesses": "Seine Kraft ist im Kampf kaum nützlich und macht ihn für Behörden zum Ziel.",
+  "confidence": "medium",
+  "source": "https://www.gamesradar.com/wonder-man-doorman-explained-marvel/"
+ },
+ "p_cleary": {
+  "abilities": "Agent des Department of Damage Control mit Überwachungstechnik, Behördenbefugnissen und viel Geduld beim Beschatten von Verdächtigen.",
+  "weaknesses": "Keine Superkräfte.",
+  "confidence": "medium",
+  "source": "https://nerdist.com/article/wonder-man-villain-dodc-explained"
+ },
+ "matt_murdock": {
+  "abilities": "Blind, aber mit extrem geschärften übrigen Sinnen, die ihm eine Art Radarwahrnehmung geben. Er ist ein meisterhafter Kämpfer, ausgebildet von Stick, und ein guter Strafverteidiger.",
+  "weaknesses": "Ein normaler menschlicher Körper, und laute Reize können seine Sinne überfordern.",
+  "confidence": "high",
+  "source": null
+ },
+ "wilson_fisk": {
+  "abilities": "Körperlich enorm stark und im Nahkampf brutal, dazu reich, gut vernetzt und ein geduldiger Stratege. Er kontrolliert große Teile der New Yorker Unterwelt und Politik.",
+  "weaknesses": "Sein Jähzorn und seine Bindung an Vanessa machen ihn angreifbar.",
+  "confidence": "high",
+  "source": null
+ },
+ "karen_page": {
+  "abilities": "Hartnäckige Ermittlerin und Journalistin, die Spuren findet, wo andere aufgeben, und im Notfall mit einer Waffe umgehen kann.",
+  "weaknesses": "Keine Superkräfte, und ihre Neugier bringt sie oft in Gefahr.",
+  "confidence": "high",
+  "source": null
+ },
+ "foggy_nelson": {
+  "abilities": "Fähiger Anwalt mit Charme und Verhandlungsgeschick, der Menschen schnell für sich gewinnt.",
+  "weaknesses": "Keine Kampferfahrung oder Superkräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "vanessa_fisk": {
+  "abilities": "Kunsthändlerin mit kühlem Kopf, die Fisks kriminelle Geschäfte versteht und selbst führen kann.",
+  "weaknesses": "Keine Kampferfahrung oder Superkräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "stick": {
+  "abilities": "Blinder Meister der Kampfkünste und Anführer des Ordens Chaste, der Matt ausgebildet hat. Er kämpft mit Stock und Klingen.",
+  "weaknesses": "Hart und rücksichtslos zu seinen Schülern, was sie von ihm entfremdet.",
+  "confidence": "high",
+  "source": null
+ },
+ "elektra": {
+  "abilities": "Hochtrainierte Attentäterin und Kampfkünstlerin, die mit Sai-Dolchen kämpft und keine Hemmungen beim Töten hat.",
+  "weaknesses": "Sie fühlt sich von Gewalt angezogen und lässt sich dadurch von anderen benutzen.",
+  "confidence": "high",
+  "source": null
+ },
+ "madame_gao": {
+  "abilities": "Jahrhundertealte Anführerin der Hand, die Heroinhandel betreibt und mit Chi-Energie Gegner zurückschleudern kann.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": null
+ },
+ "bullseye": {
+  "abilities": "Ex-FBI-Agent mit nahezu perfekter Treffsicherheit, der fast jeden Gegenstand als tödliches Wurfgeschoss einsetzt.",
+  "weaknesses": "Psychisch instabil und auf äußere Struktur und Anerkennung angewiesen.",
+  "confidence": "high",
+  "source": null
+ },
+ "heather_glenn": {
+  "abilities": "Psychotherapeutin, die Menschen gut einschätzen kann und Traumata professionell behandelt.",
+  "weaknesses": "Keine Superkräfte.",
+  "confidence": "medium",
+  "source": null
+ },
+ "daniel_blake": {
+  "abilities": "Ehrgeiziger Mitarbeiter im Büro des Bürgermeisters Fisk, zuständig für Kommunikation und Öffentlichkeitsarbeit.",
+  "weaknesses": "Unerfahren und leicht zu beeindrucken.",
+  "confidence": "medium",
+  "source": "https://www.comingsoon.net/tv/news/2114690-daredevil-born-again-season-2-marvel-hero-return"
+ },
+ "muse": {
+  "abilities": "Serienmörder und Künstler, der mit dem Blut seiner Opfer Wandbilder malt. Er ist körperlich stark und tritt maskiert und sehr vorsichtig auf.",
+  "weaknesses": "Sein Drang nach Anerkennung für seine Kunst macht ihn berechenbar.",
+  "confidence": "medium",
+  "source": null
+ },
+ "buck_cashman": {
+  "abilities": "Fisks Vollstrecker und Mann fürs Grobe, der Drohungen, Gewalt und Erpressung für ihn erledigt.",
+  "weaknesses": "Keine Superkräfte.",
+  "confidence": "medium",
+  "source": null
+ },
+ "white_tiger": {
+  "abilities": "Ein mystisches Amulett verleiht ihm erhöhte Kraft, Schnelligkeit und Reflexe, als White Tiger beschützt er sein Viertel.",
+  "weaknesses": "Außerhalb seines Kostüms ist er ein gewöhnlicher Mensch.",
+  "confidence": "medium",
+  "source": "https://www.slashfilm.com/1800813/daredevil-born-again-white-tiger-marvel-powers-explained"
+ },
+ "jessica_jones": {
+  "abilities": "Übermenschlich stark, widerstandsfähig und kann weite Sprünge machen. Sie ist eine scharfsinnige Privatdetektivin.",
+  "weaknesses": "Sie trinkt viel und kämpft mit Traumata und Wut.",
+  "confidence": "high",
+  "source": null
+ },
+ "kilgrave": {
+  "abilities": "Kann Menschen durch gesprochene Befehle zu allem zwingen, auch gegen ihren Willen.",
+  "weaknesses": "Die Kontrolle lässt nach einigen Stunden nach und wirkt nur, wenn er spricht und nah genug ist.",
+  "confidence": "high",
+  "source": null
+ },
+ "trish_walker": {
+  "abilities": "Bekannte Radiomoderatorin mit guten Kontakten, im Kampfsport trainiert. Später erhält sie durch ein Experiment geschärfte Reflexe, Nachtsicht und mehr Ausdauer.",
+  "weaknesses": "Ehrgeizig bis zur Selbstzerstörung, mit Hang zur Sucht.",
+  "confidence": "high",
+  "source": null
+ },
+ "jeri_hogarth": {
+  "abilities": "Mächtige, skrupellose Anwältin mit großem Netzwerk und Geschick für juristische Schachzüge.",
+  "weaknesses": "Keine Superkräfte, ihre Skrupellosigkeit isoliert sie.",
+  "confidence": "high",
+  "source": null
+ },
+ "alisa_jones": {
+  "abilities": "Übermenschliche Kraft und Widerstandsfähigkeit aus den IGH-Experimenten.",
+  "weaknesses": "Unkontrollierbare Wutausbrüche, in denen sie extrem gefährlich wird.",
+  "confidence": "high",
+  "source": null
+ },
+ "gregory_salinger": {
+  "abilities": "Hochintelligenter Serienmörder ohne Superkräfte, der sich körperlich trainiert und Fallen sorgfältig plant.",
+  "weaknesses": "Keine übermenschlichen Kräfte, nur Planung und Fitness.",
+  "confidence": "high",
+  "source": null
+ },
+ "luke_cage": {
+  "abilities": "Unzerbrechliche Haut und übermenschliche Kraft durch ein Experiment, normale Kugeln prallen an ihm ab.",
+  "weaknesses": "Spezialmunition aus Chitauri-Metall, die Judas-Kugeln, kann ihn verletzen.",
+  "confidence": "high",
+  "source": null
+ },
+ "claire_temple": {
+  "abilities": "Erfahrene Krankenschwester, die Verletzte unter schwierigen Bedingungen versorgt, und später in Kampfsport geübt.",
+  "weaknesses": "Keine Superkräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "cottonmouth": {
+  "abilities": "Clubbesitzer und Gangsterboss in Harlem mit Waffenhandel und gekauften Kontakten. Er spielt Klavier und ist im Kampf brutal.",
+  "weaknesses": "Er verliert leicht die Beherrschung.",
+  "confidence": "high",
+  "source": null
+ },
+ "mariah_dillard": {
+  "abilities": "Lokalpolitikerin mit großem Einfluss, die Geld, Medien und Familienkontakte gezielt einsetzt.",
+  "weaknesses": "Keine Kampferfahrung oder Superkräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "diamondback": {
+  "abilities": "Waffenhändler mit Judas-Kugeln aus Hammer-Technik, die Luke Cage verletzen können, und ein geschickter Kämpfer.",
+  "weaknesses": "Sein persönlicher Hass auf Luke macht ihn unberechenbar.",
+  "confidence": "high",
+  "source": null
+ },
+ "misty_knight": {
+  "abilities": "Detective der NYPD mit scharfer Beobachtungsgabe, die Tatorte im Kopf rekonstruiert, und gute Schützin und Kämpferin.",
+  "weaknesses": "Keine Superkräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "bushmaster": {
+  "abilities": "Ein Kraut namens Nightshade gibt ihm übermenschliche Kraft, Widerstandsfähigkeit und Heilung. Er kämpft mit jamaikanischer Kampfkunst.",
+  "weaknesses": "Ohne Nightshade lassen seine Kräfte nach, und zu viel davon schadet ihm.",
+  "confidence": "high",
+  "source": null
+ },
+ "danny_rand": {
+  "abilities": "Als Iron Fist kann er Chi in seiner Faust bündeln, die dann leuchtet und enorme Schläge austeilt. Er ist ausgebildeter Kung-Fu-Kämpfer aus K'un-Lun.",
+  "weaknesses": "Emotional unreif, und unter Stress kann er die Faust nicht aktivieren.",
+  "confidence": "high",
+  "source": null
+ },
+ "colleen_wing": {
+  "abilities": "Leiterin eines Dojos, Meisterin der Kampfkünste und gefährlich mit dem Katana.",
+  "weaknesses": "Keine Superkräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "ward_meachum": {
+  "abilities": "Leitet das Familienunternehmen Rand Enterprises und kennt sich mit Geschäften und Machtspielen aus.",
+  "weaknesses": "Er hat ein Suchtproblem und kaum Kampferfahrung.",
+  "confidence": "high",
+  "source": null
+ },
+ "harold_meachum": {
+  "abilities": "Skrupelloser Geschäftsmann, der mit Hilfe der Hand im Verborgenen weiter Einfluss auf Rand Enterprises nimmt.",
+  "weaknesses": "Zunehmende Paranoia und Gewaltausbrüche.",
+  "confidence": "medium",
+  "source": null
+ },
+ "davos": {
+  "abilities": "Kampfkünstler aus K'un-Lun, der wie Danny trainiert wurde und ihm im Zweikampf ebenbürtig ist.",
+  "weaknesses": "Neid und Groll gegenüber Danny bestimmen sein Handeln.",
+  "confidence": "high",
+  "source": null
+ },
+ "mary_walker": {
+  "abilities": "Ehemalige Soldatin mit Spezialausbildung, gut im Nahkampf und mit Waffen.",
+  "weaknesses": "Sie hat eine dissoziative Identitätsstörung, und ihre Persönlichkeiten wechseln unkontrolliert.",
+  "confidence": "high",
+  "source": null
+ },
+ "alexandra_reid": {
+  "abilities": "Jahrhundertealte Anführerin der Hand, kultiviert, reich und eine kühle Strategin.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "frank_castle": {
+  "abilities": "Ehemaliger Marine mit Spezialausbildung, Experte für Waffen, Taktik und Nahkampf, der extreme Schmerzen aushält.",
+  "weaknesses": "Schwer traumatisiert, Wut und Rachedurst treiben ihn.",
+  "confidence": "high",
+  "source": null
+ },
+ "billy_russo": {
+  "abilities": "Ex-Marine und Chef der Sicherheitsfirma Anvil, ausgezeichneter Kämpfer und charmanter Manipulator.",
+  "weaknesses": "Eitelkeit und sein Bedürfnis nach Anerkennung.",
+  "confidence": "high",
+  "source": null
+ },
+ "david_lieberman": {
+  "abilities": "Ehemaliger NSA-Analyst und Hacker, der fast jedes System überwachen kann.",
+  "weaknesses": "Keine Kampferfahrung, er lebt untergetaucht und vermisst seine Familie.",
+  "confidence": "high",
+  "source": null
+ },
+ "dinah_madani": {
+  "abilities": "Agentin des Heimatschutzministeriums, hartnäckige Ermittlerin und gute Schützin.",
+  "weaknesses": "Ihr Ehrgeiz lässt sie manchmal persönliche Risiken eingehen.",
+  "confidence": "high",
+  "source": null
+ },
+ "curtis_hoyle": {
+  "abilities": "Ehemaliger Navy-Sanitäter, der eine Selbsthilfegruppe für Veteranen leitet und Verletzte versorgt.",
+  "weaknesses": "Er trägt eine Beinprothese und meidet Gewalt.",
+  "confidence": "high",
+  "source": null
+ },
+ "amy_bendix": {
+  "abilities": "Geschickte Taschendiebin und Betrügerin, die Schlösser knackt und sich durchschlägt.",
+  "weaknesses": "Jung und ohne Kampfausbildung.",
+  "confidence": "high",
+  "source": null
+ },
+ "john_pilgrim": {
+  "abilities": "Ehemaliger Neonazi und religiöser Auftragskiller, geduldig, zäh und ein sehr guter Kämpfer.",
+  "weaknesses": "Er ist erpressbar, weil er seine Familie schützen will.",
+  "confidence": "high",
+  "source": null
+ },
+ "ma_gnucci": {
+  "abilities": "Matriarchin der Gnucci-Mafiafamilie, die mit Geld und Kopfgeldern ganze Banden gegen Frank aufbringt.",
+  "weaknesses": "Sie sitzt im Rollstuhl und kämpft nicht selbst.",
+  "confidence": "medium",
+  "source": "https://comicbookmovie.com/tv/marvel/the-punisher/the-punisher-one-last-kill-star-judith-light-teases-ma-gnuccis-quest-for-revenge-in-special-presentation-a227752"
+ },
+ "victor_von_doom": {
+  "abilities": "Genialer Wissenschaftler und Herrscher von Latveria mit Rüstung und Maske, in den Comics auch Zauberer. Seine genauen Fähigkeiten im MCU sind bisher kaum gezeigt.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": null
+ },
+ "reed_richards_828": {
+  "abilities": "Kann seinen Körper beliebig dehnen und verformen und ist einer der klügsten Wissenschaftler seiner Welt.",
+  "weaknesses": "Er denkt oft zu rational und verliert die Gefühle anderer aus dem Blick.",
+  "confidence": "high",
+  "source": null
+ },
+ "sue_storm_828": {
+  "abilities": "Kann sich und andere unsichtbar machen und starke Kraftfelder erzeugen.",
+  "weaknesses": "Große Kraftfelder kosten sie viel Kraft.",
+  "confidence": "high",
+  "source": null
+ },
+ "johnny_storm_828": {
+  "abilities": "Kann seinen Körper in Flammen setzen, fliegen und Feuerbälle schleudern.",
+  "weaknesses": "Leichtsinnig und impulsiv.",
+  "confidence": "high",
+  "source": null
+ },
+ "ben_grimm_828": {
+  "abilities": "Sein Körper besteht aus Stein, was ihm enorme Kraft und Widerstandsfähigkeit gibt.",
+  "weaknesses": "Er kann sich nicht in einen Menschen zurückverwandeln und ist schwer und langsam.",
+  "confidence": "high",
+  "source": null
+ },
+ "franklin_richards_828": {
+  "abilities": "Säugling von Reed und Sue, dessen besondere Natur das Interesse von Galactus weckt.",
+  "weaknesses": "Als Baby völlig schutzbedürftig.",
+  "confidence": "medium",
+  "source": null
+ },
+ "galactus": {
+  "abilities": "Riesiges kosmisches Wesen, das ganze Planeten verschlingt und mit fast grenzenloser Energie handelt.",
+  "weaknesses": "Sein unstillbarer Hunger zwingt ihn, immer neue Welten zu verschlingen.",
+  "confidence": "high",
+  "source": null
+ },
+ "shalla_bal": {
+  "abilities": "Als Silver Surfer reist sie auf einem Surfbrett schneller als das Licht durchs All, ist nahezu unverwundbar und kann kosmische Energie abfeuern.",
+  "weaknesses": "Sie ist als Herold an Galactus gebunden.",
+  "confidence": "high",
+  "source": null
+ },
+ "harvey_elder": {
+  "abilities": "Herrscher einer unterirdischen Welt, der Tunnel und Untergrundwesen für seine Zwecke einsetzt.",
+  "weaknesses": "Ohne seine Untergrundwesen ist er ein gewöhnlicher Mensch.",
+  "confidence": "medium",
+  "source": null
+ },
+ "uatu": {
+  "abilities": "Kosmisches Wesen, das alle Welten des Multiversums beobachtet und erzählt.",
+  "weaknesses": "Er hat geschworen, nie einzugreifen.",
+  "confidence": "high",
+  "source": null
+ },
+ "captain_carter": {
+  "abilities": "Hat statt Steve Rogers das Supersoldatenserum erhalten und ist damit stärker, schneller und ausdauernder als jeder Mensch. Sie kämpft mit einem Schild mit britischer Flagge.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "strange_supreme": {
+  "abilities": "Meister der mystischen Künste, der durch das Aufnehmen anderer Wesen enorme Zaubermacht gewonnen hat.",
+  "weaknesses": "Sein Verlust treibt ihn zu rücksichtslosen Entscheidungen.",
+  "confidence": "high",
+  "source": null
+ },
+ "tchalla_starlord": {
+  "abilities": "Ravager mit Blaster, Kampftraining und großem Charisma, der Gegner oft zu Verbündeten macht.",
+  "weaknesses": "Er vertraut leicht und hält an seinen Idealen fest, auch wenn es ihm schadet.",
+  "confidence": "medium",
+  "source": null
+ },
+ "kahhori": {
+  "abilities": "Mohawk-Kriegerin, die durch Tesserakt-Energie Kräfte erhält, mit denen sie zwischen Welten reisen und Energie einsetzen kann. Sie ist eine geübte Jägerin und Kämpferin.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": null
+ },
+ "charles_xavier_fox": {
+  "abilities": "Der stärkste Telepath der Welt, der Gedanken liest, kontrolliert und mit Cerebro Mutanten weltweit aufspürt.",
+  "weaknesses": "Er sitzt im Rollstuhl, und als junger Mann unterdrückt ein Serum seine Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "magneto_fox": {
+  "abilities": "Kann Magnetfelder und alles Metall kontrollieren, bis hin zu Brücken und Stahlträgern. Sein Helm schützt ihn vor Telepathie.",
+  "weaknesses": "Gegenstände aus Kunststoff, Glas oder Stein kann er nicht beeinflussen.",
+  "confidence": "high",
+  "source": null
+ },
+ "mystique_fox": {
+  "abilities": "Gestaltwandlerin, die jede Person samt Stimme imitieren kann, dazu eine sehr gute Kämpferin.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "beast_fox": {
+  "abilities": "Genialer Wissenschaftler mit großer Kraft und Beweglichkeit in blauer, behaarter Gestalt.",
+  "weaknesses": "Er schämt sich lange für sein Aussehen und unterdrückt es mit einem Serum.",
+  "confidence": "high",
+  "source": null
+ },
+ "cyclops_fox": {
+  "abilities": "Schießt aus seinen Augen starke Energiestrahlen.",
+  "weaknesses": "Ohne Visier oder Rubinbrille kann er die Strahlen nicht kontrollieren.",
+  "confidence": "high",
+  "source": null
+ },
+ "jean_grey_fox": {
+  "abilities": "Starke Telepathin und Telekinetin, in der eine noch größere Kraft schlummert.",
+  "weaknesses": "Sie verliert bei zu großer Macht leicht die Kontrolle.",
+  "confidence": "high",
+  "source": null
+ },
+ "storm_fox": {
+  "abilities": "Kontrolliert das Wetter, etwa Blitze, Stürme und Nebel, und kann fliegen.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "nightcrawler_fox": {
+  "abilities": "Teleportiert sich in einer Rauchwolke über kurze Distanzen, ist sehr akrobatisch und kann sich an Wänden halten.",
+  "weaknesses": "Er muss sein Ziel kennen oder sehen, um sicher zu teleportieren.",
+  "confidence": "high",
+  "source": null
+ },
+ "rogue_fox": {
+  "abilities": "Saugt bei Hautkontakt die Lebenskraft, Erinnerungen und Kräfte anderer auf.",
+  "weaknesses": "Sie kann niemanden berühren, ohne ihm zu schaden.",
+  "confidence": "high",
+  "source": null
+ },
+ "iceman_fox": {
+  "abilities": "Erzeugt Eis und Kälte, friert Gegenstände ein und baut Eiswände.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "kitty_pryde_fox": {
+  "abilities": "Kann durch Wände und Materie hindurchgehen und andere mitnehmen. In Zukunft ist Vergangenheit kann sie das Bewusstsein anderer in die Vergangenheit schicken.",
+  "weaknesses": "Das Zurückschicken des Bewusstseins erfordert ihre volle Konzentration.",
+  "confidence": "high",
+  "source": null
+ }
+}

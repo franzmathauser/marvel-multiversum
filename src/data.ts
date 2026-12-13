@@ -1,4 +1,4 @@
-import type { AppData, CharImage, Character, CharacterAppearance, Fsk, Relation, Section, Title, TitleLinks, TitleMedia, Universe } from './types';
+import type { AppData, CharImage, CharProfile, Character, CharacterAppearance, Fsk, Relation, Section, Title, TitleLinks, TitleMedia, Universe } from './types';
 
 interface MainFile { sections: Section[]; universes: Universe[]; titles: Title[]; relations: Relation[] }
 interface CharactersFile { characters?: Character[]; appearances?: CharacterAppearance[] }
@@ -52,6 +52,13 @@ export function buildAppData(files: Record<string, unknown>): AppData {
       note: typeof c.note === 'string' ? c.note : null,
     };
   }
+  const profiles: Record<string, CharProfile> = {};
+  const cap = (v: string) => v.trim().slice(0, 400);
+  for (const [id, p] of Object.entries(mergeFiles<unknown>(files, /^character-profiles-.*\.json$/))) {
+    if (!isObj(p) || typeof p.abilities !== 'string' || !p.abilities.trim()) continue;
+    const w = typeof p.weaknesses === 'string' ? cap(p.weaknesses) : '';
+    profiles[id] = { abilities: cap(p.abilities), weaknesses: w || null };
+  }
   const titles = [...main.titles].sort((a, b) => a.order - b.order);
   const characters = chars.characters ?? [];
   return {
@@ -64,6 +71,7 @@ export function buildAppData(files: Record<string, unknown>): AppData {
     links,
     media,
     charImages,
+    profiles,
     byId: new Map(titles.map((t) => [t.id, t])),
     universeById: new Map(main.universes.map((u) => [u.id, u])),
     characterById: new Map(characters.map((c) => [c.id, c])),

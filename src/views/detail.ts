@@ -72,7 +72,7 @@ function characters(data: AppData, t: Title): string {
   return `<div><h3>Figuren in diesem Titel</h3><div class="chips">${apps.map((a) =>
 {
     const ch = data.characterById.get(a.character)!; // name + actor: several Peter Parkers exist
-    return `<a class="chip" href="#/figuren?c=${encodeURIComponent(a.character)}">${data.charImages[a.character]?.image_url ? avatarHtml(data.charImages[a.character], ch.name, 'avatar-sm') : ''}${esc(ch.name)}${ch.actor ? ` (${esc(ch.actor)})` : ''}</a>`;
+    return `<a class="chip" href="#/figuren?c=${encodeURIComponent(a.character)}"${data.profiles?.[a.character] ? ` title="${esc(data.profiles[a.character].abilities)}"` : ''}>${data.charImages[a.character]?.image_url ? avatarHtml(data.charImages[a.character], ch.name, 'avatar-sm') : ''}${esc(ch.name)}${ch.actor ? ` (${esc(ch.actor)})` : ''}</a>`;
   }).join('')}</div></div>`;
 }
 

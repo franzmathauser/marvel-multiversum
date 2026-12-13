@@ -1,0 +1,350 @@
+{
+ "abraham_erskine": {
+  "abilities": "Genialer Wissenschaftler und Erfinder des Supersoldaten-Serums, das Steve Rogers zum Supersoldaten macht. Erkennt Charakter und Potenzial von Menschen besser als ihre Muskeln.",
+  "weaknesses": "Ein gewöhnlicher, körperlich verletzlicher Mensch ohne Kampfausbildung.",
+  "confidence": "high",
+  "source": null
+ },
+ "mar_vell": {
+  "abilities": "Kree-Wissenschaftlerin, die als Dr. Wendy Lawson auf der Erde an einem Lichtgeschwindigkeits-Antrieb auf Basis des Tesserakts forscht. Zudem erfahrene Testpilotin.",
+  "weaknesses": "Muss ihre Identität und Forschung vor den Kree verbergen.",
+  "confidence": "high",
+  "source": null
+ },
+ "ho_yinsen": {
+  "abilities": "Brillanter Arzt und Ingenieur, der Tony Stark in der Gefangenschaft das Leben rettet und mit ihm den ersten Iron-Man-Anzug baut. Spricht mehrere Sprachen.",
+  "weaknesses": "Ein normaler Mensch ohne Kampfkraft, den Terroristen ausgeliefert.",
+  "confidence": "high",
+  "source": null
+ },
+ "laufey": {
+  "abilities": "König der Frostriesen von Jotunheim. Kann wie alle Frostriesen Eis erzeugen und Gegner mit bloßer Berührung erfrieren lassen; enorm stark und groß.",
+  "weaknesses": "Ohne die Urne der uralten Winter ist sein Volk geschwächt.",
+  "confidence": "high",
+  "source": null
+ },
+ "bennie_pollack": {
+  "abilities": "Gewöhnlicher Kleinkrimineller, der mit seiner Freundin eine gefundene Chitauri-Waffe für Banküberfälle nutzt.",
+  "weaknesses": "Keine Ausbildung, unvorsichtig und von S.H.I.E.L.D. leicht aufzuspüren.",
+  "confidence": "high",
+  "source": null
+ },
+ "claire_wise": {
+  "abilities": "Plant mit ihrem Freund Bennie Raubzüge mit einer gefundenen Chitauri-Energiewaffe; schlagfertig und einfallsreich.",
+  "weaknesses": "Eine normale Frau ohne Kampferfahrung.",
+  "confidence": "high",
+  "source": null
+ },
+ "collector": {
+  "abilities": "Uralter Sammler aus dem Volk der Elders of the Universe mit riesigem Museum seltener Lebewesen und Artefakte. Verfügt über enormen Reichtum und Wissen über die Infinity-Steine.",
+  "weaknesses": "Kein Kämpfer; seine Sammelgier macht ihn leichtsinnig.",
+  "confidence": "high",
+  "source": null
+ },
+ "luis": {
+  "abilities": "Ehemaliger Mitgefangener von Scott Lang und Kopf einer kleinen Einbrechertruppe. Hat stets Insider-Tipps und erzählt sie in ausschweifenden Geschichten.",
+  "weaknesses": "Redet zu viel und verplappert sich unter Druck.",
+  "confidence": "high",
+  "source": null
+ },
+ "will_simpson": {
+  "abilities": "Polizist und Ex-Soldat mit Spezialausbildung. Nimmt rote Kampfdrogen, die ihn stärker, schneller und schmerzunempfindlicher machen.",
+  "weaknesses": "Die Pillen machen ihn aggressiv, unberechenbar und abhängig.",
+  "confidence": "high",
+  "source": null
+ },
+ "malcolm_ducasse": {
+  "abilities": "Nachbar von Jessica Jones, der nach seiner Drogenzeit zu ihrem Helfer wird. Hartnäckig bei Recherchen und Beschattungen.",
+  "weaknesses": "Ein gewöhnlicher Mensch ohne Kräfte, anfällig für Rückfälle.",
+  "confidence": "high",
+  "source": null
+ },
+ "bakuto": {
+  "abilities": "Hochrangiges Mitglied der Hand und Meister der Kampfkünste, besonders mit dem Schwert. Führt eine Schule, in der er junge Kämpfer rekrutiert und ausbildet.",
+  "weaknesses": "Kann Iron Fist kräftemäßig nicht standhalten.",
+  "confidence": "high",
+  "source": null
+ },
+ "ben_urich": {
+  "abilities": "Erfahrener Investigativjournalist beim New York Bulletin mit guten Quellen in Polizei und Unterwelt. Recherchiert hartnäckig gegen Korruption.",
+  "weaknesses": "Ein normaler Mann ohne Schutz, dazu finanzielle Sorgen und eine schwer kranke Frau.",
+  "confidence": "high",
+  "source": null
+ },
+ "james_wesley": {
+  "abilities": "Rechte Hand und Organisator von Wilson Fisk. Ruhig, präzise und skrupellos; verhandelt mit Partnern und erpresst Gegner.",
+  "weaknesses": "Persönlich kein Kämpfer und ganz von Fisk abhängig.",
+  "confidence": "high",
+  "source": null
+ },
+ "shades": {
+  "abilities": "Ehemaliger Häftling und kluger Stratege des Harlemer Verbrechens. Spürt Verrat schnell auf, plant vorausschauend und weiß mit Waffen umzugehen.",
+  "weaknesses": "Hat keine Superkräfte und ist Luke Cage körperlich weit unterlegen.",
+  "confidence": "high",
+  "source": null
+ },
+ "joy_meachum": {
+  "abilities": "Geschäftsfrau und Teilhaberin von Rand Enterprises mit großem Geschick in Verhandlungen und Firmenpolitik.",
+  "weaknesses": "Hat keine Kampffähigkeiten; die Ränke ihrer Familie verunsichern sie.",
+  "confidence": "high",
+  "source": null
+ },
+ "maya_hansen": {
+  "abilities": "Botanikerin und Genetikerin, die das Extremis-Virus mitentwickelt hat. Hochintelligent und erfahren in der Forschung zur Zellregeneration.",
+  "weaknesses": "Normale Frau ohne Kräfte, abhängig von ihrem Geldgeber.",
+  "confidence": "high",
+  "source": null
+ },
+ "harley_keener": {
+  "abilities": "Pfiffiger Junge aus Tennessee mit Talent für Technik und Bastelei. Hilft Tony Stark mit Mut und Einfallsreichtum.",
+  "weaknesses": "Ein Kind ohne Schutz oder Kampferfahrung.",
+  "confidence": "high",
+  "source": null
+ },
+ "william_rawlins": {
+  "abilities": "Hochrangiger CIA-Agent mit Zugriff auf Geheimdienstressourcen und Söldner. Erfahrener Soldat und Verhörspezialist.",
+  "weaknesses": "Trägt eine Augenklappe und lässt sich von seinem Ehrgeiz leiten.",
+  "confidence": "high",
+  "source": null
+ },
+ "bill_foster": {
+  "abilities": "Physiker und früherer Partner von Hank Pym beim Projekt Goliath, Experte für Quantenphysik. Konnte einst selbst seine Größe verändern.",
+  "weaknesses": "Heute ein älterer Akademiker ohne aktive Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "eleanor_bishop": {
+  "abilities": "Erfolgreiche Chefin eines Sicherheitsunternehmens mit Geld und Verbindungen in die New Yorker Oberschicht. Klug, kontrolliert und gut organisiert.",
+  "weaknesses": "Keine Kampffähigkeiten.",
+  "confidence": "high",
+  "source": null
+ },
+ "banshee_fox": {
+  "abilities": "Mutant, der Schallschreie in hoher Frequenz ausstößt. Damit zerstört er Glas, betäubt Gegner und kann mit Flügelanzug fliegen.",
+  "weaknesses": "Ohne Training und Anzug kann er nicht gezielt fliegen; noch jung und unerfahren.",
+  "confidence": "high",
+  "source": null
+ },
+ "kayla_silverfox": {
+  "abilities": "Mutantin mit taktiler Hypnose: Durch Berührung kann sie Menschen ihren Willen aufzwingen.",
+  "weaknesses": "Ihre Kraft wirkt nur bei Körperkontakt; gegen unempfindliche Gegner ist sie machtlos.",
+  "confidence": "high",
+  "source": null
+ },
+ "gambit_fox": {
+  "abilities": "Mutant, der Gegenstände wie Spielkarten mit kinetischer Energie auflädt und zur Explosion bringt. Geschickter Kämpfer mit Kampfstab und Kartentricks.",
+  "weaknesses": "Unberechenbar und nur auf eigene Interessen bedacht.",
+  "confidence": "high",
+  "source": null
+ },
+ "lady_deathstrike_fox": {
+  "abilities": "Mutantin mit Selbstheilung und Adamantium-Krallen an den Fingern. Schnell, akrobatisch und eine gnadenlose Kämpferin.",
+  "weaknesses": "Steht unter Gedankenkontrolle und kann nicht selbst entscheiden.",
+  "confidence": "high",
+  "source": null
+ },
+ "pyro_fox": {
+  "abilities": "Mutant, der Feuer kontrollieren und lenken kann. Trägt Flammenwerfer am Handgelenk, da er Feuer nicht selbst erzeugen kann.",
+  "weaknesses": "Braucht eine Flamme als Quelle; hitzköpfig und leicht beeinflussbar.",
+  "confidence": "high",
+  "source": null
+ },
+ "juggernaut_fox": {
+  "abilities": "Mutant mit gewaltiger Kraft, der fast unaufhaltsam durch Wände rennt. Sehr robust und kaum zu stoppen, sobald er in Fahrt ist.",
+  "weaknesses": "Einfältig, und ohne Helm anfällig für Telepathie.",
+  "confidence": "high",
+  "source": null
+ },
+ "angel_fox": {
+  "abilities": "Mutant mit großen, gefiederten Flügeln, mit denen er schnell und hoch fliegen kann. Stammt aus einer reichen Familie.",
+  "weaknesses": "Fühlt sich durch seine Mutation zerrissen und ist im Kampf unerfahren.",
+  "confidence": "high",
+  "source": null
+ },
+ "shingen_yashida": {
+  "abilities": "Erbe eines mächtigen japanischen Konzerns mit Kontakten in die Unterwelt. Sehr guter Schwertkämpfer.",
+  "weaknesses": "Ein normaler Mensch ohne Heilkraft.",
+  "confidence": "high",
+  "source": null
+ },
+ "weasel": {
+  "abilities": "Besitzer einer Söldnerbar, der Kontakte, Waffen und Informationen besorgt. Bester Freund von Wade Wilson.",
+  "weaknesses": "Kein Kämpfer, eher ängstlich.",
+  "confidence": "high",
+  "source": null
+ },
+ "angel_dust": {
+  "abilities": "Mutantin mit übermenschlicher Kraft und Ausdauer, die sie durch Adrenalin noch steigert. Brutale Nahkämpferin.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "zander_rice": {
+  "abilities": "Wissenschaftler bei Transigen, der Mutanten im Labor erschafft. Verfügt über Personal, Söldner und Forschungsdaten.",
+  "weaknesses": "Normaler Mensch ohne Kampfkraft.",
+  "confidence": "high",
+  "source": null
+ },
+ "ben_parker_raimi": {
+  "abilities": "Bodenständiger Onkel von Peter Parker, der ihm Werte wie Verantwortung vermittelt. Erfahrener Handwerker.",
+  "weaknesses": "Ein älterer Mann ohne Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "gwen_stacy_raimi": {
+  "abilities": "Model und Mitstudentin von Peter Parker in der Wissenschaft. Tochter eines Polizeicaptains, freundlich und klug.",
+  "weaknesses": "Normale Frau ohne Kräfte, die schnell in Gefahr gerät.",
+  "confidence": "high",
+  "source": null
+ },
+ "ben_parker_webb": {
+  "abilities": "Onkel von Peter Parker, früher Facharbeiter, der Peter Verantwortung und Moral lehrt.",
+  "weaknesses": "Normaler Mensch ohne Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "rhino_webb": {
+  "abilities": "Russischer Gangster in einer gewaltigen gepanzerten Rüstung in Nashorn-Form. Diese gibt ihm enorme Kraft, Panzerung und schwere Waffen.",
+  "weaknesses": "Ohne Rüstung ein normaler Krimineller; unbeherrscht und leicht zu provozieren.",
+  "confidence": "high",
+  "source": null
+ },
+ "bkai": {
+  "abilities": "Agent der Hatut Zeraze, der als Krieger Memnon undercover im Trojanischen Krieg kämpft. Erfahrener Kämpfer mit wakandischer Vibranium-Technik und Tarnung.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": "https://marvelcinematicuniverse.fandom.com/wiki/B%27kai"
+ },
+ "basha": {
+  "abilities": "Wakandischer Agent der Hatut Zeraze, der im China des 15. Jahrhunderts ein Vibranium-Artefakt zurückholen soll. Trainierter Kämpfer mit wakandischer Ausrüstung.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Eyes_of_Wakanda"
+ },
+ "tafari": {
+  "abilities": "Wakandischer Prinz und Agent der Hatut Zeraze im Jahr 1896, der verlorene Vibranium-Artefakte aufspürt. Geschulter Kämpfer mit wakandischer Technologie.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Eyes_of_Wakanda"
+ },
+ "nkati": {
+  "abilities": "Abtrünniger wakandischer General, der mit gestohlener Hightech-Ausrüstung im antiken Kreta ein eigenes Reich aufbaut. Befehligt eine Kriegertruppe und ist selbst ein starker Kämpfer.",
+  "weaknesses": "Sein Hochmut lässt ihn Gegner unterschätzen.",
+  "confidence": "medium",
+  "source": "https://www.disneyplus.com/explore/articles/eyes-of-wakanda-plot-cast"
+ },
+ "jean_grey_sink": {
+  "abilities": "Junge Mutantin mit Telepathie, die die Kontrolle über den Geist anderer Menschen übernehmen und von Person zu Person springen kann. Ihre Kräfte wachsen im Laufe des Films.",
+  "weaknesses": "Ihre Reichweite ist anfangs auf rund zehn Meter begrenzt und sie hat ihre Kräfte kaum im Griff.",
+  "confidence": "medium",
+  "source": "https://www.thewrap.com/creative-content/movies/spider-man-brand-new-day-jean-grey-explained/"
+ },
+ "bill_metzger": {
+  "abilities": "Hoher Funktionär beim Department of Damage Control in New York mit Zugriff auf Behördenmacht, Personal und Labore.",
+  "weaknesses": "Ein normaler Mensch ohne Kräfte.",
+  "confidence": "medium",
+  "source": "https://www.slashfilm.com/2227520/bill-metzger-spider-man-brand-new-day-actor-tramell-tillman/"
+ },
+ "jocasta": {
+  "abilities": "Hochentwickelte Androidin mit übermenschlicher Kraft und Zähigkeit sowie Verbindung zu Ultron und Vision. Kann Technik und Systeme beeinflussen.",
+  "weaknesses": "Wird von Rachegefühlen angetrieben.",
+  "confidence": "medium",
+  "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/visionquest-jocasta-explained/"
+ },
+ "paladin": {
+  "abilities": "Erfahrener Söldner und Kopfgeldjäger, der auf Vision angesetzt wird. Kämpft mit goldenen Spezialpistolen, taktischer Ausrüstung und viel Kampferfahrung; folgt einem eigenen Ehrenkodex.",
+  "weaknesses": "Hat keine Superkräfte und arbeitet für den, der bezahlt.",
+  "confidence": "medium",
+  "source": "https://www.looper.com/2286792/visionquest-paladin-explained-todd-stashwick-marvel-character/"
+ },
+ "mr_charles": {
+  "abilities": "Undurchsichtiger Strippenzieher mit Verbindungen zur CIA, der in Politik und Diplomatie großen Einfluss hat. Wirkt harmlos, ist aber gefährlich und gerissen.",
+  "weaknesses": "Ein normaler Mensch ohne Kampfkraft.",
+  "confidence": "medium",
+  "source": "https://nerdist.com/article/daredevil-born-again-season-2-mr-charles-matthew-lillard-character-explainer/"
+ },
+ "jack_duquesne": {
+  "abilities": "Adeliger Lebemann und meisterhafter Fechter, der als Swordsman mit dem Schwert gegen die Anti-Vigilanten-Truppe von Fisk antritt. Charmant und überraschend kampfstark.",
+  "weaknesses": "Ein normaler Mensch ohne Kräfte, der gegen Schusswaffen verwundbar ist.",
+  "confidence": "medium",
+  "source": "https://comicbookmovie.com/tv/marvel/daredevil/daredevil-born-again-season-2-promo-includes-swordsman-vs-avtf-action-and-war-in-hells-kitchen-a226837"
+ },
+ "kirsten_mcduffie": {
+  "abilities": "Scharfsinnige Anwältin und Partnerin in Matt Murdocks Kanzlei. Kennt sich vor Gericht bestens aus und hilft Mandanten gegen Behörden und Polizei.",
+  "weaknesses": "Normale Frau ohne Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "jennifer_kale": {
+  "abilities": "Hexe und Expertin für Tränke, Kräuter und Schönheitsmagie. Gerissen, misstrauisch und mit scharfer Zunge.",
+  "weaknesses": "Ihre Magie ist zu Beginn durch einen Bann blockiert.",
+  "confidence": "high",
+  "source": null
+ },
+ "alice_wu_gulliver": {
+  "abilities": "Schutzhexe und Polizistin, die Bannkreise und Schutzzauber wirkt. Stammt aus einer Familie von Hexen und kann zupacken.",
+  "weaknesses": "Auf ihrer Familie lastet ein Fluch.",
+  "confidence": "high",
+  "source": null
+ },
+ "blade_knight": {
+  "abilities": "Vampirjäger und Halbvampir, der im Zombie-Universum zusätzlich die Kräfte von Moon Knight trägt. Übermenschlich stark und schnell, Meister des Schwertkampfs mit Maske und Umhang auf Abruf.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": "https://thedirect.com/article/marvel-studios-blade-powers-mcu"
+ },
+ "blade_snipes": {
+  "abilities": "Halbvampir mit übermenschlicher Kraft, Schnelligkeit und Heilung, der auch im Sonnenlicht überlebt. Meister der Kampfkünste, des Schwertkampfs und vieler Waffen.",
+  "weaknesses": "Hat Durst nach Blut, den er unterdrücken muss.",
+  "confidence": "high",
+  "source": null
+ },
+ "elektra_garner": {
+  "abilities": "Elite-Kämpferin und Attentäterin, die mit ihren Sais tödlich präzise kämpft. Extrem schnell, akrobatisch und kampferfahren.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "johnny_storm_evans": {
+  "abilities": "Kann seinen Körper in Flammen hüllen, fliegen und Feuerbälle schleudern. Sein Ruf lautet: Flame on.",
+  "weaknesses": "Großspurig und leicht abzulenken.",
+  "confidence": "high",
+  "source": null
+ },
+ "ben_parker_ssu": {
+  "abilities": "Rettungssanitäter und Kollege von Cassandra Webb. Herzlich, hilfsbereit und bei Notfällen geübt.",
+  "weaknesses": "Ein normaler Mensch ohne Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "teddy_paine": {
+  "abilities": "Wissenschaftlerin in einem geheimen Forschungslabor, die Symbionten untersucht. Hochintelligent und neugierig.",
+  "weaknesses": "Eine normale Frau ohne Kampfkraft.",
+  "confidence": "high",
+  "source": null
+ },
+ "the_foreigner": {
+  "abilities": "Erfahrener Auftragskiller, der Menschen in eine Art hypnotische Trance versetzen und lenken kann. Arbeitet für den Gangster Aleksei Sytsevich.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Kraven_the_Hunter_(film)"
+ },
+ "george_stacy_sv": {
+  "abilities": "Polizeicaptain in Gwens Universum und Ehrenmann. Erfahrener Ermittler mit Waffe und Polizeiapparat.",
+  "weaknesses": "Ein normaler Mensch ohne Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "miles_g_morales": {
+  "abilities": "Trägt als Prowler einen Kampfanzug mit Krallen, Gleitfunktion und Tarnung. Ein lautloser Jäger mit großer Kampferfahrung.",
+  "weaknesses": "Hat keine Spinnenkräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "psylocke_fox": {
+  "abilities": "Mutantin mit Telepathie, die ihre psionische Energie zu einer Klinge oder Peitsche formt; dazu eine schnelle, akrobatische Nahkämpferin.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/X-Men:_Apocalypse"
+ }
+}

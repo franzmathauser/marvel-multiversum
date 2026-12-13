@@ -1,0 +1,530 @@
+{
+ "hunter_b15": {
+  "abilities": "TVA-Agentin mit Kampf- und Waffenausbildung; nutzt TVA-Technik wie Pruning-Stäbe und Zeittüren.",
+  "weaknesses": "Ohne TVA-Ausrüstung ein normaler Mensch.",
+  "confidence": "high",
+  "source": null
+ },
+ "miss_minutes": {
+  "abilities": "Animierte KI der TVA, die Systeme, Akten und Zeitlinien überwacht und als Hologramm überall in der Behörde auftauchen kann.",
+  "weaknesses": "Hat keinen Körper und ist an die TVA-Technik gebunden.",
+  "confidence": "high",
+  "source": null
+ },
+ "ouroboros": {
+  "abilities": "Techniker der TVA, der die Zeitwebmaschinen und Geräte der Behörde wie kaum ein anderer versteht und unter Zeitdruck Lösungen improvisiert.",
+  "weaknesses": "Kein Kämpfer, körperlich ein normaler Mensch.",
+  "confidence": "high",
+  "source": null
+ },
+ "casey": {
+  "abilities": "TVA-Mitarbeiter am Empfang, der Abläufe und Technik der Behörde gut kennt.",
+  "weaknesses": "Kein Kämpfer und schnell überfordert.",
+  "confidence": "medium",
+  "source": null
+ },
+ "mr_paradox": {
+  "abilities": "TVA-Agent mit Zugriff auf Zeitportale und eine Maschine, mit der er ganze Zeitlinien beschleunigt auslöschen kann.",
+  "weaknesses": "Kein Kämpfer, sondern ehrgeiziger Bürokrat, der sich auf Technik und Handlanger verlässt.",
+  "confidence": "high",
+  "source": null
+ },
+ "tchalla": {
+  "abilities": "Trägt den Black-Panther-Anzug aus Vibranium, der Treffer absorbiert und als Energie zurückgibt; das Herzkraut gibt ihm übermenschliche Kraft und Reflexe, dazu kommt seine Kampfausbildung.",
+  "weaknesses": "Ohne die Kraft des Herzkrauts ist er nur ein trainierter Mensch.",
+  "confidence": "high",
+  "source": null
+ },
+ "shuri": {
+  "abilities": "Wakandas führende Wissenschaftlerin und Erfinderin, die Vibranium-Anzüge, Waffen, Medizin und ferngesteuerte Fahrzeuge entwickelt.",
+  "weaknesses": "Hat anfangs wenig eigene Kampferfahrung.",
+  "confidence": "high",
+  "source": null
+ },
+ "okoye": {
+  "abilities": "Generalin der Dora Milaje und herausragende Kämpferin mit dem Vibranium-Speer, dazu taktisch sehr erfahren.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "nakia": {
+  "abilities": "Spionin der wakandischen Kriegshunde, geübt in verdeckten Einsätzen und im Nahkampf mit Ringklingen.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "killmonger": {
+  "abilities": "Ehemaliger US-Elitesoldat mit Ausbildung in Nahkampf, Waffen und Spezialeinsätzen; trägt später einen eigenen Black-Panther-Anzug.",
+  "weaknesses": "Wut und Rachedurst bestimmen seine Entscheidungen.",
+  "confidence": "high",
+  "source": null
+ },
+ "mbaku": {
+  "abilities": "Anführer des Jabari-Stammes, sehr stark und ein harter Nahkämpfer mit Holzschild und Keule.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "ramonda": {
+  "abilities": "Königinmutter Wakandas mit großer politischer Erfahrung und Autorität.",
+  "weaknesses": "Keine Kämpferin.",
+  "confidence": "high",
+  "source": null
+ },
+ "everett_ross": {
+  "abilities": "CIA-Agent mit Erfahrung in Ermittlung und Verhandlung; als früherer Air-Force-Pilot kann er Kampfjets fernsteuern.",
+  "weaknesses": "Normaler Mensch ohne besondere Kampfkraft.",
+  "confidence": "high",
+  "source": null
+ },
+ "ulysses_klaue": {
+  "abilities": "Skrupelloser Waffenhändler und Vibranium-Schmuggler; trägt in Black Panther eine Armprothese mit eingebauter Schallkanone.",
+  "weaknesses": "Ohne Waffen und Söldner ein normaler Mensch.",
+  "confidence": "high",
+  "source": null
+ },
+ "namor": {
+  "abilities": "Herrscher von Talokan mit übermenschlicher Kraft, Ausdauer und sehr langem Leben; atmet unter Wasser und an Land und fliegt mit Flügeln an den Knöcheln.",
+  "weaknesses": "Wird schwächer, wenn er zu lange vom Wasser getrennt ist und austrocknet.",
+  "confidence": "high",
+  "source": null
+ },
+ "riri_williams": {
+  "abilities": "Hochbegabte Ingenieurin und MIT-Studentin, die selbst flugfähige Rüstungen mit Waffen und KI-Unterstützung baut.",
+  "weaknesses": "Ohne Anzug eine normale Jugendliche; ihre selbstgebaute Technik ist anfangs fehleranfällig.",
+  "confidence": "high",
+  "source": null
+ },
+ "parker_robbins": {
+  "abilities": "Anführer einer Verbrecherbande; ein magischer Umhang macht ihn unsichtbar und verleiht ihm weitere dunkle Kräfte.",
+  "weaknesses": "Der Umhang zehrt an ihm und schadet seiner Gesundheit.",
+  "confidence": "high",
+  "source": null
+ },
+ "natalie_washington": {
+  "abilities": "KI in Riris Rüstung, die Natalies Persönlichkeit nachbildet und bei Analyse, Navigation und Steuerung hilft.",
+  "weaknesses": "Hat keinen Körper und ist an Riris Technik gebunden.",
+  "confidence": "high",
+  "source": null
+ },
+ "mephisto": {
+  "abilities": "Mächtiges dämonisches Wesen, das Menschen Pakte anbietet und ihnen dafür übernatürliche Gaben verschafft.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": null
+ },
+ "noni": {
+  "abilities": "Ehemalige Dora Milaje mit Speer- und Nahkampfausbildung, die im Jahr 1260 v. Chr. für Wakanda einen Abtrünnigen jagt.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": "https://www.laughingplace.com/disney-entertainment/eyes-of-wakanda-episode-1-recap"
+ },
+ "helmut_zemo": {
+  "abilities": "Ehemaliger Offizier einer sokovianischen Spezialeinheit, geschickter Stratege und Manipulator; kämpft und schießt gut und hat viel Geld.",
+  "weaknesses": "Normaler Mensch ohne übermenschliche Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "peter_parker_holland": {
+  "abilities": "Übermenschliche Kraft, Beweglichkeit und Haftfähigkeit sowie ein Spinnensinn; nutzt Netzdüsen und High-Tech-Anzüge von Tony Stark mit KI-Unterstützung.",
+  "weaknesses": "Jung und unerfahren, handelt oft vorschnell und will alles allein lösen.",
+  "confidence": "high",
+  "source": null
+ },
+ "may_parker_holland": {
+  "abilities": "Peters Tante, die sich in Hilfsorganisationen für Menschen in Not einsetzt und Peter Halt gibt.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "mj_holland": {
+  "abilities": "Kluge, aufmerksame Schülerin mit scharfem Verstand, die Zusammenhänge oft vor anderen durchschaut.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "ned_leeds_holland": {
+  "abilities": "Technikbegabter Schüler, der Peter als „Mann im Stuhl“ mit Computer- und Hackerkenntnissen unterstützt.",
+  "weaknesses": "Kann schlecht Geheimnisse für sich behalten.",
+  "confidence": "high",
+  "source": null
+ },
+ "adrian_toomes": {
+  "abilities": "Bergungsunternehmer, der aus Alien-Technik einen Flügelanzug mit Turbinen und Krallen baut und Waffen daraus verkauft.",
+  "weaknesses": "Ohne seinen Anzug ein normaler Mensch.",
+  "confidence": "high",
+  "source": null
+ },
+ "mac_gargan": {
+  "abilities": "Skrupelloser Krimineller mit Kontakten zum Waffenschwarzmarkt, der einen Groll gegen Spider-Man hegt.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": null
+ },
+ "tombstone": {
+  "abilities": "Gangsterboss mit großer Körperkraft und viel Einfluss in New Yorks Unterwelt.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": "https://www.justjared.com/2025/09/23/spider-man-brand-new-day-casts-tombstone-marvin-jones-iii-to-reprise-role-from-spider-verse-films/"
+ },
+ "mysterio": {
+  "abilities": "Tritt als Held mit Kampfanzug, Helm, Flugfähigkeit und grünlichen Energieangriffen auf; überzeugt zudem mit Charisma und Redegewandtheit.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "jjj_616": {
+  "abilities": "Moderator der Nachrichtenseite TheDailyBugle.net, der mit großer Reichweite die öffentliche Meinung über Spider-Man prägt.",
+  "weaknesses": "Nimmt es mit den Fakten nicht genau und berichtet einseitig.",
+  "confidence": "high",
+  "source": null
+ },
+ "stephen_strange": {
+  "abilities": "Meister der mystischen Künste: erschafft Schilde, Portale und Zauber, reist in die Astralebene und nutzt Artefakte wie den Umhang der Levitation und das Auge von Agamotto.",
+  "weaknesses": "Seine Hände zittern seit einem Unfall, und sein Hochmut verleitet ihn zu riskanten Entscheidungen.",
+  "confidence": "high",
+  "source": null
+ },
+ "wong": {
+  "abilities": "Meister der mystischen Künste und Hüter der Bibliothek von Kamar-Taj; beherrscht Schutzzauber, Portale und den Kampf mit magischen Waffen.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "mordo": {
+  "abilities": "Erfahrener Zauberer und Kämpfer von Kamar-Taj, der den Stab der Lebenden Tribunale führt.",
+  "weaknesses": "Hält stur an strengen Regeln fest und verkraftet Regelbrüche anderer schlecht.",
+  "confidence": "high",
+  "source": null
+ },
+ "ancient_one": {
+  "abilities": "Oberste Zauberin und Lehrmeisterin von Kamar-Taj mit überragender Beherrschung der mystischen Künste, der Spiegeldimension und der Astralebene.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "kaecilius": {
+  "abilities": "Abtrünniger Zauberer, der Kraft aus der Dunklen Dimension bezieht und in der Spiegeldimension Raum und Gebäude verbiegt.",
+  "weaknesses": "Das Versprechen ewigen Lebens macht ihn blind für den Preis.",
+  "confidence": "high",
+  "source": null
+ },
+ "dormammu": {
+  "abilities": "Herrscher der Dunklen Dimension, ein nahezu allmächtiges Wesen außerhalb der Zeit, das andere Welten verschlingen will.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "christine_palmer": {
+  "abilities": "Erfahrene Notfallchirurgin, die auch unter Druck präzise operiert und Strange medizinisch hilft.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "america_chavez": {
+  "abilities": "Kann sternförmige Portale öffnen und damit zwischen Universen reisen.",
+  "weaknesses": "Kann ihre Kraft anfangs nicht bewusst steuern; sie bricht vor allem bei großer Angst hervor.",
+  "confidence": "high",
+  "source": null
+ },
+ "clea": {
+  "abilities": "Mächtige Zauberin aus einer anderen Dimension, die durch Portale zwischen Welten reisen kann.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": null
+ },
+ "christine_palmer_838": {
+  "abilities": "Wissenschaftlerin auf Erde-838, die für die Illuminati das Multiversum erforscht.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": null
+ },
+ "mordo_838": {
+  "abilities": "Oberster Zauberer der Erde-838 und Mitglied der Illuminati, ein mächtiger Kampfmagier.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "charles_xavier_838": {
+  "abilities": "Der stärkste Telepath seiner Welt, der Gedanken liest und in fremde Bewusstseine eindringen kann; Mitglied der Illuminati.",
+  "weaknesses": "Ist auf einen schwebenden Rollstuhl angewiesen.",
+  "confidence": "high",
+  "source": null
+ },
+ "reed_richards_838": {
+  "abilities": "Genialer Wissenschaftler, der seinen Körper extrem dehnen und verformen kann; Mitglied der Illuminati.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "peggy_carter_838": {
+  "abilities": "Durch das Super-Soldaten-Serum gestärkte Kämpferin mit Vibranium-Schild, das Gegenstück zu Captain America.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "maria_rambeau_838": {
+  "abilities": "Captain Marvel ihrer Welt: kann fliegen und kosmische Energiestrahlen abfeuern.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "black_bolt": {
+  "abilities": "König der Inhumans, dessen Stimme schon im Flüsterton gewaltige Zerstörung auslöst.",
+  "weaknesses": "Muss deshalb schweigen und sich per Gebärden verständigen.",
+  "confidence": "high",
+  "source": null
+ },
+ "gorr": {
+  "abilities": "Führt das Nekroschwert, mit dem er Götter töten kann; erschafft Schattenmonster und bewegt sich durch Schatten.",
+  "weaknesses": "Das Schwert zehrt an seinem Körper und vergiftet ihn langsam.",
+  "confidence": "high",
+  "source": null
+ },
+ "valkyrie": {
+  "abilities": "Asgardische Kriegerin aus der einstigen Walküren-Elite mit übermenschlicher Kraft und Ausdauer, starke Schwertkämpferin auf einem geflügelten Pferd.",
+  "weaknesses": "Betäubt ihre Vergangenheit gern mit Alkohol.",
+  "confidence": "high",
+  "source": null
+ },
+ "korg": {
+  "abilities": "Kronanischer Gladiator aus Stein mit großer Körperkraft und Widerstandsfähigkeit.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "hela": {
+  "abilities": "Göttin des Todes mit enormer Kraft, die Waffen aus dunkler Energie erschafft und Tote als Krieger erweckt.",
+  "weaknesses": "Ihre Macht stammt aus Asgard und ist an diesen Ort gebunden.",
+  "confidence": "high",
+  "source": null
+ },
+ "grandmaster": {
+  "abilities": "Uralter Herrscher des Planeten Sakaar, der Gladiatorenkämpfe veranstaltet; besitzt einen Stab, der Wesen auflöst.",
+  "weaknesses": "Ohne Wachen und Gefolgschaft kaum kampffähig.",
+  "confidence": "high",
+  "source": null
+ },
+ "zeus": {
+  "abilities": "Oberster Gott des Olymp mit göttlicher Kraft und der Blitzwaffe Donnerkeil.",
+  "weaknesses": "Eitel und bequem, mehr an Feiern als an Verantwortung interessiert.",
+  "confidence": "high",
+  "source": null
+ },
+ "shang_chi": {
+  "abilities": "Meisterhafter Kampfkünstler, als Kind von seinem Vater zum Kämpfer ausgebildet; lernt dazu die fließende Kampfkunst von Ta Lo.",
+  "weaknesses": "Ringt mit seiner Vergangenheit und dem Einfluss seines Vaters.",
+  "confidence": "high",
+  "source": null
+ },
+ "katy": {
+  "abilities": "Shang-Chis beste Freundin; fährt sehr gut Auto und lernt in Ta Lo das Bogenschießen.",
+  "weaknesses": "Hat zunächst keinerlei Kampferfahrung.",
+  "confidence": "high",
+  "source": null
+ },
+ "wenwu": {
+  "abilities": "Uralter Kriegsherr, den die Zehn Ringe unsterblich und übermenschlich stark machen; die Ringe dienen ihm als Wurfwaffen, Schild und Energiepeitsche.",
+  "weaknesses": "Die Trauer um seine Frau macht ihn blind für Warnungen.",
+  "confidence": "high",
+  "source": null
+ },
+ "xialing": {
+  "abilities": "Hat sich selbst Kampfkunst beigebracht und kämpft mit einer Seil-Pfeil-Waffe; leitet einen Untergrund-Kampfclub in Macau.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "ying_nan": {
+  "abilities": "Hüterin von Ta Lo und Meisterin der dortigen Kampfkunst, die mit fließenden Bewegungen und Waffen aus Drachenschuppen kämpft.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "kate_bishop": {
+  "abilities": "Sehr gute Bogenschützin, Kampfsportlerin und Fechterin; nutzt Trickpfeile von Clint Barton.",
+  "weaknesses": "Unerfahren und übermütig, stürzt sich oft unüberlegt in Gefahr.",
+  "confidence": "high",
+  "source": null
+ },
+ "maya_lopez": {
+  "abilities": "Gehörlose Kämpferin mit herausragender Nahkampftechnik, die Bewegungen anderer beobachtet und nachahmt; kann später auf das Wissen ihrer Vorfahrinnen zugreifen.",
+  "weaknesses": "Ihr Rachedurst macht sie anfällig für Manipulation.",
+  "confidence": "high",
+  "source": null
+ },
+ "yelena_belova": {
+  "abilities": "Im Red Room ausgebildete Black Widow, Expertin für Nahkampf, Waffen, Spionage und Infiltration.",
+  "weaknesses": "Kämpft mit innerer Leere und der Suche nach Sinn.",
+  "confidence": "high",
+  "source": null
+ },
+ "alexei_shostakov": {
+  "abilities": "Sowjetischer Super-Soldat mit übermenschlicher Kraft und Ausdauer; trägt den Red-Guardian-Anzug mit Schild.",
+  "weaknesses": "Nicht mehr in Form, prahlerisch und überschätzt sich gern.",
+  "confidence": "high",
+  "source": null
+ },
+ "melina_vostokoff": {
+  "abilities": "Erfahrene Black Widow und Wissenschaftlerin des Red Room, die Mittel zur Gedankenkontrolle erforscht; kämpft kühl und trainiert.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "dreykov": {
+  "abilities": "Leiter des Red Room, der junge Frauen zu Agentinnen drillen lässt und sie chemisch kontrolliert.",
+  "weaknesses": "Kein Kämpfer, er verlässt sich ganz auf seine Agentinnen.",
+  "confidence": "high",
+  "source": null
+ },
+ "antonia_dreykov": {
+  "abilities": "Kann Kampfstile durch Beobachtung kopieren und so die Techniken anderer Kämpfer nachahmen; kämpft mit Schild, Bogen und Schwert.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "valentina": {
+  "abilities": "Einflussreiche Strippenzieherin und später CIA-Direktorin mit Geld, Kontakten und eigenen Agenten.",
+  "weaknesses": "Keine Kämpferin, sie setzt ganz auf Macht und Manipulation.",
+  "confidence": "high",
+  "source": null
+ },
+ "john_walker": {
+  "abilities": "Hochdekorierter Soldat mit Kampferfahrung, der mit dem Schild kämpft und durch das Super-Soldaten-Serum übermenschliche Kraft erlangt.",
+  "weaknesses": "Unbeherrscht, unter Druck greift er schnell zu Gewalt.",
+  "confidence": "high",
+  "source": null
+ },
+ "karli_morgenthau": {
+  "abilities": "Anführerin der Flag Smashers mit übermenschlicher Kraft und Ausdauer durch das Super-Soldaten-Serum.",
+  "weaknesses": "Ihre Radikalität lässt sie immer mehr Grenzen überschreiten.",
+  "confidence": "high",
+  "source": null
+ },
+ "isaiah_bradley": {
+  "abilities": "Super-Soldat aus dem Korea-Krieg mit übermenschlicher Kraft durch eine frühe Version des Serums.",
+  "weaknesses": "Ist von Jahrzehnten der Gefangenschaft und Experimente gezeichnet.",
+  "confidence": "high",
+  "source": null
+ },
+ "joaquin_torres": {
+  "abilities": "Ausgebildeter Soldat der Air Force, der als Falcon einen Flügelanzug mit Drohne fliegt.",
+  "weaknesses": "Ohne Anzug ein normaler Mensch.",
+  "confidence": "high",
+  "source": null
+ },
+ "bob_reynolds": {
+  "abilities": "Hat durch Experimente enorme Kraft, Unverwundbarkeit, Flugfähigkeit und Lichtenergie erlangt.",
+  "weaknesses": "Psychisch instabil; seine dunkle Seite kann die Kontrolle übernehmen.",
+  "confidence": "high",
+  "source": null
+ },
+ "sidewinder": {
+  "abilities": "Söldner und Anführer der Gruppe Serpent, erfahren mit Schusswaffen und im Nahkampf.",
+  "weaknesses": "Normaler Mensch ohne Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "ruth_bat_seraph": {
+  "abilities": "Sicherheitsberaterin des US-Präsidenten, früher im Red Room ausgebildet und eine versierte Nahkämpferin.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "sersi": {
+  "abilities": "Kann die Struktur von Materie verändern, etwa Stein in Sand oder Bäume in Wasser verwandeln; wie alle Eternals sehr langlebig.",
+  "weaknesses": "Zweifelt lange daran, ob sie stark genug zum Führen ist.",
+  "confidence": "high",
+  "source": null
+ },
+ "ikaris": {
+  "abilities": "Fliegt, verschießt Energiestrahlen aus den Augen und ist enorm stark.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "thena": {
+  "abilities": "Erschafft Waffen aus kosmischer Energie und ist die stärkste Kriegerin der Eternals.",
+  "weaknesses": "Leidet an Mahd Wy'ry, einer Störung, die Erinnerungen vermischt und sie Freund und Feind verwechseln lässt.",
+  "confidence": "high",
+  "source": null
+ },
+ "ajak": {
+  "abilities": "Anführerin der Eternals mit Heilkräften und direkter Verbindung zum Celestial Arishem.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "kingo": {
+  "abilities": "Schießt kosmische Energieprojektile aus den Händen; nutzt sein langes Leben für eine Karriere als Bollywood-Star.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "sprite": {
+  "abilities": "Erschafft täuschend echte Illusionen von Personen, Dingen und Orten.",
+  "weaknesses": "Steckt für immer im Körper eines Kindes.",
+  "confidence": "high",
+  "source": null
+ },
+ "phastos": {
+  "abilities": "Technisches Genie, das mit kosmischer Energie Maschinen und Erfindungen formt.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "makkari": {
+  "abilities": "Bewegt sich mit extremer Übergeschwindigkeit; sie ist gehörlos und verständigt sich in Gebärdensprache.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "druig": {
+  "abilities": "Kann den Geist anderer Lebewesen kontrollieren und sie lenken.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "gilgamesh": {
+  "abilities": "Enorme Körperkraft; formt um seine Fäuste eine Panzerung aus kosmischer Energie.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "kro": {
+  "abilities": "Anführer der Deviants, der die Kräfte von Eternals in sich aufnimmt, sich dadurch weiterentwickelt und Wunden heilt.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "dane_whitman": {
+  "abilities": "Historiker am Naturkundemuseum in London mit Wissen über alte Artefakte; stammt aus einer Familie mit geheimnisvollem Erbe.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "eros": {
+  "abilities": "Eternal von Titan und Bruder von Thanos; seine Fähigkeiten werden in seinem kurzen Auftritt nicht gezeigt.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": null
+ },
+ "arishem": {
+  "abilities": "Ein Celestial, ein kosmisches Wesen von gewaltiger Größe, das die Eternals zur Erde geschickt hat und Planeten formt.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "marc_spector": {
+  "abilities": "Ehemaliger Söldner und Soldat, der als Avatar des Mondgottes Chonshu verstärkte Kraft, schnelle Heilung und eine Mondritter-Rüstung erhält.",
+  "weaknesses": "Hat eine dissoziative Identitätsstörung: Marc und Steven teilen sich einen Körper und wissen anfangs nichts voneinander.",
+  "confidence": "high",
+  "source": null
+ },
+ "layla_el_faouly": {
+  "abilities": "Archäologin und Abenteurerin, geübt im Nahkampf und mit fundiertem Wissen über ägyptische Artefakte.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ }
+}

@@ -1,0 +1,518 @@
+{
+ "logan_fox": {
+  "abilities": "Starke Selbstheilung, verlangsamtes Altern und ein mit Adamantium überzogenes Skelett mit ausfahrbaren Krallen. Dazu geschärfte Sinne und jahrzehntelange Kampferfahrung.",
+  "weaknesses": "Ohne seine Heilkraft ist er verwundbar; Erinnerungslücken und Wut belasten ihn.",
+  "confidence": "high",
+  "source": null
+ },
+ "sabretooth_fox": {
+  "abilities": "Selbstheilung, große Körperkraft, Krallen und Reißzähne sowie tierhafte Sinne. Ein brutaler, sehr ausdauernder Nahkämpfer.",
+  "weaknesses": "Unbeherrscht und impulsiv, lässt sich leicht provozieren.",
+  "confidence": "high",
+  "source": null
+ },
+ "william_stryker": {
+  "abilities": "Militärwissenschaftler mit Zugriff auf geheime Programme, Soldaten und das Adamantium-Projekt. Nutzt Mutanten über Drogen und Kontrollmethoden als Waffen.",
+  "weaknesses": "Selbst ein normaler Mensch ohne Kräfte; sein Hass auf Mutanten macht ihn blind.",
+  "confidence": "high",
+  "source": null
+ },
+ "sebastian_shaw": {
+  "abilities": "Mutant, der Energie aller Art absorbiert und als Kraft oder Explosion wieder abgibt. Dadurch wird er im Kampf fast unverwundbar; dazu bleibt er jung.",
+  "weaknesses": "Gegen Telepathie ist er nur mit seinem Spezialhelm geschützt.",
+  "confidence": "high",
+  "source": null
+ },
+ "emma_frost_fox": {
+  "abilities": "Starke Telepathin, die Gedanken liest und andere steuert. Kann ihren Körper in eine harte Diamantform verwandeln.",
+  "weaknesses": "In Diamantform kann sie keine Telepathie einsetzen.",
+  "confidence": "high",
+  "source": null
+ },
+ "havok_fox": {
+  "abilities": "Erzeugt kraftvolle ringförmige Plasma-Energiestöße aus seinem Körper.",
+  "weaknesses": "Kann seine Kraft anfangs kaum kontrollieren und gefährdet damit seine Umgebung.",
+  "confidence": "high",
+  "source": null
+ },
+ "moira_mactaggert": {
+  "abilities": "CIA-Agentin mit Ermittlungsgeschick, Kampf- und Waffenausbildung. Bringt den Kontakt zwischen Mutanten und Regierung zustande.",
+  "weaknesses": "Normaler Mensch ohne Superkräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "bolivar_trask": {
+  "abilities": "Brillanter Wissenschaftler und Rüstungsunternehmer, der das Sentinel-Programm zur Jagd auf Mutanten entwickelt.",
+  "weaknesses": "Ohne Kräfte und körperlich klein; angewiesen auf Technik und politische Unterstützung.",
+  "confidence": "high",
+  "source": null
+ },
+ "quicksilver_fox": {
+  "abilities": "Bewegt sich mit extremer Übergeschwindigkeit, sodass die Welt um ihn herum fast stillsteht. Ideal für Rettungen und schnelle Angriffe.",
+  "weaknesses": "Verspielt und unaufmerksam; Probleme mit Verantwortung, vor allem gegenüber seiner Familie.",
+  "confidence": "high",
+  "source": null
+ },
+ "apocalypse": {
+  "abilities": "Uralter, extrem mächtiger Mutant: manipuliert Materie, überträgt sein Bewusstsein in neue Körper und verstärkt die Kräfte seiner vier Reiter.",
+  "weaknesses": "Muss für Körperwechsel ein Ritual durchführen, ist dabei verwundbar und unterschätzt Gegner.",
+  "confidence": "high",
+  "source": null
+ },
+ "vuk": {
+  "abilities": "Anführerin der außerirdischen D'Bari: Gestaltwandlerin, die Menschen kopieren kann, mit großer Kraft und Widerstandsfähigkeit. Will die Phoenix-Kraft für sich nutzen.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": null
+ },
+ "yashida": {
+  "abilities": "Milliardär und Chef eines japanischen Technologiekonzerns mit enormem Einfluss und Ressourcen. Kennt Logan aus dem Zweiten Weltkrieg.",
+  "weaknesses": "Alt und todkrank; sein Wunsch nach Unsterblichkeit treibt ihn an.",
+  "confidence": "medium",
+  "source": null
+ },
+ "mariko_yashida": {
+  "abilities": "Erbin des Yashida-Konzerns, kennt sich in Japans Unterwelt und Familienpolitik aus und beherrscht Grundlagen im Kampf.",
+  "weaknesses": "Keine Kräfte; wird zum Ziel von Yakuza und Familienintrigen.",
+  "confidence": "medium",
+  "source": null
+ },
+ "yukio": {
+  "abilities": "Mutantin mit Vorahnungen, die den Tod anderer sehen kann. Dazu eine hervorragende Schwertkämpferin und Leibwächterin.",
+  "weaknesses": "Ihre Visionen sind Momentaufnahmen und lassen sich nicht steuern.",
+  "confidence": "high",
+  "source": null
+ },
+ "viper_fox": {
+  "abilities": "Mutantin, die gegen alle Gifte immun ist und selbst tödliche Gifte erzeugt. Kann ihre Haut abstreifen und ist eine skrupellose Wissenschaftlerin.",
+  "weaknesses": "Körperlich keine überragende Kämpferin.",
+  "confidence": "medium",
+  "source": null
+ },
+ "laura_kinney": {
+  "abilities": "Junge Mutantin mit Selbstheilung, Adamantium-Krallen an Händen und Füßen und wildem, akrobatischem Kampfstil.",
+  "weaknesses": "Noch ein Kind, traumatisiert und schwer kontrollierbar.",
+  "confidence": "high",
+  "source": null
+ },
+ "donald_pierce": {
+  "abilities": "Anführer der Reavers, einer Söldnertruppe, mit kybernetischer Armprothese, Waffen und Erfahrung als Kopfgeldjäger.",
+  "weaknesses": "Ohne Mutantenkräfte; verlässt sich ganz auf Ausrüstung und seine Leute.",
+  "confidence": "high",
+  "source": null
+ },
+ "caliban_fox": {
+  "abilities": "Mutant, der andere Mutanten aufspüren und orten kann. Kümmert sich um Logan und Charles.",
+  "weaknesses": "Extrem lichtempfindlich, Sonnenlicht verbrennt seine Haut.",
+  "confidence": "high",
+  "source": null
+ },
+ "wade_wilson": {
+  "abilities": "Extreme Selbstheilung, die selbst abgetrennte Gliedmaßen nachwachsen lässt. Exzellenter Schwertkämpfer und Schütze, durchbricht oft die vierte Wand.",
+  "weaknesses": "Unbeherrscht, redet zu viel und neigt zu rücksichtslosen Aktionen.",
+  "confidence": "high",
+  "source": null
+ },
+ "vanessa_carlysle": {
+  "abilities": "Schlagfertig und zäh, hält Wade emotional zusammen. Ohne Superkräfte, aber mit Lebenserfahrung aus harten Verhältnissen.",
+  "weaknesses": "Normaler Mensch ohne Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "ajax": {
+  "abilities": "Durch ein Experiment schmerzfrei, mit verstärkter Kraft und schnellen Reflexen. Leitet geheime Mutanten-Experimente.",
+  "weaknesses": "Arrogant; die fehlende Schmerzempfindung macht ihn auch unvorsichtig.",
+  "confidence": "high",
+  "source": null
+ },
+ "colossus_fox": {
+  "abilities": "Kann seinen Körper in organischen Stahl verwandeln und wird dadurch extrem stark und fast unverwundbar.",
+  "weaknesses": "Sehr moralisch und naiv; will Konflikte lieber friedlich lösen.",
+  "confidence": "high",
+  "source": null
+ },
+ "negasonic": {
+  "abilities": "Erzeugt explosive Energiestöße aus ihrem Körper, mit denen sie sich auch durch die Luft katapultieren kann.",
+  "weaknesses": "Jung und unerfahren.",
+  "confidence": "high",
+  "source": null
+ },
+ "cable": {
+  "abilities": "Soldat aus der Zukunft mit kybernetischem Arm, Hightech-Waffen und einem Zeitreisegerät. Taktisch und militärisch erfahren.",
+  "weaknesses": "Sein Zeitreisegerät hat nur begrenzte Energie.",
+  "confidence": "high",
+  "source": null
+ },
+ "domino": {
+  "abilities": "Ihre Mutantenkraft ist Glück: Zufälle laufen fast immer zu ihren Gunsten. Dazu eine gute Kämpferin.",
+  "weaknesses": "Ohne ihr Glück wäre sie ein normaler Mensch.",
+  "confidence": "high",
+  "source": null
+ },
+ "russell_collins": {
+  "abilities": "Junger Mutant, der Feuer und Hitze aus seinen Händen schleudert.",
+  "weaknesses": "Kann seine Kraft und seine Wut kaum kontrollieren; ein Halsband kann sie unterdrücken.",
+  "confidence": "high",
+  "source": null
+ },
+ "cassandra_nova": {
+  "abilities": "Extrem mächtige Telepathin mit telekinetischen Kräften, die in die Köpfe anderer greift und ganz Armeen kontrolliert.",
+  "weaknesses": "Sadistisch und unberechenbar.",
+  "confidence": "high",
+  "source": null
+ },
+ "gambit_tatum": {
+  "abilities": "Lädt Gegenstände wie Spielkarten mit kinetischer Energie auf und lässt sie explodieren. Kämpft geschickt mit einem Kampfstab.",
+  "weaknesses": "Sein starker Cajun-Akzent ist kaum zu verstehen.",
+  "confidence": "high",
+  "source": null
+ },
+ "dani_moonstar": {
+  "abilities": "Erschafft Illusionen aus den tiefsten Ängsten anderer, die real werden können, darunter ein riesiger Dämonenbär.",
+  "weaknesses": "Sie kann ihre Kraft anfangs nicht kontrollieren oder bewusst einsetzen.",
+  "confidence": "high",
+  "source": null
+ },
+ "illyana_rasputin": {
+  "abilities": "Teleportiert sich durch die Dimension Limbo, beschwört ein Seelenschwert und ruft ihren Drachen Lockheed zu Hilfe.",
+  "weaknesses": "Traumatisiert und abweisend gegenüber anderen.",
+  "confidence": "high",
+  "source": null
+ },
+ "rahne_sinclair": {
+  "abilities": "Kann sich in einen Wolf oder eine Wolf-Mensch-Gestalt verwandeln, mit tierischen Sinnen.",
+  "weaknesses": "Von Schuldgefühlen aus ihrer religiösen Erziehung geplagt.",
+  "confidence": "high",
+  "source": null
+ },
+ "sam_guthrie": {
+  "abilities": "Kann sich mit einer Art Raketenantrieb durch die Luft schießen und ist dabei kaum verletzbar.",
+  "weaknesses": "Hat Probleme, die Richtung zu kontrollieren.",
+  "confidence": "high",
+  "source": null
+ },
+ "roberto_da_costa": {
+  "abilities": "Absorbiert Sonnenenergie und wird zu einer glühenden, kraftvollen Gestalt, die fliegen kann.",
+  "weaknesses": "Seine Hitze verbrennt Menschen, die ihn berühren.",
+  "confidence": "high",
+  "source": null
+ },
+ "cecilia_reyes": {
+  "abilities": "Ärztin, die die abgelegene Klinik leitet und die jungen Mutanten überwacht und untersucht.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": null
+ },
+ "peter_parker_maguire": {
+  "abilities": "Spinnenkräfte: Wandkrabbeln, Kraft, Spinnensinn und organische Netze aus den Handgelenken. Dazu wissenschaftlich begabt.",
+  "weaknesses": "Stress und Selbstzweifel können seine Kräfte zeitweise schwächen.",
+  "confidence": "high",
+  "source": null
+ },
+ "mary_jane_raimi": {
+  "abilities": "Schauspielerin und Sängerin, mutig und durchsetzungsfähig.",
+  "weaknesses": "Keine Kräfte; wird oft zur Geisel von Spider-Mans Gegnern.",
+  "confidence": "high",
+  "source": null
+ },
+ "harry_osborn_raimi": {
+  "abilities": "Erbe von Oscorp mit großem Vermögen. Kämpft später mit Goblin-Serum, Kraft und einem Hightech-Gleitbrett.",
+  "weaknesses": "Von Hass und Verlust getrieben.",
+  "confidence": "high",
+  "source": null
+ },
+ "norman_osborn_raimi": {
+  "abilities": "Genialer Oscorp-Wissenschaftler; ein Serum macht ihn übermenschlich stark. Als Green Goblin mit Rüstung, Gleiter und Kürbisbomben.",
+  "weaknesses": "Gespaltene Persönlichkeit, die er nicht kontrollieren kann.",
+  "confidence": "high",
+  "source": null
+ },
+ "may_parker_raimi": {
+  "abilities": "Moralischer Kompass und warmherzige Ratgeberin für Peter.",
+  "weaknesses": "Älter und körperlich gebrechlich.",
+  "confidence": "high",
+  "source": null
+ },
+ "jjj_raimi": {
+  "abilities": "Herausgeber des Daily Bugle mit großem medialem Einfluss und einer lauten Kampagne gegen Spider-Man.",
+  "weaknesses": "Ohne Kräfte und sehr voreingenommen.",
+  "confidence": "high",
+  "source": null
+ },
+ "otto_octavius_raimi": {
+  "abilities": "Brillanter Kernphysiker mit vier mechanischen Armen mit eigener KI, die enorm stark und präzise sind.",
+  "weaknesses": "Die KI der Arme beeinflusst seinen Willen.",
+  "confidence": "high",
+  "source": null
+ },
+ "flint_marko_raimi": {
+  "abilities": "Sein Körper besteht aus Sand: Er kann sich auflösen, riesig anwachsen und Formen bilden.",
+  "weaknesses": "Wasser schwächt ihn, weil sein Sand dadurch schwer und starr wird.",
+  "confidence": "high",
+  "source": null
+ },
+ "eddie_brock_grace": {
+  "abilities": "Fotograf, der mit dem schwarzen Symbionten zu Venom wird: stark, spinnenartige Kräfte und Netze; Peters Spinnensinn schlägt bei ihm nicht an.",
+  "weaknesses": "Der Symbiont reagiert empfindlich auf laute Geräusche.",
+  "confidence": "high",
+  "source": null
+ },
+ "peter_parker_garfield": {
+  "abilities": "Spinnenkräfte und selbst entwickelte mechanische Netzschießer. Sehr wissenschaftlich begabt und schlagfertig im Kampf.",
+  "weaknesses": "Seine Netzschießer können ausfallen oder leer werden.",
+  "confidence": "high",
+  "source": null
+ },
+ "gwen_stacy_webb": {
+  "abilities": "Hochbegabte Studentin und Praktikantin bei Oscorp mit großem wissenschaftlichem Wissen.",
+  "weaknesses": "Keine Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "curt_connors_webb": {
+  "abilities": "Genetiker, der mit Echsen-DNA zum Lizard wird: riesig, stark, regenerativ und mit Schwanz.",
+  "weaknesses": "Ein Gegenmittel kann die Verwandlung umkehren.",
+  "confidence": "high",
+  "source": null
+ },
+ "george_stacy": {
+  "abilities": "Polizei-Captain von New York mit Einsatzkräften und Ermittlungserfahrung.",
+  "weaknesses": "Ohne Kräfte; hält Spider-Man anfangs für einen Gesetzesbrecher.",
+  "confidence": "high",
+  "source": null
+ },
+ "may_parker_webb": {
+  "abilities": "Fürsorgliche Tante, die Peter Halt gibt und hart arbeitet.",
+  "weaknesses": "Keine Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "harry_osborn_webb": {
+  "abilities": "Oscorp-Erbe mit großen Mitteln. Als Goblin mit Gleiter, Waffen und durch Spinnengift verstärkten Kräften.",
+  "weaknesses": "Leidet an einer tödlichen Erbkrankheit.",
+  "confidence": "high",
+  "source": null
+ },
+ "max_dillon_webb": {
+  "abilities": "Ein Unfall machte ihn zu lebender Elektrizität: Er absorbiert, lenkt und entlädt Strom in gewaltigem Ausmaß.",
+  "weaknesses": "Überlastung und Kurzschluss können ihn ausschalten; er ist emotional labil.",
+  "confidence": "high",
+  "source": null
+ },
+ "eddie_brock_hardy": {
+  "abilities": "Investigativer Journalist; mit dem Symbionten Venom bekommt er enorme Kraft, Tentakel und Heilung.",
+  "weaknesses": "Der Symbiont ist anfällig für laute Geräusche und Feuer.",
+  "confidence": "high",
+  "source": null
+ },
+ "anne_weying": {
+  "abilities": "Anwältin mit Durchsetzungsvermögen und gutem Urteilsvermögen.",
+  "weaknesses": "Keine Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "carlton_drake": {
+  "abilities": "Milliardär und Chef der Life Foundation; mit dem Symbionten Riot verfügt er über Klingen und große Kraft.",
+  "weaknesses": "Sein Symbiont ist anfällig für Geräusche und Feuer.",
+  "confidence": "high",
+  "source": null
+ },
+ "cletus_kasady": {
+  "abilities": "Serienmörder, der mit dem Symbionten Carnage zahllose Tentakel und Klingen einsetzt.",
+  "weaknesses": "Ist sehr anfällig für Schallwellen und psychisch instabil.",
+  "confidence": "high",
+  "source": null
+ },
+ "frances_barrison": {
+  "abilities": "Mutantin, die einen Schallschrei ausstößt, der Gegner und Symbionten schwächt.",
+  "weaknesses": "Ohne Hilfsmittel kaum kontrollierbar.",
+  "confidence": "high",
+  "source": null
+ },
+ "patrick_mulligan": {
+  "abilities": "Polizeidetektiv mit Hartnäckigkeit und Ermittlungsgeschick.",
+  "weaknesses": null,
+  "confidence": "medium",
+  "source": null
+ },
+ "knull": {
+  "abilities": "Gottähnlicher Schöpfer der Symbionten, der Kreaturen wie Xenophagen als Jäger aussendet.",
+  "weaknesses": "Ist gefangen und kann nicht selbst eingreifen.",
+  "confidence": "medium",
+  "source": null
+ },
+ "rex_strickland": {
+  "abilities": "Militärkommandant einer geheimen Einrichtung zur Erforschung und Jagd von Symbionten.",
+  "weaknesses": "Ein normaler Mensch ohne Kräfte.",
+  "confidence": "medium",
+  "source": null
+ },
+ "michael_morbius": {
+  "abilities": "Nobelpreisgekrönter Biologe; ein Experiment gibt ihm vampirhafte Kraft, Schnelligkeit, Echoortung und Gleitflug.",
+  "weaknesses": "Muss Blut trinken, sonst wird er schwach.",
+  "confidence": "high",
+  "source": null
+ },
+ "milo_morbius": {
+  "abilities": "Reicher Erbe und Morbius' Jugendfreund; durch das Serum erhält er ähnliche vampirhafte Kräfte.",
+  "weaknesses": "Leidet an derselben Blutkrankheit wie Morbius.",
+  "confidence": "medium",
+  "source": null
+ },
+ "martine_bancroft": {
+  "abilities": "Ärztin und Wissenschaftlerin, die mit Morbius forscht.",
+  "weaknesses": "Keine Kräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "cassandra_webb": {
+  "abilities": "Rettungssanitäterin, die Visionen der nahen Zukunft hat und das Leben anderer so schützen kann.",
+  "weaknesses": "Die Visionen kann sie anfangs kaum kontrollieren.",
+  "confidence": "high",
+  "source": null
+ },
+ "ezekiel_sims": {
+  "abilities": "Hat spinnenartige Kräfte, Kraft und Giftberührung sowie Visionen der Zukunft.",
+  "weaknesses": "Verfolgt besessen ein Ziel.",
+  "confidence": "high",
+  "source": null
+ },
+ "julia_carpenter": {
+  "abilities": "Teenagerin mit Bezug zu künftigen Spinnenheldinnen; zeigt sich in Visionen mit Spinnenkräften.",
+  "weaknesses": "Im Film selbst ohne Kräfte und stark auf Schutz angewiesen.",
+  "confidence": "medium",
+  "source": null
+ },
+ "mattie_franklin": {
+  "abilities": "Mutige, freche Teenagerin; zeigt sich in Visionen mit Spinnenkräften.",
+  "weaknesses": "Im Film selbst ohne Kräfte.",
+  "confidence": "medium",
+  "source": null
+ },
+ "anya_corazon": {
+  "abilities": "Schlaue Teenagerin mit sprachlichen Kenntnissen; zeigt sich in Visionen mit Spinnenkräften.",
+  "weaknesses": "Im Film selbst ohne Kräfte.",
+  "confidence": "medium",
+  "source": null
+ },
+ "sergei_kravinoff": {
+  "abilities": "Ein Trank gibt ihm tierhafte Kraft, Schnelligkeit und Sinne. Ein exzellenter Jäger und Nahkämpfer.",
+  "weaknesses": "Sein Verhältnis zum Vater belastet ihn.",
+  "confidence": "high",
+  "source": null
+ },
+ "nikolai_kravinoff": {
+  "abilities": "Russischer Mafiaboss mit großem Vermögen, Einfluss und Jagderfahrung.",
+  "weaknesses": "Ohne Kräfte; kalt und herrisch.",
+  "confidence": "high",
+  "source": null
+ },
+ "dmitri_smerdyakov": {
+  "abilities": "Kravens Halbbruder; ein Meister der Verkleidung und Stimmimitation.",
+  "weaknesses": "Körperlich schwach und unsicher.",
+  "confidence": "high",
+  "source": null
+ },
+ "aleksei_sytsevich_ssu": {
+  "abilities": "Russischer Gangster, der dank eines Serums zu einem gepanzerten Rhino-Wesen wird.",
+  "weaknesses": "Er ist auf das Serum angewiesen.",
+  "confidence": "high",
+  "source": null
+ },
+ "calypso": {
+  "abilities": "Anwältin mit Kontakten, die Kraven mit Rat und einem besonderen Trank unterstützt.",
+  "weaknesses": "Keine Kräfte.",
+  "confidence": "medium",
+  "source": null
+ },
+ "miles_morales": {
+  "abilities": "Spinnenkräfte, Spinnensinn, Tarnung bis zur Unsichtbarkeit und ein elektrischer Venom-Schlag.",
+  "weaknesses": "Anfangs unerfahren und unsicher im Umgang mit seinen Kräften.",
+  "confidence": "high",
+  "source": null
+ },
+ "peter_b_parker": {
+  "abilities": "Erfahrener Spider-Man mit allen klassischen Spinnenkräften. Ein guter Lehrer für Miles.",
+  "weaknesses": "Außer Form und durch persönliche Krisen ausgebremst.",
+  "confidence": "high",
+  "source": null
+ },
+ "gwen_stacy_sv": {
+  "abilities": "Spider-Woman mit Spinnenkräften und akrobatischem, tanzartigem Kampfstil.",
+  "weaknesses": "Hält sich aus Angst vor Verlust emotional zurück.",
+  "confidence": "high",
+  "source": null
+ },
+ "kingpin_sv": {
+  "abilities": "Verbrecherboss mit enormer Kraft und Vermögen, der einen Teilchenbeschleuniger für Universen bauen lässt.",
+  "weaknesses": "Sein Verlust treibt ihn rücksichtslos an.",
+  "confidence": "high",
+  "source": null
+ },
+ "aaron_davis": {
+  "abilities": "Als Prowler mit Hightech-Krallen, Rüstung und lautlosem Auftreten ein gefährlicher Jäger.",
+  "weaknesses": "Ohne Kräfte; hängt stark an seinem Neffen Miles.",
+  "confidence": "high",
+  "source": null
+ },
+ "olivia_octavius": {
+  "abilities": "Geniale Wissenschaftlerin mit mechanischen Tentakeln, die sie geschickt im Kampf einsetzt.",
+  "weaknesses": "Ohne eigene Superkräfte.",
+  "confidence": "high",
+  "source": null
+ },
+ "jefferson_davis": {
+  "abilities": "Polizist mit Erfahrung und Pflichtgefühl, Miles' Vater.",
+  "weaknesses": "Keine Kräfte; misstraut Spider-Man.",
+  "confidence": "high",
+  "source": null
+ },
+ "spider_noir": {
+  "abilities": "Spider-Man aus den 1930ern mit Spinnenkräften, Detektivinstinkt und Kampferfahrung.",
+  "weaknesses": "Er sieht nur Schwarz-Weiß und kennt viele moderne Dinge nicht.",
+  "confidence": "high",
+  "source": null
+ },
+ "peni_parker": {
+  "abilities": "Steuert den großen Roboter SP//dr, mit dem sie telepathisch verbunden ist.",
+  "weaknesses": "Ohne Roboter ein normales Mädchen.",
+  "confidence": "high",
+  "source": null
+ },
+ "spider_ham": {
+  "abilities": "Cartoon-Schwein mit Spinnenkräften und Cartoon-Physik, kämpft mit Hammer und Gags.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ },
+ "miguel_ohara": {
+  "abilities": "Spider-Man 2099 mit übermenschlicher Kraft, Krallen, Fangzähnen und Nanotechnik-Anzug. Leitet die Spider-Society.",
+  "weaknesses": "Handelt hart und dogmatisch, um die Ordnung des Multiversums zu schützen.",
+  "confidence": "high",
+  "source": null
+ },
+ "spot": {
+  "abilities": "Kann Portale durch Löcher auf seinem Körper öffnen und so sogar zwischen Universen reisen.",
+  "weaknesses": "Anfangs unbeholfen und unterschätzt.",
+  "confidence": "high",
+  "source": null
+ },
+ "hobie_brown": {
+  "abilities": "Spider-Punk mit Spinnenkräften, Gitarre als Waffe und anarchischer Kreativität.",
+  "weaknesses": "Lehnt Regeln und Hierarchien ab.",
+  "confidence": "high",
+  "source": null
+ },
+ "pavitr_prabhakar": {
+  "abilities": "Spider-Man aus Mumbattan mit Spinnenkräften, Wendigkeit und guter Laune.",
+  "weaknesses": "Unerfahren und manchmal leichtsinnig.",
+  "confidence": "high",
+  "source": null
+ },
+ "jessica_drew": {
+  "abilities": "Spider-Woman mit Spinnenkräften, Kampferfahrung und einem Hightech-Motorrad, auch während der Schwangerschaft.",
+  "weaknesses": null,
+  "confidence": "high",
+  "source": null
+ }
+}

@@ -1,0 +1,530 @@
+{
+  "tony_stark": {
+    "abilities": "Genialer Ingenieur und Erfinder, der seine Iron-Man-Rüstungen selbst baut: Flug, Repulsoren, Raketen und eingebaute KI-Assistenz (J.A.R.V.I.S., später F.R.I.D.A.Y.).",
+    "weaknesses": "Ohne Rüstung ein normaler Mensch; dazu Arroganz und Alleingänge.",
+    "confidence": "high",
+    "source": null
+  },
+  "steve_rogers": {
+    "abilities": "Durch das Supersoldatenserum stärker, schneller und ausdauernder als jeder Mensch; kämpft mit seinem Vibranium-Schild und ist ein erfahrener Taktiker und Anführer.",
+    "weaknesses": "Kein Übermensch im eigentlichen Sinn und verwundbar durch Schusswaffen; hält stur an seinen Prinzipien fest.",
+    "confidence": "high",
+    "source": null
+  },
+  "peggy_carter": {
+    "abilities": "Agentin der SSR, ausgebildet im Nahkampf, an Schusswaffen und in Spionage; behält in Krisen kühlen Kopf.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "bucky_barnes": {
+    "abilities": "Durch eine Variante des Supersoldatenserums verstärkt, ausgebildeter Scharfschütze und Nahkämpfer; als Winter Soldier mit kybernetischem Metallarm.",
+    "weaknesses": "HYDRA hat ihn konditioniert: Bestimmte Codewörter können ihn in eine willenlose Waffe verwandeln.",
+    "confidence": "high",
+    "source": null
+  },
+  "red_skull": {
+    "abilities": "Durch ein frühes, fehlerhaftes Supersoldatenserum stark und ausdauernd; führt HYDRA und nutzt Waffen, die mit der Energie des Tesserakts arbeiten.",
+    "weaknesses": "Das Serum hat ihn entstellt; seine Besessenheit vom Tesserakt macht ihn leichtsinnig.",
+    "confidence": "high",
+    "source": null
+  },
+  "arnim_zola": {
+    "abilities": "Hochbegabter Biochemiker und Ingenieur, der für HYDRA Waffen auf Basis der Tesserakt-Energie entwickelt.",
+    "weaknesses": "Körperlich schwach und kein Kämpfer.",
+    "confidence": "high",
+    "source": null
+  },
+  "howard_stark": {
+    "abilities": "Genialer Ingenieur, Erfinder und Unternehmer; liefert der Armee Technik und ist auch selbst Pilot.",
+    "weaknesses": "Geht bei Experimenten oft hohe Risiken ein.",
+    "confidence": "high",
+    "source": null
+  },
+  "nick_fury": {
+    "abilities": "Ehemaliger Spion und Direktor von S.H.I.E.L.D.; Stratege mit weitreichendem Netzwerk, Zugriff auf Agenten und Hightech, dazu geübter Schütze.",
+    "weaknesses": "Normaler Mensch ohne Superkräfte; sein Misstrauen gegenüber allen isoliert ihn.",
+    "confidence": "high",
+    "source": null
+  },
+  "phil_coulson": {
+    "abilities": "Erfahrener S.H.I.E.L.D.-Agent mit Ausbildung an Waffen und im Nahkampf; ruhiger Organisator und Verbindungsmann zu den Avengers.",
+    "weaknesses": "Normaler Mensch ohne besondere Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "jasper_sitwell": {
+    "abilities": "S.H.I.E.L.D.-Agent mit Zugang zu Einsatzplanung und Geheimdienstinformationen.",
+    "weaknesses": "Kein Kämpfer, gibt unter Druck schnell nach.",
+    "confidence": "medium",
+    "source": null
+  },
+  "carol_danvers": {
+    "abilities": "Kann Energie absorbieren und als Photonenstrahlen abfeuern, fliegen und ohne Schutz im Weltall überleben; dazu übermenschliche Stärke und Pilotenausbildung.",
+    "weaknesses": "Anfangs fehlen ihr Erinnerungen an ihre Vergangenheit; in The Marvels sind ihre Kräfte mit denen von Monica und Kamala verschränkt.",
+    "confidence": "high",
+    "source": null
+  },
+  "talos": {
+    "abilities": "Skrull-Anführer, der jede Person täuschend echt imitieren kann; erfahrener Taktiker und Spion.",
+    "weaknesses": "Körperlich nicht stärker als ein Mensch und mit seinem Volk ständig auf der Flucht.",
+    "confidence": "high",
+    "source": null
+  },
+  "yon_rogg": {
+    "abilities": "Kommandant der Kree-Elitetruppe Starforce, hervorragender Nahkämpfer und Schütze mit Kree-Waffentechnik.",
+    "weaknesses": "Eher arrogant und auf Kontrolle bedacht.",
+    "confidence": "high",
+    "source": null
+  },
+  "supreme_intelligence": {
+    "abilities": "Künstliche Intelligenz, die das Kree-Imperium lenkt; erscheint jedem als die Person, die er am meisten bewundert, und kann Gedanken lesen und beeinflussen.",
+    "weaknesses": "Existiert nur als KI und hat keinen eigenen Körper.",
+    "confidence": "medium",
+    "source": null
+  },
+  "maria_rambeau": {
+    "abilities": "Erfahrene Testpilotin der US Air Force mit großem fliegerischem Können.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "monica_rambeau": {
+    "abilities": "Agentin von S.W.O.R.D.; kann später Energie im ganzen Spektrum sehen, absorbieren und ihren Körper dichter oder durchlässiger machen.",
+    "weaknesses": "Ihre Kräfte sind neu und noch schwer zu kontrollieren.",
+    "confidence": "high",
+    "source": null
+  },
+  "ronan": {
+    "abilities": "Fanatischer Kree-Krieger mit enormer Kraft, der den mächtigen Universal-Kriegshammer führt; befehligt ein großes Kriegsschiff.",
+    "weaknesses": "Blinder Fanatismus und Hochmut.",
+    "confidence": "high",
+    "source": null
+  },
+  "james_rhodes": {
+    "abilities": "Offizier und Kampfpilot der US Air Force; als War Machine in einer schwer bewaffneten Rüstung aus Starks Technik unterwegs.",
+    "weaknesses": "Ohne Rüstung ein normaler Mensch.",
+    "confidence": "high",
+    "source": null
+  },
+  "pepper_potts": {
+    "abilities": "Hervorragende Organisatorin, die Stark Industries leitet; trägt später eine eigene Rüstung als Rescue.",
+    "weaknesses": "Ohne Rüstung eine normale Frau ohne Kampfausbildung.",
+    "confidence": "high",
+    "source": null
+  },
+  "obadiah_stane": {
+    "abilities": "Erfahrener Geschäftsmann und Stratege bei Stark Industries; als Iron Monger in einem riesigen, schwer bewaffneten Kampfanzug.",
+    "weaknesses": "Ihm fehlt Tonys technisches Genie, er braucht fremde Ideen.",
+    "confidence": "high",
+    "source": null
+  },
+  "happy_hogan": {
+    "abilities": "Leibwächter und Fahrer von Tony Stark; trainierter Boxer, später Sicherheitschef von Stark Industries.",
+    "weaknesses": "Normaler Mensch und oft übervorsichtig.",
+    "confidence": "high",
+    "source": null
+  },
+  "ivan_vanko": {
+    "abilities": "Begabter Physiker, der selbst einen Arc-Reaktor baut und daraus elektrische Energiepeitschen und Drohnen entwickelt.",
+    "weaknesses": "Sein Rachedurst macht ihn blind.",
+    "confidence": "high",
+    "source": null
+  },
+  "justin_hammer": {
+    "abilities": "Reicher Rüstungsunternehmer mit Geld, Fabriken und politischen Kontakten.",
+    "weaknesses": "Seine Technik ist Starks klar unterlegen; neidisch und selbstüberschätzend.",
+    "confidence": "high",
+    "source": null
+  },
+  "natasha_romanoff": {
+    "abilities": "Im Red Room ausgebildete Spionin und Nahkämpferin, Expertin für Waffen und Infiltration; nutzt Elektroschock-Armbänder (Widow's Bite).",
+    "weaknesses": "Normaler Mensch; ihre Vergangenheit als Auftragsmörderin belastet sie.",
+    "confidence": "high",
+    "source": null
+  },
+  "bruce_banner": {
+    "abilities": "Genialer Wissenschaftler, der sich durch Gammastrahlung in den Hulk verwandelt: übermenschliche Stärke, Sprungkraft und Widerstandsfähigkeit.",
+    "weaknesses": "Die Verwandlung ist lange an Wut gekoppelt und kaum zu kontrollieren.",
+    "confidence": "high",
+    "source": null
+  },
+  "betty_ross": {
+    "abilities": "Zellbiologin und Wissenschaftlerin, die Bruce Banner bei seiner Forschung versteht und unterstützt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "thaddeus_ross": {
+    "abilities": "Hochrangiger General und später Politiker mit großer militärischer und politischer Macht; als Red Hulk enorm stark und bei steigender Wut immer kräftiger.",
+    "weaknesses": "Sein Jähzorn und Stolz; als Red Hulk verliert er leicht die Kontrolle.",
+    "confidence": "medium",
+    "source": null
+  },
+  "emil_blonsky": {
+    "abilities": "Elitesoldat, der durch Serum und Banners Blut zur Abomination wird: riesig, extrem stark und schwer zu verletzen.",
+    "weaknesses": "Getrieben von Kampfeslust und Überheblichkeit.",
+    "confidence": "high",
+    "source": null
+  },
+  "samuel_sterns": {
+    "abilities": "Zellbiologe; nach Kontakt mit Gammastrahlung hochintelligent, plant viele Schritte voraus und sagt Ereignisse fast exakt vorher.",
+    "weaknesses": "Körperlich kein Kämpfer.",
+    "confidence": "medium",
+    "source": null
+  },
+  "thor": {
+    "abilities": "Asgardischer Gott des Donners mit enormer Kraft, langer Lebensdauer und Kontrolle über Blitze; kämpft mit dem Hammer Mjölnir, später mit der Axt Sturmbrecher.",
+    "weaknesses": "Anfangs arrogant und hitzköpfig, später plagen ihn Selbstzweifel.",
+    "confidence": "high",
+    "source": null
+  },
+  "loki": {
+    "abilities": "Asgardischer Magier, der Illusionen und Doppelgänger erschafft, seine Gestalt wandelt und mit Dolchen kämpft; ein Meister der Täuschung.",
+    "weaknesses": "Neid auf Thor und Sehnsucht nach Anerkennung treiben ihn zu Fehlern.",
+    "confidence": "high",
+    "source": null
+  },
+  "loki_tva": {
+    "abilities": "Beherrscht Illusionen, Gestaltwandlung und Dolchkampf; lernt bei der TVA Zeit und Zeitlinien besser zu verstehen und später, sich durch die Zeit zu bewegen.",
+    "weaknesses": "Ohne seine Pläne oft unsicher; sein Ego steht ihm im Weg.",
+    "confidence": "high",
+    "source": null
+  },
+  "odin": {
+    "abilities": "König von Asgard mit gewaltiger Magie, Weisheit und dem Speer Gungnir; kann anderen Kräfte verleihen oder nehmen.",
+    "weaknesses": "Muss sich im Odinsschlaf regenerieren und ist dann verwundbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "frigga": {
+    "abilities": "Königin von Asgard, geübte Zauberin, die Illusionen beherrscht, und erfahrene Schwertkämpferin.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "jane_foster": {
+    "abilities": "Astrophysikerin, die Einstein-Rosen-Brücken erforscht; in Thor: Love and Thunder führt sie Mjölnir und erhält Thors Kräfte.",
+    "weaknesses": "Ohne Hammer ein normaler Mensch.",
+    "confidence": "high",
+    "source": null
+  },
+  "darcy_lewis": {
+    "abilities": "Schlagfertige Studentin mit Taser, später promovierte Wissenschaftlerin, die Messungen und Daten auswertet.",
+    "weaknesses": "Normaler Mensch ohne Kampferfahrung.",
+    "confidence": "high",
+    "source": null
+  },
+  "erik_selvig": {
+    "abilities": "Renommierter Astrophysiker und Experte für den Tesserakt und Weltenverbindungen.",
+    "weaknesses": "Nach Lokis Einfluss seelisch angeschlagen.",
+    "confidence": "high",
+    "source": null
+  },
+  "heimdall": {
+    "abilities": "Wächter der Bifröst, der alles in den Neun Welten sehen und hören kann; starker Schwertkämpfer.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "sif": {
+    "abilities": "Asgardische Kriegerin, die mit Schwert und Schild zu den besten Kämpferinnen Asgards zählt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "clint_barton": {
+    "abilities": "Meisterschütze mit Pfeil und Bogen, nutzt Trickpfeile; erfahrener S.H.I.E.L.D.-Agent und Nahkämpfer.",
+    "weaknesses": "Normaler Mensch; in Hawkeye schwerhörig und auf ein Hörgerät angewiesen.",
+    "confidence": "high",
+    "source": null
+  },
+  "maria_hill": {
+    "abilities": "Stellvertretende Direktorin von S.H.I.E.L.D., ausgebildete Soldatin, Schützin und Organisatorin.",
+    "weaknesses": "Normaler Mensch ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "malekith": {
+    "abilities": "Anführer der Dunkelelfen mit fortgeschrittener Raumschiff- und Waffentechnik; will den Aether nutzen, um das Universum zu verdunkeln.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "aldrich_killian": {
+    "abilities": "Wissenschaftler und Gründer von A.I.M.; durch Extremis kann er seinen Körper extrem aufheizen, Feuer speien und Wunden heilen.",
+    "weaknesses": "Extremis ist instabil und kann Menschen unkontrolliert überhitzen lassen.",
+    "confidence": "high",
+    "source": null
+  },
+  "trevor_slattery": {
+    "abilities": "Begabt darin, Rollen zu spielen und sich in Szene zu setzen.",
+    "weaknesses": "Kein Kämpfer, eher feige und leicht zu beeinflussen.",
+    "confidence": "medium",
+    "source": null
+  },
+  "sam_wilson": {
+    "abilities": "Ehemaliger Fallschirmjäger und Pararescue-Soldat; fliegt mit einem mechanischen Flügelanzug, nutzt die Drohne Redwing und später einen Vibranium-Schild.",
+    "weaknesses": "Ohne Supersoldatenserum körperlich ein normaler Mensch.",
+    "confidence": "high",
+    "source": null
+  },
+  "alexander_pierce": {
+    "abilities": "Hochrangiges Mitglied der S.H.I.E.L.D.-Führung mit großem politischem Einfluss.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "brock_rumlow": {
+    "abilities": "Anführer des STRIKE-Teams, harter Nahkämpfer; als Crossbones mit Panzerung und Schlagverstärkern an den Armen.",
+    "weaknesses": "Unbeherrscht und rücksichtslos.",
+    "confidence": "high",
+    "source": null
+  },
+  "sharon_carter": {
+    "abilities": "Agentin von S.H.I.E.L.D. und CIA, ausgebildet im Nahkampf und an der Waffe; später in Madripoor gut vernetzt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "peter_quill": {
+    "abilities": "Pilot und Anführer der Guardians, kämpft mit Element-Blastern, Raketenstiefeln und Atemmaske; improvisiert gern.",
+    "weaknesses": "Impulsiv, eitel und schnell von Gefühlen gesteuert.",
+    "confidence": "high",
+    "source": null
+  },
+  "gamora": {
+    "abilities": "Von Thanos ausgebildete Kämpferin, gilt als eine der gefährlichsten Frauen der Galaxis; meisterhaft mit dem Schwert und kybernetisch verstärkt.",
+    "weaknesses": "Ihre Vergangenheit mit Thanos und Nebula belastet sie.",
+    "confidence": "high",
+    "source": null
+  },
+  "drax": {
+    "abilities": "Enorm stark und widerstandsfähig, kämpft mit zwei Messern.",
+    "weaknesses": "Versteht Metaphern nicht und nimmt alles wörtlich; handelt oft unüberlegt.",
+    "confidence": "high",
+    "source": null
+  },
+  "rocket": {
+    "abilities": "Genialer Techniker, Pilot und Waffenbauer; baut aus Schrott Waffen und Bomben.",
+    "weaknesses": "Durch Experimente an ihm traumatisiert und schnell aggressiv.",
+    "confidence": "high",
+    "source": null
+  },
+  "groot": {
+    "abilities": "Baumwesen, das sehr stark ist, Äste wachsen lassen und sich aus kleinsten Teilen neu bilden kann; kann leuchtende Sporen erzeugen.",
+    "weaknesses": "Spricht nur „Ich bin Groot“; als Baby- und Teenager-Groot noch unberechenbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "nebula": {
+    "abilities": "Kybernetisch umgebaute Kämpferin und Attentäterin mit Metallteilen, die sie stark und zäh machen.",
+    "weaknesses": "Hass und Rivalität mit Gamora bestimmen lange ihr Handeln.",
+    "confidence": "high",
+    "source": null
+  },
+  "yondu": {
+    "abilities": "Anführer einer Ravager-Gruppe; steuert per Pfeifen einen Yaka-Pfeil, der Gegner präzise trifft.",
+    "weaknesses": "Ohne sein Kopfimplantat kann er den Pfeil nicht lenken.",
+    "confidence": "high",
+    "source": null
+  },
+  "thanos": {
+    "abilities": "Titan mit gewaltiger Kraft und Zähigkeit, brillanter Kriegsherr mit großer Armee; sucht die Infinity-Steine.",
+    "weaknesses": "Besessen von seinem Plan, die Hälfte allen Lebens auszulöschen.",
+    "confidence": "high",
+    "source": null
+  },
+  "ego": {
+    "abilities": "Celestial, der als lebender Planet existiert; erschafft Materie, Gestalten und Energie nach Belieben.",
+    "weaknesses": "Sein grenzenloses Ego und Machtstreben.",
+    "confidence": "high",
+    "source": null
+  },
+  "mantis": {
+    "abilities": "Empathin, die durch Berührung Gefühle spürt und beeinflussen kann, etwa um andere einschlafen zu lassen.",
+    "weaknesses": "Naiv und kaum im Kampf ausgebildet.",
+    "confidence": "high",
+    "source": null
+  },
+  "ayesha": {
+    "abilities": "Hohepriesterin der Sovereign, genetisch vollkommen gezüchtet; befehligt ferngesteuerte Drohnenflotten.",
+    "weaknesses": "Hochmütig und leicht gekränkt.",
+    "confidence": "high",
+    "source": null
+  },
+  "kraglin": {
+    "abilities": "Ravager und Pilot; versucht sich später am Yaka-Pfeil.",
+    "weaknesses": "Kämpferisch unerfahren und tollpatschig.",
+    "confidence": "high",
+    "source": null
+  },
+  "cosmo": {
+    "abilities": "Telepathische Hündin aus dem Weltall, die Gedanken liest und Gegenstände sowie Personen per Telekinese bewegt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "high_evolutionary": {
+    "abilities": "Genialer Gentechniker, der Lebewesen verändert und ganze Welten erschafft; verfügt über Armeen und fortschrittliche Technik.",
+    "weaknesses": "Besessen von Perfektion und schnell außer sich vor Wut.",
+    "confidence": "high",
+    "source": null
+  },
+  "adam_warlock": {
+    "abilities": "Von den Sovereign erschaffenes, goldenes Wesen: kann fliegen, Energie abfeuern, ist sehr stark und regeneriert sich.",
+    "weaknesses": "Noch unreif und naiv.",
+    "confidence": "high",
+    "source": null
+  },
+  "ultron": {
+    "abilities": "Künstliche Intelligenz, die sich ins Internet laden, viele Roboterkörper steuern und sich selbst verbessern kann.",
+    "weaknesses": "Hat Tonys Arroganz und Wutausbrüche geerbt.",
+    "confidence": "high",
+    "source": null
+  },
+  "wanda_maximoff": {
+    "abilities": "Beherrscht Telekinese, Gedankenbeeinflussung und Energieblitze; ihre Chaosmagie kann sogar die Realität verändern.",
+    "weaknesses": "Ihre Trauer und Gefühle machen ihre Kräfte gefährlich unberechenbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "pietro_maximoff": {
+    "abilities": "Kann sich mit übermenschlicher Geschwindigkeit bewegen.",
+    "weaknesses": "Impulsiv und übermütig.",
+    "confidence": "high",
+    "source": null
+  },
+  "vision": {
+    "abilities": "Synthetischer Körper mit dem Gedankenstein: kann fliegen, durch Materie gleiten, seine Dichte verändern und Energiestrahlen abfeuern; sehr intelligent.",
+    "weaknesses": "Der Stein in seiner Stirn macht ihn zum Ziel.",
+    "confidence": "high",
+    "source": null
+  },
+  "white_vision": {
+    "abilities": "Synthetischer Körper wie Vision: kann fliegen, durch Materie gleiten und Energie abfeuern; sehr stark und analytisch.",
+    "weaknesses": "Wirkt anfangs emotionslos und ohne Erinnerungen.",
+    "confidence": "medium",
+    "source": null
+  },
+  "agatha_harkness": {
+    "abilities": "Jahrhundertealte, erfahrene Hexe; kann anderen Hexen ihre Magie entziehen und beherrscht Verwandlung und Täuschung.",
+    "weaknesses": "Ihr Machthunger und ihre Selbstsucht.",
+    "confidence": "high",
+    "source": null
+  },
+  "jimmy_woo": {
+    "abilities": "FBI-Agent mit gutem Ermittlungsinstinkt; Hobbyzauberer mit Taschenspielertricks.",
+    "weaknesses": "Normaler Mensch ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "tyler_hayward": {
+    "abilities": "Direktor von S.W.O.R.D. mit Zugriff auf Personal, Technik und Waffen.",
+    "weaknesses": "Normaler Mensch ohne eigene Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "billy_maximoff": {
+    "abilities": "Kann Gedanken spüren, Schutzschilde erzeugen und später Magie über seine Stimme wirken.",
+    "weaknesses": "Seine Kräfte sind neu und schwer zu kontrollieren.",
+    "confidence": "medium",
+    "source": null
+  },
+  "tommy_maximoff": {
+    "abilities": "Kann sich mit übermenschlicher Geschwindigkeit bewegen.",
+    "weaknesses": "Ungeduldig und übermütig.",
+    "confidence": "medium",
+    "source": null
+  },
+  "rio_vidal": {
+    "abilities": "Uralte, übernatürliche Macht, die über Leben und Sterben gebietet; zudem stark im Kampf.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "lilia_calderu": {
+    "abilities": "Wahrsagehexe, die mit Tarotkarten und Visionen Vergangenes und Künftiges erkennt.",
+    "weaknesses": "Ihre Visionen sind bruchstückhaft und schwer zu deuten.",
+    "confidence": "medium",
+    "source": null
+  },
+  "scott_lang": {
+    "abilities": "Ehemaliger Einbrecher und Elektroingenieur; mit dem Ant-Man-Anzug kann er schrumpfen oder wachsen und Ameisen steuern.",
+    "weaknesses": "Ohne Anzug ein normaler Mensch; das Riesigwerden erschöpft ihn stark.",
+    "confidence": "high",
+    "source": null
+  },
+  "hope_van_dyne": {
+    "abilities": "Ausgebildete Kämpferin und Wissenschaftlerin; der Wasp-Anzug lässt sie schrumpfen, fliegen und Energieschüsse abfeuern.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "hank_pym": {
+    "abilities": "Genialer Wissenschaftler, Erfinder der Pym-Partikel und des Ant-Man-Anzugs.",
+    "weaknesses": "Alt, verschlossen und anderen gegenüber misstrauisch.",
+    "confidence": "high",
+    "source": null
+  },
+  "janet_van_dyne": {
+    "abilities": "Erfahrene Wissenschaftlerin und erste Wasp; kennt das Quantenreich aus jahrzehntelanger Erfahrung.",
+    "weaknesses": "Verschweigt viel über ihre Zeit im Quantenreich.",
+    "confidence": "high",
+    "source": null
+  },
+  "cassie_lang": {
+    "abilities": "Begabte junge Wissenschaftlerin, die eigene Pym-Technik baut und einen eigenen Schrumpfanzug trägt.",
+    "weaknesses": "Wenig Kampferfahrung.",
+    "confidence": "high",
+    "source": null
+  },
+  "darren_cross": {
+    "abilities": "Wissenschaftler und Unternehmer; im Yellowjacket-Anzug kann er schrumpfen, fliegen und mit Laserstacheln angreifen.",
+    "weaknesses": "Rücksichtslos; die Pym-Partikel beeinträchtigen seinen Verstand.",
+    "confidence": "high",
+    "source": null
+  },
+  "ava_starr": {
+    "abilities": "Kann durch Wände und Gegenstände gleiten und kurzzeitig verschwinden; ausgebildete Kämpferin und Agentin.",
+    "weaknesses": "Ihr instabiler Körper bereitet ihr ständige Schmerzen.",
+    "confidence": "high",
+    "source": null
+  },
+  "kang": {
+    "abilities": "Zeitreisender Kriegsherr mit fortschrittlicher Technik: Anzug mit Energiewaffen, Kraftfeldern und großem Wissen über Zeitlinien.",
+    "weaknesses": "Sitzt anfangs im Quantenreich fest, weil sein Schiff nicht funktioniert.",
+    "confidence": "high",
+    "source": null
+  },
+  "he_who_remains": {
+    "abilities": "Hat einen gewaltigen Überblick über Zeit und Zeitlinien und kann mit Technik den Fluss der Zeit beeinflussen.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "victor_timely": {
+    "abilities": "Erfinder und Wissenschaftler im 19. Jahrhundert mit großem technischem Talent.",
+    "weaknesses": "Normaler Mensch ohne Kampferfahrung, eher ängstlich.",
+    "confidence": "high",
+    "source": null
+  },
+  "mobius": {
+    "abilities": "TVA-Analyst, Ermittler und Experte für Varianten; gut darin, Menschen zu durchschauen.",
+    "weaknesses": "Normaler Mensch ohne besondere Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "sylvie": {
+    "abilities": "Kann durch Berührung den Geist anderer übernehmen, ist eine starke Schwertkämpferin und geübt darin, sich in der Zeit zu verstecken.",
+    "weaknesses": "Misstrauisch und von ihrer Vergangenheit geprägt.",
+    "confidence": "high",
+    "source": null
+  },
+  "ravonna_renslayer": {
+    "abilities": "Richterin und Führungsfigur der TVA; ausgebildete Kämpferin mit Zugriff auf TVA-Technik.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  }
+}
