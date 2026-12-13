@@ -171,10 +171,35 @@ document.addEventListener('change', (e) => {
 });
 
 document.addEventListener('keydown', (e) => {
+  if (e.key === '/') return focusSearch(e);
   if (e.key === 'ArrowDown' || e.key === 'ArrowUp') return stepTitle(e);
   if (e.key !== 'Escape') return;
   if (route().name === 'pfad') closePath();
   else if (state.sheet || state.filterSheet) { state.sheet = null; state.filterSheet = false; render(); }
+});
+
+/** "/" jumps to the search of the current page (top bar, or the Figuren page's own field) with its text selected. */
+function focusSearch(e: KeyboardEvent) {
+  if (e.altKey || e.ctrlKey || e.metaKey || (e.target as HTMLElement).closest('input, select, textarea, [contenteditable]')) return;
+  if (route().name === 'pfad' || state.sheet || state.filterSheet) return; // dialogs keep the background inert
+  const field = route().name === 'figuren' ? view.querySelector<HTMLInputElement>('#ch-q') : search;
+  if (!field) return;
+  e.preventDefault();
+  field.focus();
+  field.select();
+}
+
+// Clicking into a search field selects its text, so a new search replaces the old one.
+let selectOnMouseUp = false;
+document.addEventListener('mousedown', (e) => {
+  const el = e.target as HTMLElement;
+  selectOnMouseUp = el.matches('input[type="search"]') && document.activeElement !== el;
+});
+document.addEventListener('mouseup', (e) => {
+  if (!selectOnMouseUp) return;
+  selectOnMouseUp = false;
+  e.preventDefault(); // otherwise the click places the caret and drops the selection
+  (e.target as HTMLInputElement).select?.();
 });
 
 /** Desktop shortcut: ↑/↓ move the selection through the visible timeline rows. */

@@ -4,6 +4,14 @@ Interaktive Watch-Zeitleiste für das Marvel-Multiversum: 110 Titel, 10 Universe
 
 Der „Gesehen“-Status bleibt nur in deinem Browser (localStorage).
 
+## Tastenkürzel (Desktop)
+
+| Taste | Wirkung |
+|---|---|
+| `/` | Suche öffnen, vorhandener Text ist markiert (auf „Figuren“ deren Suche) |
+| `↑` `↓` | vorheriger / nächster sichtbarer Titel in der Zeitleiste |
+| `Esc` | Pfad-Dialog oder Sheet schließen |
+
 ## Lokal entwickeln
 
 ```sh

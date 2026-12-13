@@ -40,7 +40,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .menu a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; text-decoration: none; font-weight: 600; color: var(--muted); border-bottom: 3px solid transparent; }
 .menu a.active { color: var(--text); border-bottom-color: var(--accent); }
 .menu a:hover { color: var(--text); }
-.search { margin-left: auto; flex: 0 1 300px; }
+.search { position: relative; margin-left: auto; flex: 0 1 300px; }
+.search-kbd { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); min-width: 18px; padding: 0 4px; border: 1px solid var(--line); border-radius: 4px; font: 600 11px/18px var(--font-body); text-align: center; color: var(--muted); pointer-events: none; }
+.search input:focus + .search-kbd, .search input:not(:placeholder-shown) + .search-kbd { display: none; }
+@media (max-width: 899px) { .search-kbd { display: none; } }
 .search input {
   width: 100%; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.22);
   background: var(--surface); color: var(--text); font: inherit;
